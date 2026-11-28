@@ -37,42 +37,42 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 👷 Check out what I'm currently working on
 
-- [beffroi-auth/application](https://github.com/beffroi-auth/application) - Read-only split of apps/beffroi of beffroi-auth/beffroi. The identity provider application of Beffroi: Symfony on FrankenPHP, its image set by the environment, the one way Beffroi is deployed. (1 day ago)
-- [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) - Beffroi: an identity provider for the Symfony ecosystem. OAuth 2.0 / OpenID Connect first, pure-PHP components, one complete application. (1 day ago)
+- [Spomky-Labs/phpqa](https://github.com/Spomky-Labs/phpqa) - A CI-ready quality assurance image for PHP, built on jakzal/phpqa and extended with Castor tasks. (today)
+- [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) - Progressive web apps for Symfony: manifest, service worker and offline support. (today)
+- [beffroi-auth/application](https://github.com/beffroi-auth/application) - Read-only split of apps/beffroi of beffroi-auth/beffroi. The identity provider application of Beffroi: Symfony on FrankenPHP, its image set by the environment, the one way Beffroi is deployed. (today)
+- [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) - Beffroi: an identity provider for the Symfony ecosystem. OAuth 2.0 / OpenID Connect first, pure-PHP components, one complete application. (today)
 - [beffroi-auth/docs](https://github.com/beffroi-auth/docs) - Documentation of Beffroi, an identity provider for the Symfony ecosystem: the application that is the provider, and the identity core, OAuth 2.0 and OpenID Connect, and SAML 2.0 it is built on. A static site on GitHub Pages, one branch per version. (2 days ago)
 - [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) - WebAuthn and passkeys for PHP and Symfony. (4 days ago)
 - [FriendsOfPHP/security-advisories](https://github.com/FriendsOfPHP/security-advisories) - A database of PHP security advisories (5 days ago)
 - [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) - Authorization for PHP and Symfony: decides whether a requester may act on a subject. (5 days ago)
 - [Spomky-Labs/beaver](https://github.com/Spomky-Labs/beaver) - The Castor commands used across the projects. (5 days ago)
 - [Spomky-Labs/cbor-bundle](https://github.com/Spomky-Labs/cbor-bundle) - The Symfony bundle of CBOR PHP. (5 days ago)
-- [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) - CBOR encoding and decoding. (5 days ago)
-- [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) - Device Bound Session Credentials for Symfony: sessions tied to hardware keys. (5 days ago)
 
 #### 🔨 My recent Pull Requests
 
-- [Add the OSS Scanner build and threat model](https://github.com/symfony/symfony/pull/68461) on [symfony/symfony](https://github.com/symfony/symfony) (1 day ago)
-- [fix(app): a stamp header that does not read back leaves the other stamps, and the one that counts the retries is not retried (issue #1406)](https://github.com/beffroi-auth/beffroi/pull/1408) on [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) (1 day ago)
-- [docs: the pages of 0.2 document 0.2.x, not released yet, and read its files from 0.2.x](https://github.com/beffroi-auth/docs/pull/84) on [beffroi-auth/docs](https://github.com/beffroi-auth/docs) (2 days ago)
-- [docs: the table of the versions names 0.2, in development on 0.2.x](https://github.com/beffroi-auth/docs/pull/83) on [beffroi-auth/docs](https://github.com/beffroi-auth/docs) (2 days ago)
-- [test(conformance): oidcc-registration-tos-uri is a gap the plans name, its tos_uri being on a host none of its redirection URIs names (issue #1399)](https://github.com/beffroi-auth/beffroi/pull/1400) on [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) (2 days ago)
-- [docs: the production image is built on debian 13.8-slim (beffroi-auth/beffroi#1394)](https://github.com/beffroi-auth/docs/pull/81) on [beffroi-auth/docs](https://github.com/beffroi-auth/docs) (2 days ago)
-- [fix(app): the image of 0.1.0 carries twig 3.31.1 and debian 13.8-slim, which fix the advisories against twig 3.30.0, zlib and glibc (issue #1394)](https://github.com/beffroi-auth/beffroi/pull/1398) on [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) (2 days ago)
-- [test(symfony): cover the attestation conveyance override through the firewall](https://github.com/web-auth/webauthn-framework/pull/1033) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (4 days ago)
-- [docs: sign-anew refuses under a role that may not delete a link, a chain is not signed past its changed signed row, and a username is 255 characters (beffroi-auth/beffroi#1392)](https://github.com/beffroi-auth/docs/pull/79) on [beffroi-auth/docs](https://github.com/beffroi-auth/docs) (5 days ago)
-- [fix(core, app): a chain is not signed past its signed row changed in the database, and the doctor, sign-anew and the descriptions say what the code does (issue #1392)](https://github.com/beffroi-auth/beffroi/pull/1393) on [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) (5 days ago)
+- [Extract the translatable strings of the PWA configuration](https://github.com/Spomky-Labs/pwa-bundle/pull/522) on [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) (today)
+- [Carry #519 and #520 up to 1.6.x](https://github.com/Spomky-Labs/pwa-bundle/pull/521) on [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) (today)
+- [Accept the image and font offline fallbacks from the configuration](https://github.com/Spomky-Labs/pwa-bundle/pull/520) on [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) (today)
+- [docs: point the documentation links at docs.spomky-labs.com/pwa/](https://github.com/Spomky-Labs/pwa-bundle/pull/519) on [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) (today)
+- [Add a version and URL-matched pages to the offline fallbacks](https://github.com/Spomky-Labs/pwa-bundle/pull/518) on [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) (today)
+- [Let the apple-touch-icon differ from the other favicons](https://github.com/Spomky-Labs/pwa-bundle/pull/517) on [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) (today)
+- [Carry #514 up to 1.6.x](https://github.com/Spomky-Labs/pwa-bundle/pull/516) on [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) (today)
+- [Dispatch a cancelable sw:controller-changed event before reloading](https://github.com/Spomky-Labs/pwa-bundle/pull/515) on [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) (today)
+- [Reload the page only when a service worker replaces another](https://github.com/Spomky-Labs/pwa-bundle/pull/514) on [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) (today)
+- [Deprecate generating the startup images by default with the favicons](https://github.com/Spomky-Labs/pwa-bundle/pull/513) on [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) (today)
 
 #### 🔭 Latest releases I've contributed to
 
-- [DamienHarper/auditor-bundle](https://github.com/DamienHarper/auditor-bundle) ([8.0.0](https://github.com/DamienHarper/auditor-bundle/releases/tag/8.0.0), 1 day ago) - The missing audit log library
-- [DamienHarper/auditor](https://github.com/DamienHarper/auditor) ([5.0.0](https://github.com/DamienHarper/auditor/releases/tag/5.0.0), 1 day ago) - auditor, the missing audit log library
-- [symfony/symfony](https://github.com/symfony/symfony) ([v8.1.13](https://github.com/symfony/symfony/releases/tag/v8.1.13), 1 day ago) - The Symfony PHP framework
-- [symfony/validator](https://github.com/symfony/validator) ([v8.1.13](https://github.com/symfony/validator/releases/tag/v8.1.13), 1 day ago) - Provides tools to validate values
-- [symfony/security-core](https://github.com/symfony/security-core) ([v8.1.13](https://github.com/symfony/security-core/releases/tag/v8.1.13), 1 day ago) - Symfony Security Component - Core Library
-- [symfony/web-link](https://github.com/symfony/web-link) ([v7.4.25](https://github.com/symfony/web-link/releases/tag/v7.4.25), 1 day ago) - Manages links between resources
-- [symfony/scaleway-key-management](https://github.com/symfony/scaleway-key-management) ([v8.2.0-RC1](https://github.com/symfony/scaleway-key-management/releases/tag/v8.2.0-RC1), 1 day ago) - Symfony Scaleway Key Management Bridge
-- [symfony/kmip-key-management](https://github.com/symfony/kmip-key-management) ([v8.2.0-RC1](https://github.com/symfony/kmip-key-management/releases/tag/v8.2.0-RC1), 1 day ago) - Symfony KMIP Key Management Bridge
-- [symfony/hashicorp-vault-key-management](https://github.com/symfony/hashicorp-vault-key-management) ([v8.2.0-RC1](https://github.com/symfony/hashicorp-vault-key-management/releases/tag/v8.2.0-RC1), 1 day ago) - Symfony HashiCorp Vault Key Management Bridge
-- [symfony/google-cloud-key-management](https://github.com/symfony/google-cloud-key-management) ([v8.2.0-RC1](https://github.com/symfony/google-cloud-key-management/releases/tag/v8.2.0-RC1), 1 day ago) - Symfony Google Cloud Key Management Bridge
+- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.0](https://github.com/symfony/symfony/releases/tag/v8.2.0), today) - The Symfony PHP framework
+- [symfony/mailer](https://github.com/symfony/mailer) ([v8.2.0](https://github.com/symfony/mailer/releases/tag/v8.2.0), today) - Helps sending emails
+- [symfony/web-link](https://github.com/symfony/web-link) ([v8.2.0](https://github.com/symfony/web-link/releases/tag/v8.2.0), today) - Manages links between resources
+- [symfony/web-profiler-bundle](https://github.com/symfony/web-profiler-bundle) ([v8.2.0](https://github.com/symfony/web-profiler-bundle/releases/tag/v8.2.0), today) - Provides a development tool that gives detailed information about the execution of any request
+- [symfony/google-cloud-key-management](https://github.com/symfony/google-cloud-key-management) ([v8.2.0](https://github.com/symfony/google-cloud-key-management/releases/tag/v8.2.0), today) - Symfony Google Cloud Key Management Bridge
+- [symfony/console](https://github.com/symfony/console) ([v8.2.0](https://github.com/symfony/console/releases/tag/v8.2.0), today) - Eases the creation of beautiful and testable command line interfaces
+- [symfony/doctrine-orm-key-management](https://github.com/symfony/doctrine-orm-key-management) ([v8.2.0](https://github.com/symfony/doctrine-orm-key-management/releases/tag/v8.2.0), today) - Symfony Doctrine ORM Key Management Bridge
+- [symfony/aws-key-management](https://github.com/symfony/aws-key-management) ([v8.2.0](https://github.com/symfony/aws-key-management/releases/tag/v8.2.0), today) - Symfony AWS Key Management Bridge
+- [symfony/kmip-key-management](https://github.com/symfony/kmip-key-management) ([v8.2.0](https://github.com/symfony/kmip-key-management/releases/tag/v8.2.0), today) - Symfony KMIP Key Management Bridge
+- [symfony/security-core](https://github.com/symfony/security-core) ([v8.2.0](https://github.com/symfony/security-core/releases/tag/v8.2.0), today) - Symfony Security Component - Core Library
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
