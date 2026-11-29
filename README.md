@@ -37,42 +37,42 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 👷 Check out what I'm currently working on
 
-- [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) - The documentation of the open-source security libraries for PHP published by Slabs. (today)
-- [Spomky-Labs/phpqa](https://github.com/Spomky-Labs/phpqa) - A CI-ready quality assurance image for PHP, built on jakzal/phpqa and extended with Castor tasks. (today)
-- [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) - Progressive web apps for Symfony: manifest, service worker and offline support. (today)
-- [Spomky-Labs/web-push](https://github.com/Spomky-Labs/web-push) - Web push notifications for PHP and Symfony. (today)
-- [beffroi-auth/application](https://github.com/beffroi-auth/application) - Read-only split of apps/beffroi of beffroi-auth/beffroi. The identity provider application of Beffroi: Symfony on FrankenPHP, its image set by the environment, the one way Beffroi is deployed. (today)
-- [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) - Beffroi: an identity provider for the Symfony ecosystem. OAuth 2.0 / OpenID Connect first, pure-PHP components, one complete application. (today)
-- [beffroi-auth/core](https://github.com/beffroi-auth/core) - Read-only split of src/core of beffroi-auth/beffroi. Identity core: tenants, users, credentials, linked identities, groups, authentication sessions, keys. Pure PHP. (today)
-- [beffroi-auth/oidc](https://github.com/beffroi-auth/oidc) - Read-only split of src/oidc of beffroi-auth/beffroi. OAuth 2.0 and OpenID Connect: clients, authorization requests, grants, tokens, discovery, JWKS, UserInfo, logout. Pure PHP. (today)
-- [beffroi-auth/saml](https://github.com/beffroi-auth/saml) - Read-only split of src/saml of beffroi-auth/beffroi. SAML 2.0 for the identity provider: the identity provider and service provider roles of a tenant, metadata, attribute mapping, single logout on the session of the core. Pure PHP. (today)
-- [beffroi-auth/scim](https://github.com/beffroi-auth/scim) - Read-only split of src/scim of beffroi-auth/beffroi. SCIM 2.0 service provider for the identity provider: the Users and Groups a tenant's directory pushes, mapped onto the identity model of the core. Pure PHP. (today)
+- [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) - The documentation of the open-source security libraries for PHP published by Slabs. (1 day ago)
+- [Spomky-Labs/phpqa](https://github.com/Spomky-Labs/phpqa) - A CI-ready quality assurance image for PHP, built on jakzal/phpqa and extended with Castor tasks. (1 day ago)
+- [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) - Progressive web apps for Symfony: manifest, service worker and offline support. (1 day ago)
+- [Spomky-Labs/web-push](https://github.com/Spomky-Labs/web-push) - Web push notifications for PHP and Symfony. (1 day ago)
+- [anthropics/oss-scanner](https://github.com/anthropics/oss-scanner) -  (1 day ago)
+- [beffroi-auth/application](https://github.com/beffroi-auth/application) - Read-only split of apps/beffroi of beffroi-auth/beffroi. The identity provider application of Beffroi: Symfony on FrankenPHP, its image set by the environment, the one way Beffroi is deployed. (1 day ago)
+- [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) - Beffroi: an identity provider for the Symfony ecosystem. OAuth 2.0 / OpenID Connect first, pure-PHP components, one complete application. (1 day ago)
+- [beffroi-auth/core](https://github.com/beffroi-auth/core) - Read-only split of src/core of beffroi-auth/beffroi. Identity core: tenants, users, credentials, linked identities, groups, authentication sessions, keys. Pure PHP. (1 day ago)
+- [beffroi-auth/oidc](https://github.com/beffroi-auth/oidc) - Read-only split of src/oidc of beffroi-auth/beffroi. OAuth 2.0 and OpenID Connect: clients, authorization requests, grants, tokens, discovery, JWKS, UserInfo, logout. Pure PHP. (1 day ago)
+- [beffroi-auth/saml](https://github.com/beffroi-auth/saml) - Read-only split of src/saml of beffroi-auth/beffroi. SAML 2.0 for the identity provider: the identity provider and service provider roles of a tenant, metadata, attribute mapping, single logout on the session of the core. Pure PHP. (1 day ago)
 
 #### 🔨 My recent Pull Requests
 
-- [feat(scim): the filter language of rfc 7644, read within its bounds, evaluated one candidate at a time and planned onto the indexes (issue #1425)](https://github.com/beffroi-auth/beffroi/pull/1473) on [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) (today)
-- [feat(core, app): a directory, the source of the persons it creates, declared by the environment with its name and its domains (issue #1417)](https://github.com/beffroi-auth/beffroi/pull/1472) on [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) (today)
-- [feat(core, app): a change of address or phone number told to every channel of the person, the previous one included (issue #1451)](https://github.com/beffroi-auth/beffroi/pull/1471) on [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) (today)
-- [fix(app): the pages of a person tell the acts written before authors had kinds without the operator's console, and say where they are listed (issue #1463)](https://github.com/beffroi-auth/beffroi/pull/1470) on [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) (today)
-- [Add EncryptingSerializer to keep messages and their stamps encrypted on the transport](https://github.com/symfony/symfony/pull/68538) on [symfony/symfony](https://github.com/symfony/symfony) (today)
-- [fix(oidc): a refused pushed authorization request is written with its reason, and names only a client the tenant holds (issue #1458)](https://github.com/beffroi-auth/beffroi/pull/1469) on [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) (today)
-- [fix(core, oidc): a name an author is built from is held to the author's rule where it is declared (issue #1462)](https://github.com/beffroi-auth/beffroi/pull/1468) on [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) (today)
-- [fix(core, app): the act of a spent load budget names the budget, the route and the client (issue #1457)](https://github.com/beffroi-auth/beffroi/pull/1467) on [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) (today)
-- [fix(app): the stamps of a message that carry content are sealed with its body, the error details of a failure first (issue #1455)](https://github.com/beffroi-auth/beffroi/pull/1465) on [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) (today)
-- [feat(app): the endpoints of scim under /scim/v2 on the protocol plane, switched by BEFFROI_SCIM, their body read within its bounds before json_decode() (issue #1415)](https://github.com/beffroi-auth/beffroi/pull/1460) on [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) (today)
+- [feat(scim): the filter language of rfc 7644, read within its bounds, evaluated one candidate at a time and planned onto the indexes (issue #1425)](https://github.com/beffroi-auth/beffroi/pull/1473) on [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) (1 day ago)
+- [feat(core, app): a directory, the source of the persons it creates, declared by the environment with its name and its domains (issue #1417)](https://github.com/beffroi-auth/beffroi/pull/1472) on [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) (1 day ago)
+- [feat(core, app): a change of address or phone number told to every channel of the person, the previous one included (issue #1451)](https://github.com/beffroi-auth/beffroi/pull/1471) on [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) (1 day ago)
+- [fix(app): the pages of a person tell the acts written before authors had kinds without the operator's console, and say where they are listed (issue #1463)](https://github.com/beffroi-auth/beffroi/pull/1470) on [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) (1 day ago)
+- [Add EncryptingSerializer to keep messages and their stamps encrypted on the transport](https://github.com/symfony/symfony/pull/68538) on [symfony/symfony](https://github.com/symfony/symfony) (1 day ago)
+- [fix(oidc): a refused pushed authorization request is written with its reason, and names only a client the tenant holds (issue #1458)](https://github.com/beffroi-auth/beffroi/pull/1469) on [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) (1 day ago)
+- [fix(core, oidc): a name an author is built from is held to the author's rule where it is declared (issue #1462)](https://github.com/beffroi-auth/beffroi/pull/1468) on [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) (1 day ago)
+- [fix(core, app): the act of a spent load budget names the budget, the route and the client (issue #1457)](https://github.com/beffroi-auth/beffroi/pull/1467) on [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) (1 day ago)
+- [fix(app): the stamps of a message that carry content are sealed with its body, the error details of a failure first (issue #1455)](https://github.com/beffroi-auth/beffroi/pull/1465) on [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) (1 day ago)
+- [feat(app): the endpoints of scim under /scim/v2 on the protocol plane, switched by BEFFROI_SCIM, their body read within its bounds before json_decode() (issue #1415)](https://github.com/beffroi-auth/beffroi/pull/1460) on [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) (1 day ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) ([1.5.16](https://github.com/Spomky-Labs/pwa-bundle/releases/tag/1.5.16), today) - Progressive web apps for Symfony: manifest, service worker and offline support.
-- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.0](https://github.com/symfony/symfony/releases/tag/v8.2.0), today) - The Symfony PHP framework
-- [symfony/mailer](https://github.com/symfony/mailer) ([v8.2.0](https://github.com/symfony/mailer/releases/tag/v8.2.0), today) - Helps sending emails
-- [symfony/web-link](https://github.com/symfony/web-link) ([v8.2.0](https://github.com/symfony/web-link/releases/tag/v8.2.0), today) - Manages links between resources
-- [symfony/web-profiler-bundle](https://github.com/symfony/web-profiler-bundle) ([v8.2.0](https://github.com/symfony/web-profiler-bundle/releases/tag/v8.2.0), today) - Provides a development tool that gives detailed information about the execution of any request
-- [symfony/google-cloud-key-management](https://github.com/symfony/google-cloud-key-management) ([v8.2.0](https://github.com/symfony/google-cloud-key-management/releases/tag/v8.2.0), today) - Symfony Google Cloud Key Management Bridge
-- [symfony/console](https://github.com/symfony/console) ([v8.2.0](https://github.com/symfony/console/releases/tag/v8.2.0), today) - Eases the creation of beautiful and testable command line interfaces
-- [symfony/doctrine-orm-key-management](https://github.com/symfony/doctrine-orm-key-management) ([v8.2.0](https://github.com/symfony/doctrine-orm-key-management/releases/tag/v8.2.0), today) - Symfony Doctrine ORM Key Management Bridge
-- [symfony/aws-key-management](https://github.com/symfony/aws-key-management) ([v8.2.0](https://github.com/symfony/aws-key-management/releases/tag/v8.2.0), today) - Symfony AWS Key Management Bridge
-- [symfony/kmip-key-management](https://github.com/symfony/kmip-key-management) ([v8.2.0](https://github.com/symfony/kmip-key-management/releases/tag/v8.2.0), today) - Symfony KMIP Key Management Bridge
+- [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) ([1.5.16](https://github.com/Spomky-Labs/pwa-bundle/releases/tag/1.5.16), 1 day ago) - Progressive web apps for Symfony: manifest, service worker and offline support.
+- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.0](https://github.com/symfony/symfony/releases/tag/v8.2.0), 1 day ago) - The Symfony PHP framework
+- [symfony/mailer](https://github.com/symfony/mailer) ([v8.2.0](https://github.com/symfony/mailer/releases/tag/v8.2.0), 1 day ago) - Helps sending emails
+- [symfony/web-link](https://github.com/symfony/web-link) ([v8.2.0](https://github.com/symfony/web-link/releases/tag/v8.2.0), 1 day ago) - Manages links between resources
+- [symfony/web-profiler-bundle](https://github.com/symfony/web-profiler-bundle) ([v8.2.0](https://github.com/symfony/web-profiler-bundle/releases/tag/v8.2.0), 1 day ago) - Provides a development tool that gives detailed information about the execution of any request
+- [symfony/google-cloud-key-management](https://github.com/symfony/google-cloud-key-management) ([v8.2.0](https://github.com/symfony/google-cloud-key-management/releases/tag/v8.2.0), 1 day ago) - Symfony Google Cloud Key Management Bridge
+- [symfony/console](https://github.com/symfony/console) ([v8.2.0](https://github.com/symfony/console/releases/tag/v8.2.0), 1 day ago) - Eases the creation of beautiful and testable command line interfaces
+- [symfony/doctrine-orm-key-management](https://github.com/symfony/doctrine-orm-key-management) ([v8.2.0](https://github.com/symfony/doctrine-orm-key-management/releases/tag/v8.2.0), 1 day ago) - Symfony Doctrine ORM Key Management Bridge
+- [symfony/aws-key-management](https://github.com/symfony/aws-key-management) ([v8.2.0](https://github.com/symfony/aws-key-management/releases/tag/v8.2.0), 1 day ago) - Symfony AWS Key Management Bridge
+- [symfony/kmip-key-management](https://github.com/symfony/kmip-key-management) ([v8.2.0](https://github.com/symfony/kmip-key-management/releases/tag/v8.2.0), 1 day ago) - Symfony KMIP Key Management Bridge
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
