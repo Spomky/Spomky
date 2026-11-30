@@ -50,6 +50,7 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 🔨 My recent Pull Requests
 
+- [[Security][SecurityBundle] Add the SecurityOAuth component and deprecate the OAuth2 classes of security-http](https://github.com/symfony/symfony/pull/68584) on [symfony/symfony](https://github.com/symfony/symfony) (today)
 - [[Security][SecurityBundle] Accept the form_post responses of an oidc_login provider on another site](https://github.com/symfony/symfony/pull/68571) on [symfony/symfony](https://github.com/symfony/symfony) (today)
 - [[make:security:oidc] Add a maker to log users in with an OpenID Connect provider](https://github.com/symfony/maker-bundle/pull/1880) on [symfony/maker-bundle](https://github.com/symfony/maker-bundle) (1 day ago)
 - [fix(oidc): the response to a registration, a read and a replacement carries what the provider provisioned, and no page it reads as absent (issue #1478)](https://github.com/beffroi-auth/beffroi/pull/1511) on [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) (1 day ago)
@@ -59,7 +60,6 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 - [fix(oidc, app): a read and a replacement of a client answer a registration access token drawn anew, which only one request presenting the previous one obtains (issue #1479)](https://github.com/beffroi-auth/beffroi/pull/1506) on [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) (1 day ago)
 - [feat(oidc): a registration reads how its backchannel requests are signed and whether it takes a user_code (issue #1484)](https://github.com/beffroi-auth/beffroi/pull/1505) on [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) (1 day ago)
 - [feat(oidc): a registration reads how its request objects are encrypted (issue #1482)](https://github.com/beffroi-auth/beffroi/pull/1504) on [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) (1 day ago)
-- [docs: merge 0.1 into 0.2, the redirect URIs of a native application and the consent of a public client](https://github.com/beffroi-auth/docs/pull/93) on [beffroi-auth/docs](https://github.com/beffroi-auth/docs) (1 day ago)
 
 #### 🔭 Latest releases I've contributed to
 
