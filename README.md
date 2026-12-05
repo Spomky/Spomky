@@ -37,32 +37,33 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 👷 Check out what I'm currently working on
 
+- [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) - Authorization for PHP and Symfony: decides whether a requester may act on a subject. (today)
+- [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) - The documentation of the open-source security libraries for PHP published by Slabs. (today)
+- [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) - TOTP and HOTP one-time passwords. (today)
+- [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) - X.509 certificates, ASN.1 and public key infrastructure. (today)
+- [Spomky-Labs/web-push](https://github.com/Spomky-Labs/web-push) - Web push notifications for PHP and Symfony. (today)
+- [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) - WebAuthn and passkeys for PHP and Symfony. (today)
+- [web-token/jwt-framework](https://github.com/web-token/jwt-framework) - JSON Web Tokens: JWS, JWE and JWK. (today)
 - [FriendsOfPHP/security-advisories](https://github.com/FriendsOfPHP/security-advisories) - A database of PHP security advisories (1 day ago)
 - [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) - Device Bound Session Credentials for Symfony: sessions tied to hardware keys. (1 day ago)
-- [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) - The documentation of the open-source security libraries for PHP published by Slabs. (1 day ago)
-- [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) - WebAuthn and passkeys for PHP and Symfony. (1 day ago)
-- [web-token/jwt-framework](https://github.com/web-token/jwt-framework) - JSON Web Tokens: JWS, JWE and JWK. (1 day ago)
-- [beffroi-auth/application](https://github.com/beffroi-auth/application) - Read-only split of apps/beffroi of beffroi-auth/beffroi. The identity provider application of Beffroi: Symfony on FrankenPHP, its image set by the environment, the one way Beffroi is deployed. (6 days ago)
-- [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) - Beffroi: an identity provider for the Symfony ecosystem. OAuth 2.0 / OpenID Connect first, pure-PHP components, one complete application. (6 days ago)
-- [beffroi-auth/core](https://github.com/beffroi-auth/core) - Read-only split of src/core of beffroi-auth/beffroi. Identity core: tenants, users, credentials, linked identities, groups, authentication sessions, keys. Pure PHP. (6 days ago)
-- [beffroi-auth/docs](https://github.com/beffroi-auth/docs) - Documentation of Beffroi, an identity provider for the Symfony ecosystem: the application that is the provider, and the identity core, OAuth 2.0 and OpenID Connect, and SAML 2.0 it is built on. A static site on GitHub Pages, one branch per version. (6 days ago)
-- [beffroi-auth/oidc](https://github.com/beffroi-auth/oidc) - Read-only split of src/oidc of beffroi-auth/beffroi. OAuth 2.0 and OpenID Connect: clients, authorization requests, grants, tokens, discovery, JWKS, UserInfo, logout. Pure PHP. (6 days ago)
+- [symfony/http-client](https://github.com/symfony/http-client) - Provides powerful methods to fetch HTTP resources synchronously or asynchronously (4 days ago)
 
 #### 🔨 My recent Pull Requests
 
-- [docs(webauthn): the provider key of the webauthn firewall in 5.4](https://github.com/Spomky-Labs/docs/pull/57) on [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) (1 day ago)
-- [feat(symfony): let the webauthn authenticator name its user provider](https://github.com/web-auth/webauthn-framework/pull/1038) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (1 day ago)
-- [docs(webauthn): the advisories fixed in 5.3.18 and the enterprise conveyance of 5.4](https://github.com/Spomky-Labs/docs/pull/56) on [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) (1 day ago)
-- [Add web-token/jwt-framework advisories of November and December 2026](https://github.com/FriendsOfPHP/security-advisories/pull/897) on [FriendsOfPHP/security-advisories](https://github.com/FriendsOfPHP/security-advisories) (1 day ago)
-- [fix(symfony)!: keep the enterprise attestation conveyance of the server](https://github.com/web-auth/webauthn-framework/pull/1037) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (1 day ago)
-- [docs: list 4.3.x among the supported versions](https://github.com/web-token/jwt-framework/pull/839) on [web-token/jwt-framework](https://github.com/web-token/jwt-framework) (1 day ago)
-- [ci: keep the pipeline green with Symfony 8.2 and jwt-library 4.3](https://github.com/web-auth/webauthn-framework/pull/1036) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (1 day ago)
-- [chore: Configure Renovate](https://github.com/Spomky-Labs/otphp/pull/313) on [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) (1 day ago)
-- [Add the OSS Scanner build and threat model](https://github.com/twigphp/Twig/pull/5057) on [twigphp/Twig](https://github.com/twigphp/Twig) (4 days ago)
-- [[Security][SecurityBundle] Add the SecurityOAuth component and deprecate the OAuth2 classes of security-http](https://github.com/symfony/symfony/pull/68584) on [symfony/symfony](https://github.com/symfony/symfony) (5 days ago)
+- [build: run the suite on the PHPUnit of the phpqa image](https://github.com/Spomky-Labs/access-control-framework/pull/36) on [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) (today)
+- [ci: run the QA tools from the phpqa image](https://github.com/Spomky-Labs/aes-key-wrap/pull/16) on [Spomky-Labs/aes-key-wrap](https://github.com/Spomky-Labs/aes-key-wrap) (today)
+- [ci: run the QA tools from the phpqa image (1.6.x)](https://github.com/Spomky-Labs/pki-framework/pull/149) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (today)
+- [build: drop "minimum-stability": "dev" from composer.json](https://github.com/Spomky-Labs/dbsc-bundle/pull/11) on [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) (today)
+- [ci: run the QA tools from the phpqa image](https://github.com/Spomky-Labs/pki-framework/pull/148) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (today)
+- [Add the OSS Scanner build and threat model](https://github.com/scheb/2fa/pull/334) on [scheb/2fa](https://github.com/scheb/2fa) (today)
+- [fix(cryptotypes): leave the caller's OpenSSL errors alone when deriving a public key](https://github.com/Spomky-Labs/pki-framework/pull/147) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (today)
+- [chore(ci): replace the Renovate workflow with Dependabot](https://github.com/web-token/jwt-framework/pull/844) on [web-token/jwt-framework](https://github.com/web-token/jwt-framework) (today)
+- [ci: repair the QA gates and the Symfony 8.2 Twig functions on 1.0.x](https://github.com/Spomky-Labs/access-control-framework/pull/35) on [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) (today)
+- [chore(ci): remove the Renovate workflow](https://github.com/web-auth/webauthn-framework/pull/1039) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
 
 #### 🔭 Latest releases I've contributed to
 
+- [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) ([11.5.2](https://github.com/Spomky-Labs/otphp/releases/tag/11.5.2), today) - TOTP and HOTP one-time passwords.
 - [api-platform/core](https://github.com/api-platform/core) ([v5.0.11](https://github.com/api-platform/core/releases/tag/v5.0.11), 1 day ago) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
 - [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) ([5.3.18](https://github.com/web-auth/webauthn-framework/releases/tag/5.3.18), 1 day ago) - WebAuthn and passkeys for PHP and Symfony.
 - [web-token/jwt-framework](https://github.com/web-token/jwt-framework) ([4.3.1](https://github.com/web-token/jwt-framework/releases/tag/4.3.1), 1 day ago) - JSON Web Tokens: JWS, JWE and JWK.
@@ -72,7 +73,6 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 - [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.0](https://github.com/symfony/symfony/releases/tag/v8.2.0), 1 week ago) - The Symfony PHP framework
 - [symfony/mailer](https://github.com/symfony/mailer) ([v8.2.0](https://github.com/symfony/mailer/releases/tag/v8.2.0), 1 week ago) - Helps sending emails
 - [symfony/web-link](https://github.com/symfony/web-link) ([v8.2.0](https://github.com/symfony/web-link/releases/tag/v8.2.0), 1 week ago) - Manages links between resources
-- [symfony/web-profiler-bundle](https://github.com/symfony/web-profiler-bundle) ([v8.2.0](https://github.com/symfony/web-profiler-bundle/releases/tag/v8.2.0), 1 week ago) - Provides a development tool that gives detailed information about the execution of any request
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
