@@ -38,41 +38,41 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 #### 👷 Check out what I'm currently working on
 
 - [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) - Authorization for PHP and Symfony: decides whether a requester may act on a subject. (today)
+- [Spomky-Labs/aes-key-wrap](https://github.com/Spomky-Labs/aes-key-wrap) - AES key wrapping for PHP, RFC 3394 and RFC 5649. (today)
+- [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) - CBOR encoding and decoding. (today)
+- [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) - Device Bound Session Credentials for Symfony: sessions tied to hardware keys. (today)
 - [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) - The documentation of the open-source security libraries for PHP published by Slabs. (today)
 - [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) - TOTP and HOTP one-time passwords. (today)
 - [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) - X.509 certificates, ASN.1 and public key infrastructure. (today)
 - [Spomky-Labs/web-push](https://github.com/Spomky-Labs/web-push) - Web push notifications for PHP and Symfony. (today)
+- [web-auth/cose-lib](https://github.com/web-auth/cose-lib) - COSE signing, encryption and key management. (today)
 - [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) - WebAuthn and passkeys for PHP and Symfony. (today)
-- [web-token/jwt-framework](https://github.com/web-token/jwt-framework) - JSON Web Tokens: JWS, JWE and JWK. (today)
-- [FriendsOfPHP/security-advisories](https://github.com/FriendsOfPHP/security-advisories) - A database of PHP security advisories (1 day ago)
-- [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) - Device Bound Session Credentials for Symfony: sessions tied to hardware keys. (1 day ago)
-- [symfony/http-client](https://github.com/symfony/http-client) - Provides powerful methods to fetch HTTP resources synchronously or asynchronously (4 days ago)
 
 #### 🔨 My recent Pull Requests
 
+- [test: build the re-encoding of the certificate from its parsed parts](https://github.com/web-auth/cose-lib/pull/249) on [web-auth/cose-lib](https://github.com/web-auth/cose-lib) (today)
+- [Threat model: state the bounds of multi-dimensional arrays](https://github.com/Spomky-Labs/cbor-php/pull/208) on [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) (today)
+- [test(x509): stop asserting a fixed byte length on a random serial number](https://github.com/Spomky-Labs/pki-framework/pull/152) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (today)
+- [Merge 1.6.x into 1.7.x](https://github.com/Spomky-Labs/pki-framework/pull/151) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (today)
+- [ci: let Deptrac accept the symfony/rate-limiter dependency](https://github.com/Spomky-Labs/dbsc-bundle/pull/13) on [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) (today)
+- [ci: make the 0.3.x pipeline green again (ECS 13 sets, Rector)](https://github.com/Spomky-Labs/dbsc-bundle/pull/12) on [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) (today)
+- [fix(tag): read a CBOR sequence in linear time](https://github.com/Spomky-Labs/cbor-php/pull/206) on [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) (today)
 - [build: run the suite on the PHPUnit of the phpqa image](https://github.com/Spomky-Labs/access-control-framework/pull/36) on [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) (today)
 - [ci: run the QA tools from the phpqa image](https://github.com/Spomky-Labs/aes-key-wrap/pull/16) on [Spomky-Labs/aes-key-wrap](https://github.com/Spomky-Labs/aes-key-wrap) (today)
 - [ci: run the QA tools from the phpqa image (1.6.x)](https://github.com/Spomky-Labs/pki-framework/pull/149) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (today)
-- [build: drop "minimum-stability": "dev" from composer.json](https://github.com/Spomky-Labs/dbsc-bundle/pull/11) on [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) (today)
-- [ci: run the QA tools from the phpqa image](https://github.com/Spomky-Labs/pki-framework/pull/148) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (today)
-- [Add the OSS Scanner build and threat model](https://github.com/scheb/2fa/pull/334) on [scheb/2fa](https://github.com/scheb/2fa) (today)
-- [fix(cryptotypes): leave the caller's OpenSSL errors alone when deriving a public key](https://github.com/Spomky-Labs/pki-framework/pull/147) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (today)
-- [chore(ci): replace the Renovate workflow with Dependabot](https://github.com/web-token/jwt-framework/pull/844) on [web-token/jwt-framework](https://github.com/web-token/jwt-framework) (today)
-- [ci: repair the QA gates and the Symfony 8.2 Twig functions on 1.0.x](https://github.com/Spomky-Labs/access-control-framework/pull/35) on [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) (today)
-- [chore(ci): remove the Renovate workflow](https://github.com/web-auth/webauthn-framework/pull/1039) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
 
 #### 🔭 Latest releases I've contributed to
 
-- [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) ([11.5.2](https://github.com/Spomky-Labs/otphp/releases/tag/11.5.2), today) - TOTP and HOTP one-time passwords.
+- [Spomky-Labs/web-push](https://github.com/Spomky-Labs/web-push) ([3.3.0](https://github.com/Spomky-Labs/web-push/releases/tag/3.3.0), today) - Web push notifications for PHP and Symfony.
+- [web-auth/cose-lib](https://github.com/web-auth/cose-lib) ([4.9.0](https://github.com/web-auth/cose-lib/releases/tag/4.9.0), today) - COSE signing, encryption and key management.
+- [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) ([1.6.0](https://github.com/Spomky-Labs/pwa-bundle/releases/tag/1.6.0), today) - Progressive web apps for Symfony: manifest, service worker and offline support.
+- [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) ([3.5.0](https://github.com/Spomky-Labs/cbor-php/releases/tag/3.5.0), today) - CBOR encoding and decoding.
+- [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) ([11.6.0](https://github.com/Spomky-Labs/otphp/releases/tag/11.6.0), today) - TOTP and HOTP one-time passwords.
+- [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) ([1.6.4](https://github.com/Spomky-Labs/pki-framework/releases/tag/1.6.4), today) - X.509 certificates, ASN.1 and public key infrastructure.
 - [api-platform/core](https://github.com/api-platform/core) ([v5.0.11](https://github.com/api-platform/core/releases/tag/v5.0.11), 1 day ago) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
 - [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) ([5.3.18](https://github.com/web-auth/webauthn-framework/releases/tag/5.3.18), 1 day ago) - WebAuthn and passkeys for PHP and Symfony.
 - [web-token/jwt-framework](https://github.com/web-token/jwt-framework) ([4.3.1](https://github.com/web-token/jwt-framework/releases/tag/4.3.1), 1 day ago) - JSON Web Tokens: JWS, JWE and JWK.
 - [leo-gan/GLD.SerializerBenchmark](https://github.com/leo-gan/GLD.SerializerBenchmark) ([v0.8.0](https://github.com/leo-gan/GLD.SerializerBenchmark/releases/tag/v0.8.0), 2 days ago) - Serialization benchmarks (14 languages, ~30 standards, ~400 serializers), Compliance tests, Serialization 101–401 courses
-- [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) ([0.1.1](https://github.com/beffroi-auth/beffroi/releases/tag/0.1.1), 6 days ago) - Beffroi: an identity provider for the Symfony ecosystem. OAuth 2.0 / OpenID Connect first, pure-PHP components, one complete application.
-- [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) ([1.5.16](https://github.com/Spomky-Labs/pwa-bundle/releases/tag/1.5.16), 1 week ago) - Progressive web apps for Symfony: manifest, service worker and offline support.
-- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.0](https://github.com/symfony/symfony/releases/tag/v8.2.0), 1 week ago) - The Symfony PHP framework
-- [symfony/mailer](https://github.com/symfony/mailer) ([v8.2.0](https://github.com/symfony/mailer/releases/tag/v8.2.0), 1 week ago) - Helps sending emails
-- [symfony/web-link](https://github.com/symfony/web-link) ([v8.2.0](https://github.com/symfony/web-link/releases/tag/v8.2.0), 1 week ago) - Manages links between resources
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
