@@ -37,42 +37,42 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 👷 Check out what I'm currently working on
 
-- [FriendsOfPHP/security-advisories](https://github.com/FriendsOfPHP/security-advisories) - A database of PHP security advisories (today)
-- [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) - Device Bound Session Credentials for Symfony: sessions tied to hardware keys. (today)
-- [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) - The documentation of the open-source security libraries for PHP published by Slabs. (today)
-- [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) - WebAuthn and passkeys for PHP and Symfony. (today)
-- [web-token/jwt-framework](https://github.com/web-token/jwt-framework) - JSON Web Tokens: JWS, JWE and JWK. (today)
-- [beffroi-auth/application](https://github.com/beffroi-auth/application) - Read-only split of apps/beffroi of beffroi-auth/beffroi. The identity provider application of Beffroi: Symfony on FrankenPHP, its image set by the environment, the one way Beffroi is deployed. (5 days ago)
-- [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) - Beffroi: an identity provider for the Symfony ecosystem. OAuth 2.0 / OpenID Connect first, pure-PHP components, one complete application. (5 days ago)
-- [beffroi-auth/core](https://github.com/beffroi-auth/core) - Read-only split of src/core of beffroi-auth/beffroi. Identity core: tenants, users, credentials, linked identities, groups, authentication sessions, keys. Pure PHP. (5 days ago)
-- [beffroi-auth/docs](https://github.com/beffroi-auth/docs) - Documentation of Beffroi, an identity provider for the Symfony ecosystem: the application that is the provider, and the identity core, OAuth 2.0 and OpenID Connect, and SAML 2.0 it is built on. A static site on GitHub Pages, one branch per version. (5 days ago)
-- [beffroi-auth/oidc](https://github.com/beffroi-auth/oidc) - Read-only split of src/oidc of beffroi-auth/beffroi. OAuth 2.0 and OpenID Connect: clients, authorization requests, grants, tokens, discovery, JWKS, UserInfo, logout. Pure PHP. (5 days ago)
+- [FriendsOfPHP/security-advisories](https://github.com/FriendsOfPHP/security-advisories) - A database of PHP security advisories (1 day ago)
+- [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) - Device Bound Session Credentials for Symfony: sessions tied to hardware keys. (1 day ago)
+- [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) - The documentation of the open-source security libraries for PHP published by Slabs. (1 day ago)
+- [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) - WebAuthn and passkeys for PHP and Symfony. (1 day ago)
+- [web-token/jwt-framework](https://github.com/web-token/jwt-framework) - JSON Web Tokens: JWS, JWE and JWK. (1 day ago)
+- [beffroi-auth/application](https://github.com/beffroi-auth/application) - Read-only split of apps/beffroi of beffroi-auth/beffroi. The identity provider application of Beffroi: Symfony on FrankenPHP, its image set by the environment, the one way Beffroi is deployed. (6 days ago)
+- [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) - Beffroi: an identity provider for the Symfony ecosystem. OAuth 2.0 / OpenID Connect first, pure-PHP components, one complete application. (6 days ago)
+- [beffroi-auth/core](https://github.com/beffroi-auth/core) - Read-only split of src/core of beffroi-auth/beffroi. Identity core: tenants, users, credentials, linked identities, groups, authentication sessions, keys. Pure PHP. (6 days ago)
+- [beffroi-auth/docs](https://github.com/beffroi-auth/docs) - Documentation of Beffroi, an identity provider for the Symfony ecosystem: the application that is the provider, and the identity core, OAuth 2.0 and OpenID Connect, and SAML 2.0 it is built on. A static site on GitHub Pages, one branch per version. (6 days ago)
+- [beffroi-auth/oidc](https://github.com/beffroi-auth/oidc) - Read-only split of src/oidc of beffroi-auth/beffroi. OAuth 2.0 and OpenID Connect: clients, authorization requests, grants, tokens, discovery, JWKS, UserInfo, logout. Pure PHP. (6 days ago)
 
 #### 🔨 My recent Pull Requests
 
-- [docs(webauthn): the provider key of the webauthn firewall in 5.4](https://github.com/Spomky-Labs/docs/pull/57) on [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) (today)
-- [feat(symfony): let the webauthn authenticator name its user provider](https://github.com/web-auth/webauthn-framework/pull/1038) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
-- [docs(webauthn): the advisories fixed in 5.3.18 and the enterprise conveyance of 5.4](https://github.com/Spomky-Labs/docs/pull/56) on [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) (today)
-- [Add web-token/jwt-framework advisories of November and December 2026](https://github.com/FriendsOfPHP/security-advisories/pull/897) on [FriendsOfPHP/security-advisories](https://github.com/FriendsOfPHP/security-advisories) (today)
-- [fix(symfony)!: keep the enterprise attestation conveyance of the server](https://github.com/web-auth/webauthn-framework/pull/1037) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
-- [docs: list 4.3.x among the supported versions](https://github.com/web-token/jwt-framework/pull/839) on [web-token/jwt-framework](https://github.com/web-token/jwt-framework) (today)
-- [ci: keep the pipeline green with Symfony 8.2 and jwt-library 4.3](https://github.com/web-auth/webauthn-framework/pull/1036) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
-- [chore: Configure Renovate](https://github.com/Spomky-Labs/otphp/pull/313) on [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) (today)
-- [Add the OSS Scanner build and threat model](https://github.com/twigphp/Twig/pull/5057) on [twigphp/Twig](https://github.com/twigphp/Twig) (3 days ago)
-- [[Security][SecurityBundle] Add the SecurityOAuth component and deprecate the OAuth2 classes of security-http](https://github.com/symfony/symfony/pull/68584) on [symfony/symfony](https://github.com/symfony/symfony) (4 days ago)
+- [docs(webauthn): the provider key of the webauthn firewall in 5.4](https://github.com/Spomky-Labs/docs/pull/57) on [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) (1 day ago)
+- [feat(symfony): let the webauthn authenticator name its user provider](https://github.com/web-auth/webauthn-framework/pull/1038) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (1 day ago)
+- [docs(webauthn): the advisories fixed in 5.3.18 and the enterprise conveyance of 5.4](https://github.com/Spomky-Labs/docs/pull/56) on [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) (1 day ago)
+- [Add web-token/jwt-framework advisories of November and December 2026](https://github.com/FriendsOfPHP/security-advisories/pull/897) on [FriendsOfPHP/security-advisories](https://github.com/FriendsOfPHP/security-advisories) (1 day ago)
+- [fix(symfony)!: keep the enterprise attestation conveyance of the server](https://github.com/web-auth/webauthn-framework/pull/1037) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (1 day ago)
+- [docs: list 4.3.x among the supported versions](https://github.com/web-token/jwt-framework/pull/839) on [web-token/jwt-framework](https://github.com/web-token/jwt-framework) (1 day ago)
+- [ci: keep the pipeline green with Symfony 8.2 and jwt-library 4.3](https://github.com/web-auth/webauthn-framework/pull/1036) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (1 day ago)
+- [chore: Configure Renovate](https://github.com/Spomky-Labs/otphp/pull/313) on [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) (1 day ago)
+- [Add the OSS Scanner build and threat model](https://github.com/twigphp/Twig/pull/5057) on [twigphp/Twig](https://github.com/twigphp/Twig) (4 days ago)
+- [[Security][SecurityBundle] Add the SecurityOAuth component and deprecate the OAuth2 classes of security-http](https://github.com/symfony/symfony/pull/68584) on [symfony/symfony](https://github.com/symfony/symfony) (5 days ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) ([5.3.18](https://github.com/web-auth/webauthn-framework/releases/tag/5.3.18), today) - WebAuthn and passkeys for PHP and Symfony.
-- [web-token/jwt-framework](https://github.com/web-token/jwt-framework) ([4.3.1](https://github.com/web-token/jwt-framework/releases/tag/4.3.1), today) - JSON Web Tokens: JWS, JWE and JWK.
-- [leo-gan/GLD.SerializerBenchmark](https://github.com/leo-gan/GLD.SerializerBenchmark) ([v0.8.0](https://github.com/leo-gan/GLD.SerializerBenchmark/releases/tag/v0.8.0), 1 day ago) - Serialization benchmarks (14 languages, ~30 standards, ~400 serializers), Compliance tests, Serialization 101–401 courses
-- [api-platform/core](https://github.com/api-platform/core) ([v5.0.10](https://github.com/api-platform/core/releases/tag/v5.0.10), 1 day ago) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
-- [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) ([0.1.1](https://github.com/beffroi-auth/beffroi/releases/tag/0.1.1), 5 days ago) - Beffroi: an identity provider for the Symfony ecosystem. OAuth 2.0 / OpenID Connect first, pure-PHP components, one complete application.
-- [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) ([1.5.16](https://github.com/Spomky-Labs/pwa-bundle/releases/tag/1.5.16), 6 days ago) - Progressive web apps for Symfony: manifest, service worker and offline support.
-- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.0](https://github.com/symfony/symfony/releases/tag/v8.2.0), 6 days ago) - The Symfony PHP framework
-- [symfony/mailer](https://github.com/symfony/mailer) ([v8.2.0](https://github.com/symfony/mailer/releases/tag/v8.2.0), 6 days ago) - Helps sending emails
-- [symfony/web-link](https://github.com/symfony/web-link) ([v8.2.0](https://github.com/symfony/web-link/releases/tag/v8.2.0), 6 days ago) - Manages links between resources
-- [symfony/web-profiler-bundle](https://github.com/symfony/web-profiler-bundle) ([v8.2.0](https://github.com/symfony/web-profiler-bundle/releases/tag/v8.2.0), 6 days ago) - Provides a development tool that gives detailed information about the execution of any request
+- [api-platform/core](https://github.com/api-platform/core) ([v5.0.11](https://github.com/api-platform/core/releases/tag/v5.0.11), 1 day ago) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
+- [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) ([5.3.18](https://github.com/web-auth/webauthn-framework/releases/tag/5.3.18), 1 day ago) - WebAuthn and passkeys for PHP and Symfony.
+- [web-token/jwt-framework](https://github.com/web-token/jwt-framework) ([4.3.1](https://github.com/web-token/jwt-framework/releases/tag/4.3.1), 1 day ago) - JSON Web Tokens: JWS, JWE and JWK.
+- [leo-gan/GLD.SerializerBenchmark](https://github.com/leo-gan/GLD.SerializerBenchmark) ([v0.8.0](https://github.com/leo-gan/GLD.SerializerBenchmark/releases/tag/v0.8.0), 2 days ago) - Serialization benchmarks (14 languages, ~30 standards, ~400 serializers), Compliance tests, Serialization 101–401 courses
+- [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) ([0.1.1](https://github.com/beffroi-auth/beffroi/releases/tag/0.1.1), 6 days ago) - Beffroi: an identity provider for the Symfony ecosystem. OAuth 2.0 / OpenID Connect first, pure-PHP components, one complete application.
+- [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) ([1.5.16](https://github.com/Spomky-Labs/pwa-bundle/releases/tag/1.5.16), 1 week ago) - Progressive web apps for Symfony: manifest, service worker and offline support.
+- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.0](https://github.com/symfony/symfony/releases/tag/v8.2.0), 1 week ago) - The Symfony PHP framework
+- [symfony/mailer](https://github.com/symfony/mailer) ([v8.2.0](https://github.com/symfony/mailer/releases/tag/v8.2.0), 1 week ago) - Helps sending emails
+- [symfony/web-link](https://github.com/symfony/web-link) ([v8.2.0](https://github.com/symfony/web-link/releases/tag/v8.2.0), 1 week ago) - Manages links between resources
+- [symfony/web-profiler-bundle](https://github.com/symfony/web-profiler-bundle) ([v8.2.0](https://github.com/symfony/web-profiler-bundle/releases/tag/v8.2.0), 1 week ago) - Provides a development tool that gives detailed information about the execution of any request
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
