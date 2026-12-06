@@ -45,21 +45,21 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 - [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) - The documentation of the open-source security libraries for PHP published by Slabs. (1 day ago)
 - [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) - TOTP and HOTP one-time passwords. (1 day ago)
 - [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) - X.509 certificates, ASN.1 and public key infrastructure. (1 day ago)
+- [scheb/2fa](https://github.com/scheb/2fa) - Two-factor authentication for Symfony applications 🔐 (1 day ago)
 - [web-auth/cose-lib](https://github.com/web-auth/cose-lib) - COSE signing, encryption and key management. (1 day ago)
-- [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) - WebAuthn and passkeys for PHP and Symfony. (1 day ago)
 
 #### 🔨 My recent Pull Requests
 
-- [fix(cryptobridge): skip the EdDSA probe on runtimes where it cannot succeed](https://github.com/Spomky-Labs/pki-framework/pull/176) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (today)
-- [fix(cryptobridge): report an unloadable private key as a failed signature](https://github.com/Spomky-Labs/pki-framework/pull/175) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (today)
-- [fix(asn1): refuse a trailing newline in the arcs of a dotted OID](https://github.com/Spomky-Labs/pki-framework/pull/174) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (today)
-- [test(x509): build a v3 CA in the mismatch path tests and check the reason](https://github.com/Spomky-Labs/pki-framework/pull/173) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (today)
-- [fix(x509): count a negative policy counter as 0 during path validation](https://github.com/Spomky-Labs/pki-framework/pull/172) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (today)
-- [test: build the re-encoding of the certificate from its parsed parts](https://github.com/web-auth/cose-lib/pull/249) on [web-auth/cose-lib](https://github.com/web-auth/cose-lib) (1 day ago)
-- [Threat model: state the bounds of multi-dimensional arrays](https://github.com/Spomky-Labs/cbor-php/pull/208) on [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) (1 day ago)
-- [test(x509): stop asserting a fixed byte length on a random serial number](https://github.com/Spomky-Labs/pki-framework/pull/152) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (1 day ago)
-- [Merge 1.6.x into 1.7.x](https://github.com/Spomky-Labs/pki-framework/pull/151) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (1 day ago)
-- [ci: let Deptrac accept the symfony/rate-limiter dependency](https://github.com/Spomky-Labs/dbsc-bundle/pull/13) on [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) (1 day ago)
+- [fix(core): load the ML-DSA private keys of RFC 9881 in the both form](https://github.com/web-token/jwt-framework/pull/852) on [web-token/jwt-framework](https://github.com/web-token/jwt-framework) (today)
+- [feat(cryptotypes): support ML-DSA keys and signatures (RFC 9881)](https://github.com/Spomky-Labs/pki-framework/pull/200) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (today)
+- [feat(cryptobridge): verify RSASSA-PSS signatures](https://github.com/Spomky-Labs/pki-framework/pull/199) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (today)
+- [feat(asn1): budget on the number of elements decoded in one call](https://github.com/Spomky-Labs/pki-framework/pull/198) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (today)
+- [perf(asn1): keep the tag number of an identifier as an int](https://github.com/Spomky-Labs/pki-framework/pull/197) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (today)
+- [perf(x509): merge the targets of the AC targeting extension in one pass](https://github.com/Spomky-Labs/pki-framework/pull/196) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (today)
+- [feat(x501): deprecate malformed distinguished name strings](https://github.com/Spomky-Labs/pki-framework/pull/195) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (today)
+- [feat(x501): deprecate handling a space followed by a combining mark as a space](https://github.com/Spomky-Labs/pki-framework/pull/194) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (today)
+- [feat(x501): deprecate constructed strings in a name](https://github.com/Spomky-Labs/pki-framework/pull/193) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (today)
+- [feat(x509): deprecate SET OF elements not in DER order](https://github.com/Spomky-Labs/pki-framework/pull/192) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (today)
 
 #### 🔭 Latest releases I've contributed to
 
