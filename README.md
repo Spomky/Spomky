@@ -50,19 +50,20 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 🔨 My recent Pull Requests
 
+- [fix(cryptobridge): skip the EdDSA probe on runtimes where it cannot succeed](https://github.com/Spomky-Labs/pki-framework/pull/176) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (today)
+- [fix(cryptobridge): report an unloadable private key as a failed signature](https://github.com/Spomky-Labs/pki-framework/pull/175) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (today)
+- [fix(asn1): refuse a trailing newline in the arcs of a dotted OID](https://github.com/Spomky-Labs/pki-framework/pull/174) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (today)
+- [test(x509): build a v3 CA in the mismatch path tests and check the reason](https://github.com/Spomky-Labs/pki-framework/pull/173) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (today)
+- [fix(x509): count a negative policy counter as 0 during path validation](https://github.com/Spomky-Labs/pki-framework/pull/172) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (today)
 - [test: build the re-encoding of the certificate from its parsed parts](https://github.com/web-auth/cose-lib/pull/249) on [web-auth/cose-lib](https://github.com/web-auth/cose-lib) (1 day ago)
 - [Threat model: state the bounds of multi-dimensional arrays](https://github.com/Spomky-Labs/cbor-php/pull/208) on [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) (1 day ago)
 - [test(x509): stop asserting a fixed byte length on a random serial number](https://github.com/Spomky-Labs/pki-framework/pull/152) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (1 day ago)
 - [Merge 1.6.x into 1.7.x](https://github.com/Spomky-Labs/pki-framework/pull/151) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (1 day ago)
 - [ci: let Deptrac accept the symfony/rate-limiter dependency](https://github.com/Spomky-Labs/dbsc-bundle/pull/13) on [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) (1 day ago)
-- [ci: make the 0.3.x pipeline green again (ECS 13 sets, Rector)](https://github.com/Spomky-Labs/dbsc-bundle/pull/12) on [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) (1 day ago)
-- [fix(tag): read a CBOR sequence in linear time](https://github.com/Spomky-Labs/cbor-php/pull/206) on [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) (1 day ago)
-- [build: run the suite on the PHPUnit of the phpqa image](https://github.com/Spomky-Labs/access-control-framework/pull/36) on [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) (1 day ago)
-- [ci: run the QA tools from the phpqa image](https://github.com/Spomky-Labs/aes-key-wrap/pull/16) on [Spomky-Labs/aes-key-wrap](https://github.com/Spomky-Labs/aes-key-wrap) (1 day ago)
-- [ci: run the QA tools from the phpqa image (1.6.x)](https://github.com/Spomky-Labs/pki-framework/pull/149) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (1 day ago)
 
 #### 🔭 Latest releases I've contributed to
 
+- [Spomky-Labs/aes-key-wrap](https://github.com/Spomky-Labs/aes-key-wrap) ([v7.0.1](https://github.com/Spomky-Labs/aes-key-wrap/releases/tag/v7.0.1), today) - AES key wrapping for PHP, RFC 3394 and RFC 5649.
 - [Spomky-Labs/web-push](https://github.com/Spomky-Labs/web-push) ([3.3.0](https://github.com/Spomky-Labs/web-push/releases/tag/3.3.0), 1 day ago) - Web push notifications for PHP and Symfony.
 - [web-auth/cose-lib](https://github.com/web-auth/cose-lib) ([4.9.0](https://github.com/web-auth/cose-lib/releases/tag/4.9.0), 1 day ago) - COSE signing, encryption and key management.
 - [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) ([1.6.0](https://github.com/Spomky-Labs/pwa-bundle/releases/tag/1.6.0), 1 day ago) - Progressive web apps for Symfony: manifest, service worker and offline support.
@@ -72,7 +73,6 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 - [api-platform/core](https://github.com/api-platform/core) ([v5.0.11](https://github.com/api-platform/core/releases/tag/v5.0.11), 2 days ago) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
 - [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) ([5.3.18](https://github.com/web-auth/webauthn-framework/releases/tag/5.3.18), 2 days ago) - WebAuthn and passkeys for PHP and Symfony.
 - [web-token/jwt-framework](https://github.com/web-token/jwt-framework) ([4.3.1](https://github.com/web-token/jwt-framework/releases/tag/4.3.1), 2 days ago) - JSON Web Tokens: JWS, JWE and JWK.
-- [leo-gan/GLD.SerializerBenchmark](https://github.com/leo-gan/GLD.SerializerBenchmark) ([v0.8.0](https://github.com/leo-gan/GLD.SerializerBenchmark/releases/tag/v0.8.0), 3 days ago) - Serialization benchmarks (14 languages, ~30 standards, ~400 serializers), Compliance tests, Serialization 101–401 courses
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
