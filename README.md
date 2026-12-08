@@ -50,19 +50,20 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 🔨 My recent Pull Requests
 
-- [Fill the gaps the 3.10 audit found in the documentation](https://github.com/nelmio/NelmioSecurityBundle/pull/485) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (today)
-- [Treat the services of the CSP report logger set to null as their default](https://github.com/nelmio/NelmioSecurityBundle/pull/484) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (today)
-- [Send a value directive set to true without a value again, and deprecate it](https://github.com/nelmio/NelmioSecurityBundle/pull/483) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (today)
-- [Announce the removal of the tag argument of CSPNode in 4.0](https://github.com/nelmio/NelmioSecurityBundle/pull/482) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (1 day ago)
-- [Stop requiring symfony/deprecation-contracts and remove the 3.10 versionadded markers](https://github.com/nelmio/NelmioSecurityBundle/pull/481) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (1 day ago)
-- [Merge 3.10.x into 4.0.x](https://github.com/nelmio/NelmioSecurityBundle/pull/480) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (1 day ago)
-- [Merge 3.9.x into 3.10.x](https://github.com/nelmio/NelmioSecurityBundle/pull/479) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (1 day ago)
-- [Remove ua-parser/uap-php](https://github.com/nelmio/NelmioSecurityBundle/pull/478) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (1 day ago)
-- [Deprecate the user agent parser of the browser bugs noise detector](https://github.com/nelmio/NelmioSecurityBundle/pull/477) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (1 day ago)
-- [Document the target validator, the test assertions and the requirements](https://github.com/nelmio/NelmioSecurityBundle/pull/476) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (1 day ago)
+- [Test the report logger context, the filter wiring, the security check output and the profiler hints](https://github.com/nelmio/NelmioSecurityBundle/pull/533) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (today)
+- [Document the two behaviour changes of 3.9.1](https://github.com/nelmio/NelmioSecurityBundle/pull/532) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (today)
+- [[WebProfilerBundle] Document the csp_unsafe_inline_fallback option](https://github.com/symfony/symfony-docs/pull/23593) on [symfony/symfony-docs](https://github.com/symfony/symfony-docs) (today)
+- [Merge 3.10.x into 4.0.x: #522 to #527 and #530](https://github.com/nelmio/NelmioSecurityBundle/pull/531) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (today)
+- [Deprecate ignoring the security checks that 4.0 removes](https://github.com/nelmio/NelmioSecurityBundle/pull/530) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (today)
+- [Declare psr/log, which the bundle uses directly](https://github.com/nelmio/NelmioSecurityBundle/pull/529) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (today)
+- [Keep accepting nonce.shared: false and known_fields_only: true](https://github.com/nelmio/NelmioSecurityBundle/pull/528) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (today)
+- [Tell that 4.0 still accepts nonce.shared: false and known_fields_only: true](https://github.com/nelmio/NelmioSecurityBundle/pull/527) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (today)
+- [Deprecate the browsing_topics and attribution_reporting permissions policies](https://github.com/nelmio/NelmioSecurityBundle/pull/526) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (today)
+- [Deprecate the ALLOW-FROM value of the clickjacking paths](https://github.com/nelmio/NelmioSecurityBundle/pull/525) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (today)
 
 #### 🔭 Latest releases I've contributed to
 
+- [api-platform/core](https://github.com/api-platform/core) ([v5.0.12](https://github.com/api-platform/core/releases/tag/v5.0.12), today) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
 - [Spomky-Labs/web-push](https://github.com/Spomky-Labs/web-push) ([3.1.3](https://github.com/Spomky-Labs/web-push/releases/tag/3.1.3), 1 day ago) - Web push notifications for PHP and Symfony.
 - [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) ([1.3.8](https://github.com/Spomky-Labs/pwa-bundle/releases/tag/1.3.8), 1 day ago) - Progressive web apps for Symfony: manifest, service worker and offline support.
 - [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) ([11.4.6](https://github.com/Spomky-Labs/otphp/releases/tag/11.4.6), 1 day ago) - TOTP and HOTP one-time passwords.
@@ -72,7 +73,6 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 - [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) ([1.5.1](https://github.com/Spomky-Labs/pki-framework/releases/tag/1.5.1), 1 day ago) - X.509 certificates, ASN.1 and public key infrastructure.
 - [leo-gan/GLD.SerializerBenchmark](https://github.com/leo-gan/GLD.SerializerBenchmark) ([v0.9.0](https://github.com/leo-gan/GLD.SerializerBenchmark/releases/tag/v0.9.0), 1 day ago) - Serialization benchmarks (14 languages, ~30 standards, ~400 serializers), Compliance tests, Serialization 101–401 courses
 - [Spomky-Labs/aes-key-wrap](https://github.com/Spomky-Labs/aes-key-wrap) ([v7.0.1](https://github.com/Spomky-Labs/aes-key-wrap/releases/tag/v7.0.1), 2 days ago) - AES key wrapping for PHP, RFC 3394 and RFC 5649.
-- [api-platform/core](https://github.com/api-platform/core) ([v5.0.11](https://github.com/api-platform/core/releases/tag/v5.0.11), 4 days ago) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
