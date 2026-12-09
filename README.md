@@ -37,42 +37,42 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 👷 Check out what I'm currently working on
 
-- [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) - Adds extra security-related features in your Symfony application (today)
-- [FriendsOfPHP/security-advisories](https://github.com/FriendsOfPHP/security-advisories) - A database of PHP security advisories (1 day ago)
-- [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) - Authorization for PHP and Symfony: decides whether a requester may act on a subject. (1 day ago)
-- [Spomky-Labs/aes-key-wrap](https://github.com/Spomky-Labs/aes-key-wrap) - AES key wrapping for PHP, RFC 3394 and RFC 5649. (1 day ago)
-- [Spomky-Labs/brand](https://github.com/Spomky-Labs/brand) - The brand and visual identity of Slabs: logotype, project marks, palette, typefaces and templates. (1 day ago)
-- [Spomky-Labs/cbor-bundle](https://github.com/Spomky-Labs/cbor-bundle) - The Symfony bundle of CBOR PHP. (1 day ago)
-- [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) - CBOR encoding and decoding. (1 day ago)
-- [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) - Device Bound Session Credentials for Symfony: sessions tied to hardware keys. (1 day ago)
-- [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) - The documentation of the open-source security libraries for PHP published by Slabs. (1 day ago)
-- [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) - TOTP and HOTP one-time passwords. (1 day ago)
+- [Spomky/nelmio-security-demo](https://github.com/Spomky/nelmio-security-demo) - A Symfony application showing the features of NelmioSecurityBundle 4.0, one page per feature (1 day ago)
+- [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) - Adds extra security-related features in your Symfony application (1 day ago)
+- [FriendsOfPHP/security-advisories](https://github.com/FriendsOfPHP/security-advisories) - A database of PHP security advisories (2 days ago)
+- [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) - Authorization for PHP and Symfony: decides whether a requester may act on a subject. (2 days ago)
+- [Spomky-Labs/aes-key-wrap](https://github.com/Spomky-Labs/aes-key-wrap) - AES key wrapping for PHP, RFC 3394 and RFC 5649. (2 days ago)
+- [Spomky-Labs/brand](https://github.com/Spomky-Labs/brand) - The brand and visual identity of Slabs: logotype, project marks, palette, typefaces and templates. (2 days ago)
+- [Spomky-Labs/cbor-bundle](https://github.com/Spomky-Labs/cbor-bundle) - The Symfony bundle of CBOR PHP. (2 days ago)
+- [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) - CBOR encoding and decoding. (2 days ago)
+- [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) - Device Bound Session Credentials for Symfony: sessions tied to hardware keys. (2 days ago)
+- [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) - The documentation of the open-source security libraries for PHP published by Slabs. (2 days ago)
 
 #### 🔨 My recent Pull Requests
 
-- [Test the report logger context, the filter wiring, the security check output and the profiler hints](https://github.com/nelmio/NelmioSecurityBundle/pull/533) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (today)
-- [Document the two behaviour changes of 3.9.1](https://github.com/nelmio/NelmioSecurityBundle/pull/532) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (today)
-- [[WebProfilerBundle] Document the csp_unsafe_inline_fallback option](https://github.com/symfony/symfony-docs/pull/23593) on [symfony/symfony-docs](https://github.com/symfony/symfony-docs) (today)
-- [Merge 3.10.x into 4.0.x: #522 to #527 and #530](https://github.com/nelmio/NelmioSecurityBundle/pull/531) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (today)
-- [Deprecate ignoring the security checks that 4.0 removes](https://github.com/nelmio/NelmioSecurityBundle/pull/530) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (today)
-- [Declare psr/log, which the bundle uses directly](https://github.com/nelmio/NelmioSecurityBundle/pull/529) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (today)
-- [Keep accepting nonce.shared: false and known_fields_only: true](https://github.com/nelmio/NelmioSecurityBundle/pull/528) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (today)
-- [Tell that 4.0 still accepts nonce.shared: false and known_fields_only: true](https://github.com/nelmio/NelmioSecurityBundle/pull/527) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (today)
-- [Deprecate the browsing_topics and attribution_reporting permissions policies](https://github.com/nelmio/NelmioSecurityBundle/pull/526) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (today)
-- [Deprecate the ALLOW-FROM value of the clickjacking paths](https://github.com/nelmio/NelmioSecurityBundle/pull/525) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (today)
+- [Merge 3.10.x into 4.0.x: v3.9.1 (GHSA-f85x-mfc7-pr23, GHSA-vr6f-wp77-h82w)](https://github.com/nelmio/NelmioSecurityBundle/pull/551) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (1 day ago)
+- [Merge 3.9.x into 3.10.x: v3.9.1 (GHSA-f85x-mfc7-pr23, GHSA-vr6f-wp77-h82w)](https://github.com/nelmio/NelmioSecurityBundle/pull/550) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (1 day ago)
+- [Document the 3.10 options 4.0 still accepts and the PHPUnit versions of the assertions](https://github.com/nelmio/NelmioSecurityBundle/pull/549) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (1 day ago)
+- [Fail the tests on the deprecations the bundle triggers or causes](https://github.com/nelmio/NelmioSecurityBundle/pull/548) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (1 day ago)
+- [Merge 3.10.x into 4.0.x: #533, #534, #537 and #539 to #545](https://github.com/nelmio/NelmioSecurityBundle/pull/547) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (1 day ago)
+- [Merge 3.9.x into 3.10.x: #542, #543, #544 and #545](https://github.com/nelmio/NelmioSecurityBundle/pull/546) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (1 day ago)
+- [Document the defaults and constraints of the configuration left unstated](https://github.com/nelmio/NelmioSecurityBundle/pull/545) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (1 day ago)
+- [Compile the hash of the cspscript and cspstyle tags as a PHP string (backport of #520)](https://github.com/nelmio/NelmioSecurityBundle/pull/544) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (1 day ago)
+- [Match the path rules against the decoded path and the path after the front controller (backport of #487 and #495)](https://github.com/nelmio/NelmioSecurityBundle/pull/543) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (1 day ago)
+- [Remove the flexible SSL login listener once the login is handled (backport of #488 and #496)](https://github.com/nelmio/NelmioSecurityBundle/pull/542) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (1 day ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [api-platform/core](https://github.com/api-platform/core) ([v5.0.12](https://github.com/api-platform/core/releases/tag/v5.0.12), today) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
-- [Spomky-Labs/web-push](https://github.com/Spomky-Labs/web-push) ([3.1.3](https://github.com/Spomky-Labs/web-push/releases/tag/3.1.3), 1 day ago) - Web push notifications for PHP and Symfony.
-- [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) ([1.3.8](https://github.com/Spomky-Labs/pwa-bundle/releases/tag/1.3.8), 1 day ago) - Progressive web apps for Symfony: manifest, service worker and offline support.
-- [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) ([11.4.6](https://github.com/Spomky-Labs/otphp/releases/tag/11.4.6), 1 day ago) - TOTP and HOTP one-time passwords.
-- [web-token/jwt-framework](https://github.com/web-token/jwt-framework) ([4.1.12](https://github.com/web-token/jwt-framework/releases/tag/4.1.12), 1 day ago) - JSON Web Tokens: JWS, JWE and JWK.
-- [web-auth/cose-lib](https://github.com/web-auth/cose-lib) ([4.1.4](https://github.com/web-auth/cose-lib/releases/tag/4.1.4), 1 day ago) - COSE signing, encryption and key management.
-- [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) ([3.3.6](https://github.com/Spomky-Labs/cbor-php/releases/tag/3.3.6), 1 day ago) - CBOR encoding and decoding.
-- [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) ([1.5.1](https://github.com/Spomky-Labs/pki-framework/releases/tag/1.5.1), 1 day ago) - X.509 certificates, ASN.1 and public key infrastructure.
-- [leo-gan/GLD.SerializerBenchmark](https://github.com/leo-gan/GLD.SerializerBenchmark) ([v0.9.0](https://github.com/leo-gan/GLD.SerializerBenchmark/releases/tag/v0.9.0), 1 day ago) - Serialization benchmarks (14 languages, ~30 standards, ~400 serializers), Compliance tests, Serialization 101–401 courses
-- [Spomky-Labs/aes-key-wrap](https://github.com/Spomky-Labs/aes-key-wrap) ([v7.0.1](https://github.com/Spomky-Labs/aes-key-wrap/releases/tag/v7.0.1), 2 days ago) - AES key wrapping for PHP, RFC 3394 and RFC 5649.
+- [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) ([v3.9.1](https://github.com/nelmio/NelmioSecurityBundle/releases/tag/v3.9.1), 1 day ago) - Adds extra security-related features in your Symfony application
+- [api-platform/core](https://github.com/api-platform/core) ([v5.0.13](https://github.com/api-platform/core/releases/tag/v5.0.13), 1 day ago) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
+- [Spomky-Labs/web-push](https://github.com/Spomky-Labs/web-push) ([3.1.3](https://github.com/Spomky-Labs/web-push/releases/tag/3.1.3), 2 days ago) - Web push notifications for PHP and Symfony.
+- [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) ([1.3.8](https://github.com/Spomky-Labs/pwa-bundle/releases/tag/1.3.8), 2 days ago) - Progressive web apps for Symfony: manifest, service worker and offline support.
+- [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) ([11.4.6](https://github.com/Spomky-Labs/otphp/releases/tag/11.4.6), 2 days ago) - TOTP and HOTP one-time passwords.
+- [web-token/jwt-framework](https://github.com/web-token/jwt-framework) ([4.1.12](https://github.com/web-token/jwt-framework/releases/tag/4.1.12), 2 days ago) - JSON Web Tokens: JWS, JWE and JWK.
+- [web-auth/cose-lib](https://github.com/web-auth/cose-lib) ([4.1.4](https://github.com/web-auth/cose-lib/releases/tag/4.1.4), 2 days ago) - COSE signing, encryption and key management.
+- [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) ([3.3.6](https://github.com/Spomky-Labs/cbor-php/releases/tag/3.3.6), 2 days ago) - CBOR encoding and decoding.
+- [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) ([1.5.1](https://github.com/Spomky-Labs/pki-framework/releases/tag/1.5.1), 2 days ago) - X.509 certificates, ASN.1 and public key infrastructure.
+- [leo-gan/GLD.SerializerBenchmark](https://github.com/leo-gan/GLD.SerializerBenchmark) ([v0.9.0](https://github.com/leo-gan/GLD.SerializerBenchmark/releases/tag/v0.9.0), 2 days ago) - Serialization benchmarks (14 languages, ~30 standards, ~400 serializers), Compliance tests, Serialization 101–401 courses
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
