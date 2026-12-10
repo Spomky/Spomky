@@ -63,16 +63,16 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 🔭 Latest releases I've contributed to
 
-- [jakzal/toolbox](https://github.com/jakzal/toolbox) ([v1.113.0](https://github.com/jakzal/toolbox/releases/tag/v1.113.0), 1 day ago) - Helps to discover and install tools
-- [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) ([v3.9.1](https://github.com/nelmio/NelmioSecurityBundle/releases/tag/v3.9.1), 2 days ago) - Adds extra security-related features in your Symfony application
-- [api-platform/core](https://github.com/api-platform/core) ([v5.0.13](https://github.com/api-platform/core/releases/tag/v5.0.13), 2 days ago) - The server component of API Platform: hypermedia and GraphQL APIs in minutes
-- [Spomky-Labs/web-push](https://github.com/Spomky-Labs/web-push) ([3.1.3](https://github.com/Spomky-Labs/web-push/releases/tag/3.1.3), 3 days ago) - Web push notifications for PHP and Symfony.
-- [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) ([1.3.8](https://github.com/Spomky-Labs/pwa-bundle/releases/tag/1.3.8), 3 days ago) - Progressive web apps for Symfony: manifest, service worker and offline support.
-- [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) ([11.4.6](https://github.com/Spomky-Labs/otphp/releases/tag/11.4.6), 3 days ago) - TOTP and HOTP one-time passwords.
-- [web-token/jwt-framework](https://github.com/web-token/jwt-framework) ([4.1.12](https://github.com/web-token/jwt-framework/releases/tag/4.1.12), 3 days ago) - JSON Web Tokens: JWS, JWE and JWK.
-- [web-auth/cose-lib](https://github.com/web-auth/cose-lib) ([4.1.4](https://github.com/web-auth/cose-lib/releases/tag/4.1.4), 3 days ago) - COSE signing, encryption and key management.
-- [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) ([3.3.6](https://github.com/Spomky-Labs/cbor-php/releases/tag/3.3.6), 3 days ago) - CBOR encoding and decoding.
-- [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) ([1.5.1](https://github.com/Spomky-Labs/pki-framework/releases/tag/1.5.1), 3 days ago) - X.509 certificates, ASN.1 and public key infrastructure.
+- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.1](https://github.com/symfony/symfony/releases/tag/v8.2.1), today) - The Symfony PHP framework
+- [symfony/web-link](https://github.com/symfony/web-link) ([v8.2.1](https://github.com/symfony/web-link/releases/tag/v8.2.1), today) - Manages links between resources
+- [symfony/mime](https://github.com/symfony/mime) ([v8.2.1](https://github.com/symfony/mime/releases/tag/v8.2.1), today) - Allows manipulating MIME messages
+- [symfony/security-bundle](https://github.com/symfony/security-bundle) ([v8.2.1](https://github.com/symfony/security-bundle/releases/tag/v8.2.1), today) - Provides a tight integration of the Security component into the Symfony full-stack framework
+- [symfony/validator](https://github.com/symfony/validator) ([v8.2.1](https://github.com/symfony/validator/releases/tag/v8.2.1), today) - Provides tools to validate values
+- [symfony/doctrine-dbal-key-management](https://github.com/symfony/doctrine-dbal-key-management) ([v8.2.1](https://github.com/symfony/doctrine-dbal-key-management/releases/tag/v8.2.1), today) - Symfony Doctrine DBAL Key Management Bridge
+- [symfony/security-http](https://github.com/symfony/security-http) ([v8.2.1](https://github.com/symfony/security-http/releases/tag/v8.2.1), today) - Symfony Security Component - HTTP Integration
+- [symfony/dependency-injection](https://github.com/symfony/dependency-injection) ([v8.2.1](https://github.com/symfony/dependency-injection/releases/tag/v8.2.1), today) - Allows you to standardize and centralize the way objects are constructed in your application
+- [symfony/security-core](https://github.com/symfony/security-core) ([v8.2.1](https://github.com/symfony/security-core/releases/tag/v8.2.1), today) - Symfony Security Component - Core Library
+- [symfony/doctrine-orm-key-management](https://github.com/symfony/doctrine-orm-key-management) ([v8.2.1](https://github.com/symfony/doctrine-orm-key-management/releases/tag/v8.2.1), today) - Symfony Doctrine ORM Key Management Bridge
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
