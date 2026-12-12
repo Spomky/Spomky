@@ -37,6 +37,9 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 👷 Check out what I'm currently working on
 
+- [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) - X.509 certificates, ASN.1 and public key infrastructure. (today)
+- [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) - WebAuthn and passkeys for PHP and Symfony. (today)
+- [web-token/jwt-framework](https://github.com/web-token/jwt-framework) - JSON Web Tokens: JWS, JWE and JWK. (today)
 - [Spomky/nelmio-security-demo](https://github.com/Spomky/nelmio-security-demo) - A Symfony application showing the features of NelmioSecurityBundle 4.0, one page per feature (4 days ago)
 - [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) - Adds extra security-related features in your Symfony application (4 days ago)
 - [FriendsOfPHP/security-advisories](https://github.com/FriendsOfPHP/security-advisories) - A database of PHP security advisories (5 days ago)
@@ -44,27 +47,25 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 - [Spomky-Labs/aes-key-wrap](https://github.com/Spomky-Labs/aes-key-wrap) - AES key wrapping for PHP, RFC 3394 and RFC 5649. (5 days ago)
 - [Spomky-Labs/brand](https://github.com/Spomky-Labs/brand) - The brand and visual identity of Slabs: logotype, project marks, palette, typefaces and templates. (5 days ago)
 - [Spomky-Labs/cbor-bundle](https://github.com/Spomky-Labs/cbor-bundle) - The Symfony bundle of CBOR PHP. (5 days ago)
-- [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) - CBOR encoding and decoding. (5 days ago)
-- [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) - Device Bound Session Credentials for Symfony: sessions tied to hardware keys. (5 days ago)
-- [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) - The documentation of the open-source security libraries for PHP published by Slabs. (5 days ago)
 
 #### 🔨 My recent Pull Requests
 
+- [List the routes whose controller attributes relax a policy](https://github.com/nelmio/NelmioSecurityBundle/pull/558) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (today)
+- [Read every Reporting API report type, not only CSP violations](https://github.com/nelmio/NelmioSecurityBundle/pull/557) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (today)
+- [Let a page change its Permissions-Policy, X-Frame-Options and Referrer-Policy](https://github.com/nelmio/NelmioSecurityBundle/pull/556) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (today)
+- [Let a page change its Content Security Policy](https://github.com/nelmio/NelmioSecurityBundle/pull/555) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (today)
+- [Document the HTTPS and CORS requirements of the reporting endpoints](https://github.com/nelmio/NelmioSecurityBundle/pull/554) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (today)
+- [Keep the security headers the response already carries](https://github.com/nelmio/NelmioSecurityBundle/pull/553) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (today)
+- [Add the OSS Scanner build and threat model](https://github.com/Sylius/Sylius/pull/19411) on [Sylius/Sylius](https://github.com/Sylius/Sylius) (today)
 - [chore(security): remove the OSS Scanner build and threat model](https://github.com/Spomky-Labs/aes-key-wrap/pull/23) on [Spomky-Labs/aes-key-wrap](https://github.com/Spomky-Labs/aes-key-wrap) (1 day ago)
 - [chore(security): remove the OSS Scanner build and threat model](https://github.com/Spomky-Labs/aes-key-wrap/pull/22) on [Spomky-Labs/aes-key-wrap](https://github.com/Spomky-Labs/aes-key-wrap) (1 day ago)
 - [chore(security): remove the OSS Scanner build and threat model](https://github.com/Spomky-Labs/aes-key-wrap/pull/21) on [Spomky-Labs/aes-key-wrap](https://github.com/Spomky-Labs/aes-key-wrap) (1 day ago)
-- [chore(security): remove the OSS Scanner build and threat model](https://github.com/Spomky-Labs/pki-framework/pull/224) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (1 day ago)
-- [chore(security): remove the OSS Scanner build and threat model](https://github.com/Spomky-Labs/cbor-php/pull/216) on [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) (1 day ago)
-- [chore(security): remove the OSS Scanner build and threat model](https://github.com/Spomky-Labs/cbor-php/pull/215) on [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) (1 day ago)
-- [chore(security): remove the OSS Scanner build and threat model](https://github.com/web-auth/cose-lib/pull/258) on [web-auth/cose-lib](https://github.com/web-auth/cose-lib) (1 day ago)
-- [chore(security): remove the OSS Scanner build and threat model](https://github.com/web-auth/cose-lib/pull/257) on [web-auth/cose-lib](https://github.com/web-auth/cose-lib) (1 day ago)
-- [chore(security): leave the CBOR nesting depth to cbor-php in the threat model](https://github.com/web-auth/webauthn-framework/pull/1059) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (1 day ago)
-- [chore(security): keep the threat model properties on untrusted input](https://github.com/Spomky-Labs/otphp/pull/322) on [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) (1 day ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [DamienHarper/auditor-bundle](https://github.com/DamienHarper/auditor-bundle) ([8.1.0](https://github.com/DamienHarper/auditor-bundle/releases/tag/8.1.0), 1 day ago) - The missing audit log library
-- [DamienHarper/auditor](https://github.com/DamienHarper/auditor) ([5.1.0](https://github.com/DamienHarper/auditor/releases/tag/5.1.0), 1 day ago) - auditor, the missing audit log library
+- [DamienHarper/auditor-bundle](https://github.com/DamienHarper/auditor-bundle) ([8.1.1](https://github.com/DamienHarper/auditor-bundle/releases/tag/8.1.1), today) - The missing audit log library
+- [DamienHarper/auditor](https://github.com/DamienHarper/auditor) ([5.1.1](https://github.com/DamienHarper/auditor/releases/tag/5.1.1), today) - auditor, the missing audit log library
+- [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) ([5.3.19](https://github.com/web-auth/webauthn-framework/releases/tag/5.3.19), today) - WebAuthn and passkeys for PHP and Symfony.
 - [leo-gan/GLD.SerializerBenchmark](https://github.com/leo-gan/GLD.SerializerBenchmark) ([v0.10.0](https://github.com/leo-gan/GLD.SerializerBenchmark/releases/tag/v0.10.0), 1 day ago) - Serialization benchmarks (14 languages, ~30 standards, ~400 serializers), Compliance tests, Serialization 101–401 courses
 - [scheb/2fa](https://github.com/scheb/2fa) ([v7.16.1](https://github.com/scheb/2fa/releases/tag/v7.16.1), 2 days ago) - Two-factor authentication for Symfony applications 🔐
 - [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.1](https://github.com/symfony/symfony/releases/tag/v8.2.1), 2 days ago) - The Symfony PHP framework
@@ -72,7 +73,6 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 - [symfony/mime](https://github.com/symfony/mime) ([v8.2.1](https://github.com/symfony/mime/releases/tag/v8.2.1), 2 days ago) - Allows manipulating MIME messages
 - [symfony/security-bundle](https://github.com/symfony/security-bundle) ([v8.2.1](https://github.com/symfony/security-bundle/releases/tag/v8.2.1), 2 days ago) - Provides a tight integration of the Security component into the Symfony full-stack framework
 - [symfony/validator](https://github.com/symfony/validator) ([v8.2.1](https://github.com/symfony/validator/releases/tag/v8.2.1), 2 days ago) - Provides tools to validate values
-- [symfony/doctrine-dbal-key-management](https://github.com/symfony/doctrine-dbal-key-management) ([v8.2.1](https://github.com/symfony/doctrine-dbal-key-management/releases/tag/v8.2.1), 2 days ago) - Symfony Doctrine DBAL Key Management Bridge
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
