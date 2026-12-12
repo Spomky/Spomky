@@ -37,42 +37,42 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 👷 Check out what I'm currently working on
 
-- [Spomky/nelmio-security-demo](https://github.com/Spomky/nelmio-security-demo) - A Symfony application showing the features of NelmioSecurityBundle 4.0, one page per feature (3 days ago)
-- [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) - Adds extra security-related features in your Symfony application (3 days ago)
-- [FriendsOfPHP/security-advisories](https://github.com/FriendsOfPHP/security-advisories) - A database of PHP security advisories (4 days ago)
-- [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) - Authorization for PHP and Symfony: decides whether a requester may act on a subject. (4 days ago)
-- [Spomky-Labs/aes-key-wrap](https://github.com/Spomky-Labs/aes-key-wrap) - AES key wrapping for PHP, RFC 3394 and RFC 5649. (4 days ago)
-- [Spomky-Labs/brand](https://github.com/Spomky-Labs/brand) - The brand and visual identity of Slabs: logotype, project marks, palette, typefaces and templates. (4 days ago)
-- [Spomky-Labs/cbor-bundle](https://github.com/Spomky-Labs/cbor-bundle) - The Symfony bundle of CBOR PHP. (4 days ago)
-- [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) - CBOR encoding and decoding. (4 days ago)
-- [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) - Device Bound Session Credentials for Symfony: sessions tied to hardware keys. (4 days ago)
-- [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) - The documentation of the open-source security libraries for PHP published by Slabs. (4 days ago)
+- [Spomky/nelmio-security-demo](https://github.com/Spomky/nelmio-security-demo) - A Symfony application showing the features of NelmioSecurityBundle 4.0, one page per feature (4 days ago)
+- [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) - Adds extra security-related features in your Symfony application (4 days ago)
+- [FriendsOfPHP/security-advisories](https://github.com/FriendsOfPHP/security-advisories) - A database of PHP security advisories (5 days ago)
+- [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) - Authorization for PHP and Symfony: decides whether a requester may act on a subject. (5 days ago)
+- [Spomky-Labs/aes-key-wrap](https://github.com/Spomky-Labs/aes-key-wrap) - AES key wrapping for PHP, RFC 3394 and RFC 5649. (5 days ago)
+- [Spomky-Labs/brand](https://github.com/Spomky-Labs/brand) - The brand and visual identity of Slabs: logotype, project marks, palette, typefaces and templates. (5 days ago)
+- [Spomky-Labs/cbor-bundle](https://github.com/Spomky-Labs/cbor-bundle) - The Symfony bundle of CBOR PHP. (5 days ago)
+- [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) - CBOR encoding and decoding. (5 days ago)
+- [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) - Device Bound Session Credentials for Symfony: sessions tied to hardware keys. (5 days ago)
+- [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) - The documentation of the open-source security libraries for PHP published by Slabs. (5 days ago)
 
 #### 🔨 My recent Pull Requests
 
-- [Merge 3.10.x into 4.0.x: v3.9.1 (GHSA-f85x-mfc7-pr23, GHSA-vr6f-wp77-h82w)](https://github.com/nelmio/NelmioSecurityBundle/pull/551) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (3 days ago)
-- [Merge 3.9.x into 3.10.x: v3.9.1 (GHSA-f85x-mfc7-pr23, GHSA-vr6f-wp77-h82w)](https://github.com/nelmio/NelmioSecurityBundle/pull/550) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (3 days ago)
-- [Document the 3.10 options 4.0 still accepts and the PHPUnit versions of the assertions](https://github.com/nelmio/NelmioSecurityBundle/pull/549) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (3 days ago)
-- [Fail the tests on the deprecations the bundle triggers or causes](https://github.com/nelmio/NelmioSecurityBundle/pull/548) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (3 days ago)
-- [Merge 3.10.x into 4.0.x: #533, #534, #537 and #539 to #545](https://github.com/nelmio/NelmioSecurityBundle/pull/547) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (3 days ago)
-- [Merge 3.9.x into 3.10.x: #542, #543, #544 and #545](https://github.com/nelmio/NelmioSecurityBundle/pull/546) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (3 days ago)
-- [Document the defaults and constraints of the configuration left unstated](https://github.com/nelmio/NelmioSecurityBundle/pull/545) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (3 days ago)
-- [Compile the hash of the cspscript and cspstyle tags as a PHP string (backport of #520)](https://github.com/nelmio/NelmioSecurityBundle/pull/544) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (3 days ago)
-- [Match the path rules against the decoded path and the path after the front controller (backport of #487 and #495)](https://github.com/nelmio/NelmioSecurityBundle/pull/543) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (3 days ago)
-- [Remove the flexible SSL login listener once the login is handled (backport of #488 and #496)](https://github.com/nelmio/NelmioSecurityBundle/pull/542) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (3 days ago)
+- [chore(security): remove the OSS Scanner build and threat model](https://github.com/Spomky-Labs/aes-key-wrap/pull/23) on [Spomky-Labs/aes-key-wrap](https://github.com/Spomky-Labs/aes-key-wrap) (1 day ago)
+- [chore(security): remove the OSS Scanner build and threat model](https://github.com/Spomky-Labs/aes-key-wrap/pull/22) on [Spomky-Labs/aes-key-wrap](https://github.com/Spomky-Labs/aes-key-wrap) (1 day ago)
+- [chore(security): remove the OSS Scanner build and threat model](https://github.com/Spomky-Labs/aes-key-wrap/pull/21) on [Spomky-Labs/aes-key-wrap](https://github.com/Spomky-Labs/aes-key-wrap) (1 day ago)
+- [chore(security): remove the OSS Scanner build and threat model](https://github.com/Spomky-Labs/pki-framework/pull/224) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (1 day ago)
+- [chore(security): remove the OSS Scanner build and threat model](https://github.com/Spomky-Labs/cbor-php/pull/216) on [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) (1 day ago)
+- [chore(security): remove the OSS Scanner build and threat model](https://github.com/Spomky-Labs/cbor-php/pull/215) on [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) (1 day ago)
+- [chore(security): remove the OSS Scanner build and threat model](https://github.com/web-auth/cose-lib/pull/258) on [web-auth/cose-lib](https://github.com/web-auth/cose-lib) (1 day ago)
+- [chore(security): remove the OSS Scanner build and threat model](https://github.com/web-auth/cose-lib/pull/257) on [web-auth/cose-lib](https://github.com/web-auth/cose-lib) (1 day ago)
+- [chore(security): leave the CBOR nesting depth to cbor-php in the threat model](https://github.com/web-auth/webauthn-framework/pull/1059) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (1 day ago)
+- [chore(security): keep the threat model properties on untrusted input](https://github.com/Spomky-Labs/otphp/pull/322) on [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) (1 day ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [scheb/2fa](https://github.com/scheb/2fa) ([v7.16.1](https://github.com/scheb/2fa/releases/tag/v7.16.1), 1 day ago) - Two-factor authentication for Symfony applications 🔐
-- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.1](https://github.com/symfony/symfony/releases/tag/v8.2.1), 1 day ago) - The Symfony PHP framework
-- [symfony/web-link](https://github.com/symfony/web-link) ([v8.2.1](https://github.com/symfony/web-link/releases/tag/v8.2.1), 1 day ago) - Manages links between resources
-- [symfony/mime](https://github.com/symfony/mime) ([v8.2.1](https://github.com/symfony/mime/releases/tag/v8.2.1), 1 day ago) - Allows manipulating MIME messages
-- [symfony/security-bundle](https://github.com/symfony/security-bundle) ([v8.2.1](https://github.com/symfony/security-bundle/releases/tag/v8.2.1), 1 day ago) - Provides a tight integration of the Security component into the Symfony full-stack framework
-- [symfony/validator](https://github.com/symfony/validator) ([v8.2.1](https://github.com/symfony/validator/releases/tag/v8.2.1), 1 day ago) - Provides tools to validate values
-- [symfony/doctrine-dbal-key-management](https://github.com/symfony/doctrine-dbal-key-management) ([v8.2.1](https://github.com/symfony/doctrine-dbal-key-management/releases/tag/v8.2.1), 1 day ago) - Symfony Doctrine DBAL Key Management Bridge
-- [symfony/security-http](https://github.com/symfony/security-http) ([v8.2.1](https://github.com/symfony/security-http/releases/tag/v8.2.1), 1 day ago) - Symfony Security Component - HTTP Integration
-- [symfony/dependency-injection](https://github.com/symfony/dependency-injection) ([v8.2.1](https://github.com/symfony/dependency-injection/releases/tag/v8.2.1), 1 day ago) - Allows you to standardize and centralize the way objects are constructed in your application
-- [symfony/security-core](https://github.com/symfony/security-core) ([v8.2.1](https://github.com/symfony/security-core/releases/tag/v8.2.1), 1 day ago) - Symfony Security Component - Core Library
+- [DamienHarper/auditor-bundle](https://github.com/DamienHarper/auditor-bundle) ([8.1.0](https://github.com/DamienHarper/auditor-bundle/releases/tag/8.1.0), 1 day ago) - The missing audit log library
+- [DamienHarper/auditor](https://github.com/DamienHarper/auditor) ([5.1.0](https://github.com/DamienHarper/auditor/releases/tag/5.1.0), 1 day ago) - auditor, the missing audit log library
+- [leo-gan/GLD.SerializerBenchmark](https://github.com/leo-gan/GLD.SerializerBenchmark) ([v0.10.0](https://github.com/leo-gan/GLD.SerializerBenchmark/releases/tag/v0.10.0), 1 day ago) - Serialization benchmarks (14 languages, ~30 standards, ~400 serializers), Compliance tests, Serialization 101–401 courses
+- [scheb/2fa](https://github.com/scheb/2fa) ([v7.16.1](https://github.com/scheb/2fa/releases/tag/v7.16.1), 2 days ago) - Two-factor authentication for Symfony applications 🔐
+- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.1](https://github.com/symfony/symfony/releases/tag/v8.2.1), 2 days ago) - The Symfony PHP framework
+- [symfony/web-link](https://github.com/symfony/web-link) ([v8.2.1](https://github.com/symfony/web-link/releases/tag/v8.2.1), 2 days ago) - Manages links between resources
+- [symfony/mime](https://github.com/symfony/mime) ([v8.2.1](https://github.com/symfony/mime/releases/tag/v8.2.1), 2 days ago) - Allows manipulating MIME messages
+- [symfony/security-bundle](https://github.com/symfony/security-bundle) ([v8.2.1](https://github.com/symfony/security-bundle/releases/tag/v8.2.1), 2 days ago) - Provides a tight integration of the Security component into the Symfony full-stack framework
+- [symfony/validator](https://github.com/symfony/validator) ([v8.2.1](https://github.com/symfony/validator/releases/tag/v8.2.1), 2 days ago) - Provides tools to validate values
+- [symfony/doctrine-dbal-key-management](https://github.com/symfony/doctrine-dbal-key-management) ([v8.2.1](https://github.com/symfony/doctrine-dbal-key-management/releases/tag/v8.2.1), 2 days ago) - Symfony Doctrine DBAL Key Management Bridge
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
