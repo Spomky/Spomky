@@ -50,6 +50,7 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 🔨 My recent Pull Requests
 
+- [Merge 3.10.x into 4.0.x: per-response security headers (#552) and Reporting API report types](https://github.com/nelmio/NelmioSecurityBundle/pull/559) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (today)
 - [List the routes whose controller attributes relax a policy](https://github.com/nelmio/NelmioSecurityBundle/pull/558) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (2 days ago)
 - [Read every Reporting API report type, not only CSP violations](https://github.com/nelmio/NelmioSecurityBundle/pull/557) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (2 days ago)
 - [Let a page change its Permissions-Policy, X-Frame-Options and Referrer-Policy](https://github.com/nelmio/NelmioSecurityBundle/pull/556) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (2 days ago)
@@ -59,7 +60,6 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 - [Add the OSS Scanner build and threat model](https://github.com/Sylius/Sylius/pull/19411) on [Sylius/Sylius](https://github.com/Sylius/Sylius) (2 days ago)
 - [chore(security): remove the OSS Scanner build and threat model](https://github.com/Spomky-Labs/aes-key-wrap/pull/23) on [Spomky-Labs/aes-key-wrap](https://github.com/Spomky-Labs/aes-key-wrap) (3 days ago)
 - [chore(security): remove the OSS Scanner build and threat model](https://github.com/Spomky-Labs/aes-key-wrap/pull/22) on [Spomky-Labs/aes-key-wrap](https://github.com/Spomky-Labs/aes-key-wrap) (3 days ago)
-- [chore(security): remove the OSS Scanner build and threat model](https://github.com/Spomky-Labs/aes-key-wrap/pull/21) on [Spomky-Labs/aes-key-wrap](https://github.com/Spomky-Labs/aes-key-wrap) (3 days ago)
 
 #### 🔭 Latest releases I've contributed to
 
