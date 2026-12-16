@@ -63,6 +63,7 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 🔭 Latest releases I've contributed to
 
+- [scheb/2fa](https://github.com/scheb/2fa) ([v7.17.0](https://github.com/scheb/2fa/releases/tag/v7.17.0), today) - Two-factor authentication for Symfony applications 🔐
 - [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.2](https://github.com/symfony/symfony/releases/tag/v8.2.2), today) - The Symfony PHP framework
 - [symfony/web-link](https://github.com/symfony/web-link) ([v8.2.2](https://github.com/symfony/web-link/releases/tag/v8.2.2), today) - Manages links between resources
 - [symfony/filesystem](https://github.com/symfony/filesystem) ([v8.2.2](https://github.com/symfony/filesystem/releases/tag/v8.2.2), today) - Provides basic utilities for the filesystem
@@ -72,7 +73,6 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 - [symfony/dependency-injection](https://github.com/symfony/dependency-injection) ([v8.2.2](https://github.com/symfony/dependency-injection/releases/tag/v8.2.2), today) - Allows you to standardize and centralize the way objects are constructed in your application
 - [symfony/console](https://github.com/symfony/console) ([v8.2.2](https://github.com/symfony/console/releases/tag/v8.2.2), today) - Eases the creation of beautiful and testable command line interfaces
 - [symfony/web-profiler-bundle](https://github.com/symfony/web-profiler-bundle) ([v8.2.2](https://github.com/symfony/web-profiler-bundle/releases/tag/v8.2.2), today) - Provides a development tool that gives detailed information about the execution of any request
-- [symfony/framework-bundle](https://github.com/symfony/framework-bundle) ([v8.2.2](https://github.com/symfony/framework-bundle/releases/tag/v8.2.2), today) - Provides a tight integration between Symfony components and the Symfony full-stack framework
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
