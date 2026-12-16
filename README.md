@@ -37,9 +37,9 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 👷 Check out what I'm currently working on
 
-- [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) - X.509 certificates, ASN.1 and public key infrastructure. (3 days ago)
-- [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) - WebAuthn and passkeys for PHP and Symfony. (3 days ago)
-- [web-token/jwt-framework](https://github.com/web-token/jwt-framework) - JSON Web Tokens: JWS, JWE and JWK. (3 days ago)
+- [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) - X.509 certificates, ASN.1 and public key infrastructure. (4 days ago)
+- [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) - WebAuthn and passkeys for PHP and Symfony. (4 days ago)
+- [web-token/jwt-framework](https://github.com/web-token/jwt-framework) - JSON Web Tokens: JWS, JWE and JWK. (4 days ago)
 - [Spomky/nelmio-security-demo](https://github.com/Spomky/nelmio-security-demo) - A Symfony application showing the features of NelmioSecurityBundle 4.0, one page per feature (1 week ago)
 - [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) - Adds extra security-related features in your Symfony application (1 week ago)
 - [FriendsOfPHP/security-advisories](https://github.com/FriendsOfPHP/security-advisories) - A database of PHP security advisories (1 week ago)
@@ -50,29 +50,29 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 🔨 My recent Pull Requests
 
-- [Merge 3.10.x into 4.0.x: per-response security headers (#552) and Reporting API report types](https://github.com/nelmio/NelmioSecurityBundle/pull/559) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (1 day ago)
-- [List the routes whose controller attributes relax a policy](https://github.com/nelmio/NelmioSecurityBundle/pull/558) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (3 days ago)
-- [Read every Reporting API report type, not only CSP violations](https://github.com/nelmio/NelmioSecurityBundle/pull/557) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (3 days ago)
-- [Let a page change its Permissions-Policy, X-Frame-Options and Referrer-Policy](https://github.com/nelmio/NelmioSecurityBundle/pull/556) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (3 days ago)
-- [Let a page change its Content Security Policy](https://github.com/nelmio/NelmioSecurityBundle/pull/555) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (3 days ago)
-- [Document the HTTPS and CORS requirements of the reporting endpoints](https://github.com/nelmio/NelmioSecurityBundle/pull/554) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (3 days ago)
-- [Keep the security headers the response already carries](https://github.com/nelmio/NelmioSecurityBundle/pull/553) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (3 days ago)
-- [Add the OSS Scanner build and threat model](https://github.com/Sylius/Sylius/pull/19411) on [Sylius/Sylius](https://github.com/Sylius/Sylius) (3 days ago)
-- [chore(security): remove the OSS Scanner build and threat model](https://github.com/Spomky-Labs/aes-key-wrap/pull/23) on [Spomky-Labs/aes-key-wrap](https://github.com/Spomky-Labs/aes-key-wrap) (4 days ago)
-- [chore(security): remove the OSS Scanner build and threat model](https://github.com/Spomky-Labs/aes-key-wrap/pull/22) on [Spomky-Labs/aes-key-wrap](https://github.com/Spomky-Labs/aes-key-wrap) (4 days ago)
+- [Merge 3.10.x into 4.0.x: per-response security headers (#552) and Reporting API report types](https://github.com/nelmio/NelmioSecurityBundle/pull/559) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (2 days ago)
+- [List the routes whose controller attributes relax a policy](https://github.com/nelmio/NelmioSecurityBundle/pull/558) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (4 days ago)
+- [Read every Reporting API report type, not only CSP violations](https://github.com/nelmio/NelmioSecurityBundle/pull/557) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (4 days ago)
+- [Let a page change its Permissions-Policy, X-Frame-Options and Referrer-Policy](https://github.com/nelmio/NelmioSecurityBundle/pull/556) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (4 days ago)
+- [Let a page change its Content Security Policy](https://github.com/nelmio/NelmioSecurityBundle/pull/555) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (4 days ago)
+- [Document the HTTPS and CORS requirements of the reporting endpoints](https://github.com/nelmio/NelmioSecurityBundle/pull/554) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (4 days ago)
+- [Keep the security headers the response already carries](https://github.com/nelmio/NelmioSecurityBundle/pull/553) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (4 days ago)
+- [Add the OSS Scanner build and threat model](https://github.com/Sylius/Sylius/pull/19411) on [Sylius/Sylius](https://github.com/Sylius/Sylius) (4 days ago)
+- [chore(security): remove the OSS Scanner build and threat model](https://github.com/Spomky-Labs/aes-key-wrap/pull/23) on [Spomky-Labs/aes-key-wrap](https://github.com/Spomky-Labs/aes-key-wrap) (5 days ago)
+- [chore(security): remove the OSS Scanner build and threat model](https://github.com/Spomky-Labs/aes-key-wrap/pull/22) on [Spomky-Labs/aes-key-wrap](https://github.com/Spomky-Labs/aes-key-wrap) (5 days ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [DamienHarper/auditor-bundle](https://github.com/DamienHarper/auditor-bundle) ([8.2.0](https://github.com/DamienHarper/auditor-bundle/releases/tag/8.2.0), 2 days ago) - The missing audit log library
-- [DamienHarper/auditor](https://github.com/DamienHarper/auditor) ([5.2.0](https://github.com/DamienHarper/auditor/releases/tag/5.2.0), 2 days ago) - auditor, the missing audit log library
-- [scheb/2fa](https://github.com/scheb/2fa) ([v7.16.2](https://github.com/scheb/2fa/releases/tag/v7.16.2), 2 days ago) - Two-factor authentication for Symfony applications 🔐
-- [jakzal/toolbox](https://github.com/jakzal/toolbox) ([v1.114.0](https://github.com/jakzal/toolbox/releases/tag/v1.114.0), 3 days ago) - Helps to discover and install tools
-- [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) ([5.3.19](https://github.com/web-auth/webauthn-framework/releases/tag/5.3.19), 3 days ago) - WebAuthn and passkeys for PHP and Symfony.
-- [leo-gan/GLD.SerializerBenchmark](https://github.com/leo-gan/GLD.SerializerBenchmark) ([v0.10.0](https://github.com/leo-gan/GLD.SerializerBenchmark/releases/tag/v0.10.0), 4 days ago) - Serialization benchmarks (14 languages, ~30 standards, ~400 serializers), Compliance tests, Serialization 101–401 courses
-- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.1](https://github.com/symfony/symfony/releases/tag/v8.2.1), 5 days ago) - The Symfony PHP framework
-- [symfony/web-link](https://github.com/symfony/web-link) ([v8.2.1](https://github.com/symfony/web-link/releases/tag/v8.2.1), 5 days ago) - Manages links between resources
-- [symfony/mime](https://github.com/symfony/mime) ([v8.2.1](https://github.com/symfony/mime/releases/tag/v8.2.1), 5 days ago) - Allows manipulating MIME messages
-- [symfony/security-bundle](https://github.com/symfony/security-bundle) ([v8.2.1](https://github.com/symfony/security-bundle/releases/tag/v8.2.1), 5 days ago) - Provides a tight integration of the Security component into the Symfony full-stack framework
+- [DamienHarper/auditor-bundle](https://github.com/DamienHarper/auditor-bundle) ([8.2.0](https://github.com/DamienHarper/auditor-bundle/releases/tag/8.2.0), 3 days ago) - The missing audit log library
+- [DamienHarper/auditor](https://github.com/DamienHarper/auditor) ([5.2.0](https://github.com/DamienHarper/auditor/releases/tag/5.2.0), 3 days ago) - auditor, the missing audit log library
+- [scheb/2fa](https://github.com/scheb/2fa) ([v7.16.2](https://github.com/scheb/2fa/releases/tag/v7.16.2), 3 days ago) - Two-factor authentication for Symfony applications 🔐
+- [jakzal/toolbox](https://github.com/jakzal/toolbox) ([v1.114.0](https://github.com/jakzal/toolbox/releases/tag/v1.114.0), 4 days ago) - Helps to discover and install tools
+- [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) ([5.3.19](https://github.com/web-auth/webauthn-framework/releases/tag/5.3.19), 4 days ago) - WebAuthn and passkeys for PHP and Symfony.
+- [leo-gan/GLD.SerializerBenchmark](https://github.com/leo-gan/GLD.SerializerBenchmark) ([v0.10.0](https://github.com/leo-gan/GLD.SerializerBenchmark/releases/tag/v0.10.0), 5 days ago) - Serialization benchmarks (14 languages, ~30 standards, ~400 serializers), Compliance tests, Serialization 101–401 courses
+- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.1](https://github.com/symfony/symfony/releases/tag/v8.2.1), 6 days ago) - The Symfony PHP framework
+- [symfony/web-link](https://github.com/symfony/web-link) ([v8.2.1](https://github.com/symfony/web-link/releases/tag/v8.2.1), 6 days ago) - Manages links between resources
+- [symfony/mime](https://github.com/symfony/mime) ([v8.2.1](https://github.com/symfony/mime/releases/tag/v8.2.1), 6 days ago) - Allows manipulating MIME messages
+- [symfony/security-bundle](https://github.com/symfony/security-bundle) ([v8.2.1](https://github.com/symfony/security-bundle/releases/tag/v8.2.1), 6 days ago) - Provides a tight integration of the Security component into the Symfony full-stack framework
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
