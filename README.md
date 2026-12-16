@@ -37,6 +37,7 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 👷 Check out what I'm currently working on
 
+- [Spomky-Labs/phpqa](https://github.com/Spomky-Labs/phpqa) - A CI-ready quality assurance image for PHP, built on jakzal/phpqa and extended with Castor tasks. (today)
 - [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) - X.509 certificates, ASN.1 and public key infrastructure. (4 days ago)
 - [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) - WebAuthn and passkeys for PHP and Symfony. (4 days ago)
 - [web-token/jwt-framework](https://github.com/web-token/jwt-framework) - JSON Web Tokens: JWS, JWE and JWK. (4 days ago)
@@ -46,33 +47,32 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 - [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) - Authorization for PHP and Symfony: decides whether a requester may act on a subject. (1 week ago)
 - [Spomky-Labs/aes-key-wrap](https://github.com/Spomky-Labs/aes-key-wrap) - AES key wrapping for PHP, RFC 3394 and RFC 5649. (1 week ago)
 - [Spomky-Labs/brand](https://github.com/Spomky-Labs/brand) - The brand and visual identity of Slabs: logotype, project marks, palette, typefaces and templates. (1 week ago)
-- [Spomky-Labs/cbor-bundle](https://github.com/Spomky-Labs/cbor-bundle) - The Symfony bundle of CBOR PHP. (1 week ago)
 
 #### 🔨 My recent Pull Requests
 
+- [feat: install GnuPG in the image](https://github.com/Spomky-Labs/phpqa/pull/18) on [Spomky-Labs/phpqa](https://github.com/Spomky-Labs/phpqa) (today)
+- [ci: one run at a time per branch](https://github.com/Spomky-Labs/phpqa/pull/17) on [Spomky-Labs/phpqa](https://github.com/Spomky-Labs/phpqa) (today)
+- [ci: build pull requests without publishing them, and make the build cache work](https://github.com/Spomky-Labs/phpqa/pull/16) on [Spomky-Labs/phpqa](https://github.com/Spomky-Labs/phpqa) (today)
+- [feat: install Ghostscript and the ImageMagick command line in the image](https://github.com/Spomky-Labs/phpqa/pull/15) on [Spomky-Labs/phpqa](https://github.com/Spomky-Labs/phpqa) (today)
 - [Merge 3.10.x into 4.0.x: per-response security headers (#552) and Reporting API report types](https://github.com/nelmio/NelmioSecurityBundle/pull/559) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (2 days ago)
 - [List the routes whose controller attributes relax a policy](https://github.com/nelmio/NelmioSecurityBundle/pull/558) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (4 days ago)
 - [Read every Reporting API report type, not only CSP violations](https://github.com/nelmio/NelmioSecurityBundle/pull/557) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (4 days ago)
 - [Let a page change its Permissions-Policy, X-Frame-Options and Referrer-Policy](https://github.com/nelmio/NelmioSecurityBundle/pull/556) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (4 days ago)
 - [Let a page change its Content Security Policy](https://github.com/nelmio/NelmioSecurityBundle/pull/555) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (4 days ago)
 - [Document the HTTPS and CORS requirements of the reporting endpoints](https://github.com/nelmio/NelmioSecurityBundle/pull/554) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (4 days ago)
-- [Keep the security headers the response already carries](https://github.com/nelmio/NelmioSecurityBundle/pull/553) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (4 days ago)
-- [Add the OSS Scanner build and threat model](https://github.com/Sylius/Sylius/pull/19411) on [Sylius/Sylius](https://github.com/Sylius/Sylius) (4 days ago)
-- [chore(security): remove the OSS Scanner build and threat model](https://github.com/Spomky-Labs/aes-key-wrap/pull/23) on [Spomky-Labs/aes-key-wrap](https://github.com/Spomky-Labs/aes-key-wrap) (5 days ago)
-- [chore(security): remove the OSS Scanner build and threat model](https://github.com/Spomky-Labs/aes-key-wrap/pull/22) on [Spomky-Labs/aes-key-wrap](https://github.com/Spomky-Labs/aes-key-wrap) (5 days ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [DamienHarper/auditor-bundle](https://github.com/DamienHarper/auditor-bundle) ([8.2.0](https://github.com/DamienHarper/auditor-bundle/releases/tag/8.2.0), 3 days ago) - The missing audit log library
-- [DamienHarper/auditor](https://github.com/DamienHarper/auditor) ([5.2.0](https://github.com/DamienHarper/auditor/releases/tag/5.2.0), 3 days ago) - auditor, the missing audit log library
-- [scheb/2fa](https://github.com/scheb/2fa) ([v7.16.2](https://github.com/scheb/2fa/releases/tag/v7.16.2), 3 days ago) - Two-factor authentication for Symfony applications 🔐
-- [jakzal/toolbox](https://github.com/jakzal/toolbox) ([v1.114.0](https://github.com/jakzal/toolbox/releases/tag/v1.114.0), 4 days ago) - Helps to discover and install tools
-- [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) ([5.3.19](https://github.com/web-auth/webauthn-framework/releases/tag/5.3.19), 4 days ago) - WebAuthn and passkeys for PHP and Symfony.
-- [leo-gan/GLD.SerializerBenchmark](https://github.com/leo-gan/GLD.SerializerBenchmark) ([v0.10.0](https://github.com/leo-gan/GLD.SerializerBenchmark/releases/tag/v0.10.0), 5 days ago) - Serialization benchmarks (14 languages, ~30 standards, ~400 serializers), Compliance tests, Serialization 101–401 courses
-- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.1](https://github.com/symfony/symfony/releases/tag/v8.2.1), 6 days ago) - The Symfony PHP framework
-- [symfony/web-link](https://github.com/symfony/web-link) ([v8.2.1](https://github.com/symfony/web-link/releases/tag/v8.2.1), 6 days ago) - Manages links between resources
-- [symfony/mime](https://github.com/symfony/mime) ([v8.2.1](https://github.com/symfony/mime/releases/tag/v8.2.1), 6 days ago) - Allows manipulating MIME messages
-- [symfony/security-bundle](https://github.com/symfony/security-bundle) ([v8.2.1](https://github.com/symfony/security-bundle/releases/tag/v8.2.1), 6 days ago) - Provides a tight integration of the Security component into the Symfony full-stack framework
+- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.2](https://github.com/symfony/symfony/releases/tag/v8.2.2), today) - The Symfony PHP framework
+- [symfony/web-link](https://github.com/symfony/web-link) ([v8.2.2](https://github.com/symfony/web-link/releases/tag/v8.2.2), today) - Manages links between resources
+- [symfony/filesystem](https://github.com/symfony/filesystem) ([v8.2.2](https://github.com/symfony/filesystem/releases/tag/v8.2.2), today) - Provides basic utilities for the filesystem
+- [symfony/mime](https://github.com/symfony/mime) ([v8.2.2](https://github.com/symfony/mime/releases/tag/v8.2.2), today) - Allows manipulating MIME messages
+- [symfony/cache](https://github.com/symfony/cache) ([v8.2.2](https://github.com/symfony/cache/releases/tag/v8.2.2), today) - Provides extended PSR-6, PSR-16 (and tags) implementations
+- [symfony/config](https://github.com/symfony/config) ([v8.2.2](https://github.com/symfony/config/releases/tag/v8.2.2), today) - Helps you find, load, combine, autofill and validate configuration values of any kind
+- [symfony/dependency-injection](https://github.com/symfony/dependency-injection) ([v8.2.2](https://github.com/symfony/dependency-injection/releases/tag/v8.2.2), today) - Allows you to standardize and centralize the way objects are constructed in your application
+- [symfony/console](https://github.com/symfony/console) ([v8.2.2](https://github.com/symfony/console/releases/tag/v8.2.2), today) - Eases the creation of beautiful and testable command line interfaces
+- [symfony/web-profiler-bundle](https://github.com/symfony/web-profiler-bundle) ([v8.2.2](https://github.com/symfony/web-profiler-bundle/releases/tag/v8.2.2), today) - Provides a development tool that gives detailed information about the execution of any request
+- [symfony/framework-bundle](https://github.com/symfony/framework-bundle) ([v8.2.2](https://github.com/symfony/framework-bundle/releases/tag/v8.2.2), today) - Provides a tight integration between Symfony components and the Symfony full-stack framework
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
