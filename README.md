@@ -37,10 +37,10 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 👷 Check out what I'm currently working on
 
-- [Spomky-Labs/phpqa](https://github.com/Spomky-Labs/phpqa) - A CI-ready quality assurance image for PHP, built on jakzal/phpqa and extended with Castor tasks. (1 day ago)
-- [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) - X.509 certificates, ASN.1 and public key infrastructure. (5 days ago)
-- [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) - WebAuthn and passkeys for PHP and Symfony. (5 days ago)
-- [web-token/jwt-framework](https://github.com/web-token/jwt-framework) - JSON Web Tokens: JWS, JWE and JWK. (5 days ago)
+- [Spomky-Labs/phpqa](https://github.com/Spomky-Labs/phpqa) - A CI-ready quality assurance image for PHP, built on jakzal/phpqa and extended with Castor tasks. (2 days ago)
+- [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) - X.509 certificates, ASN.1 and public key infrastructure. (6 days ago)
+- [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) - WebAuthn and passkeys for PHP and Symfony. (6 days ago)
+- [web-token/jwt-framework](https://github.com/web-token/jwt-framework) - JSON Web Tokens: JWS, JWE and JWK. (6 days ago)
 - [Spomky/nelmio-security-demo](https://github.com/Spomky/nelmio-security-demo) - A Symfony application showing the features of NelmioSecurityBundle 4.0, one page per feature (1 week ago)
 - [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) - Adds extra security-related features in your Symfony application (1 week ago)
 - [FriendsOfPHP/security-advisories](https://github.com/FriendsOfPHP/security-advisories) - A database of PHP security advisories (1 week ago)
@@ -50,33 +50,33 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 🔨 My recent Pull Requests
 
-- [feat: install GnuPG in the image](https://github.com/Spomky-Labs/phpqa/pull/18) on [Spomky-Labs/phpqa](https://github.com/Spomky-Labs/phpqa) (1 day ago)
-- [ci: one run at a time per branch](https://github.com/Spomky-Labs/phpqa/pull/17) on [Spomky-Labs/phpqa](https://github.com/Spomky-Labs/phpqa) (1 day ago)
-- [ci: build pull requests without publishing them, and make the build cache work](https://github.com/Spomky-Labs/phpqa/pull/16) on [Spomky-Labs/phpqa](https://github.com/Spomky-Labs/phpqa) (1 day ago)
-- [feat: install Ghostscript and the ImageMagick command line in the image](https://github.com/Spomky-Labs/phpqa/pull/15) on [Spomky-Labs/phpqa](https://github.com/Spomky-Labs/phpqa) (1 day ago)
-- [Merge 3.10.x into 4.0.x: per-response security headers (#552) and Reporting API report types](https://github.com/nelmio/NelmioSecurityBundle/pull/559) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (3 days ago)
-- [List the routes whose controller attributes relax a policy](https://github.com/nelmio/NelmioSecurityBundle/pull/558) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (5 days ago)
-- [Read every Reporting API report type, not only CSP violations](https://github.com/nelmio/NelmioSecurityBundle/pull/557) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (5 days ago)
-- [Let a page change its Permissions-Policy, X-Frame-Options and Referrer-Policy](https://github.com/nelmio/NelmioSecurityBundle/pull/556) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (5 days ago)
-- [Let a page change its Content Security Policy](https://github.com/nelmio/NelmioSecurityBundle/pull/555) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (5 days ago)
-- [Document the HTTPS and CORS requirements of the reporting endpoints](https://github.com/nelmio/NelmioSecurityBundle/pull/554) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (5 days ago)
+- [feat: install GnuPG in the image](https://github.com/Spomky-Labs/phpqa/pull/18) on [Spomky-Labs/phpqa](https://github.com/Spomky-Labs/phpqa) (2 days ago)
+- [ci: one run at a time per branch](https://github.com/Spomky-Labs/phpqa/pull/17) on [Spomky-Labs/phpqa](https://github.com/Spomky-Labs/phpqa) (2 days ago)
+- [ci: build pull requests without publishing them, and make the build cache work](https://github.com/Spomky-Labs/phpqa/pull/16) on [Spomky-Labs/phpqa](https://github.com/Spomky-Labs/phpqa) (2 days ago)
+- [feat: install Ghostscript and the ImageMagick command line in the image](https://github.com/Spomky-Labs/phpqa/pull/15) on [Spomky-Labs/phpqa](https://github.com/Spomky-Labs/phpqa) (2 days ago)
+- [Merge 3.10.x into 4.0.x: per-response security headers (#552) and Reporting API report types](https://github.com/nelmio/NelmioSecurityBundle/pull/559) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (4 days ago)
+- [List the routes whose controller attributes relax a policy](https://github.com/nelmio/NelmioSecurityBundle/pull/558) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (6 days ago)
+- [Read every Reporting API report type, not only CSP violations](https://github.com/nelmio/NelmioSecurityBundle/pull/557) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (6 days ago)
+- [Let a page change its Permissions-Policy, X-Frame-Options and Referrer-Policy](https://github.com/nelmio/NelmioSecurityBundle/pull/556) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (6 days ago)
+- [Let a page change its Content Security Policy](https://github.com/nelmio/NelmioSecurityBundle/pull/555) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (6 days ago)
+- [Document the HTTPS and CORS requirements of the reporting endpoints](https://github.com/nelmio/NelmioSecurityBundle/pull/554) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (6 days ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [scheb/2fa](https://github.com/scheb/2fa) ([v7.17.0](https://github.com/scheb/2fa/releases/tag/v7.17.0), 1 day ago) - Two-factor authentication for Symfony applications 🔐
-- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.2](https://github.com/symfony/symfony/releases/tag/v8.2.2), 1 day ago) - The Symfony PHP framework
-- [symfony/web-link](https://github.com/symfony/web-link) ([v8.2.2](https://github.com/symfony/web-link/releases/tag/v8.2.2), 1 day ago) - Manages links between resources
-- [symfony/filesystem](https://github.com/symfony/filesystem) ([v8.2.2](https://github.com/symfony/filesystem/releases/tag/v8.2.2), 1 day ago) - Provides basic utilities for the filesystem
-- [symfony/mime](https://github.com/symfony/mime) ([v8.2.2](https://github.com/symfony/mime/releases/tag/v8.2.2), 1 day ago) - Allows manipulating MIME messages
-- [symfony/cache](https://github.com/symfony/cache) ([v8.2.2](https://github.com/symfony/cache/releases/tag/v8.2.2), 1 day ago) - Provides extended PSR-6, PSR-16 (and tags) implementations
-- [symfony/config](https://github.com/symfony/config) ([v8.2.2](https://github.com/symfony/config/releases/tag/v8.2.2), 1 day ago) - Helps you find, load, combine, autofill and validate configuration values of any kind
-- [symfony/dependency-injection](https://github.com/symfony/dependency-injection) ([v8.2.2](https://github.com/symfony/dependency-injection/releases/tag/v8.2.2), 1 day ago) - Allows you to standardize and centralize the way objects are constructed in your application
-- [symfony/console](https://github.com/symfony/console) ([v8.2.2](https://github.com/symfony/console/releases/tag/v8.2.2), 1 day ago) - Eases the creation of beautiful and testable command line interfaces
-- [symfony/web-profiler-bundle](https://github.com/symfony/web-profiler-bundle) ([v8.2.2](https://github.com/symfony/web-profiler-bundle/releases/tag/v8.2.2), 1 day ago) - Provides a development tool that gives detailed information about the execution of any request
+- [scheb/2fa](https://github.com/scheb/2fa) ([v7.17.0](https://github.com/scheb/2fa/releases/tag/v7.17.0), 2 days ago) - Two-factor authentication for Symfony applications 🔐
+- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.2](https://github.com/symfony/symfony/releases/tag/v8.2.2), 2 days ago) - The Symfony PHP framework
+- [symfony/web-link](https://github.com/symfony/web-link) ([v8.2.2](https://github.com/symfony/web-link/releases/tag/v8.2.2), 2 days ago) - Manages links between resources
+- [symfony/filesystem](https://github.com/symfony/filesystem) ([v8.2.2](https://github.com/symfony/filesystem/releases/tag/v8.2.2), 2 days ago) - Provides basic utilities for the filesystem
+- [symfony/mime](https://github.com/symfony/mime) ([v8.2.2](https://github.com/symfony/mime/releases/tag/v8.2.2), 2 days ago) - Allows manipulating MIME messages
+- [symfony/cache](https://github.com/symfony/cache) ([v8.2.2](https://github.com/symfony/cache/releases/tag/v8.2.2), 2 days ago) - Provides extended PSR-6, PSR-16 (and tags) implementations
+- [symfony/config](https://github.com/symfony/config) ([v8.2.2](https://github.com/symfony/config/releases/tag/v8.2.2), 2 days ago) - Helps you find, load, combine, autofill and validate configuration values of any kind
+- [symfony/dependency-injection](https://github.com/symfony/dependency-injection) ([v8.2.2](https://github.com/symfony/dependency-injection/releases/tag/v8.2.2), 2 days ago) - Allows you to standardize and centralize the way objects are constructed in your application
+- [symfony/console](https://github.com/symfony/console) ([v8.2.2](https://github.com/symfony/console/releases/tag/v8.2.2), 2 days ago) - Eases the creation of beautiful and testable command line interfaces
+- [symfony/web-profiler-bundle](https://github.com/symfony/web-profiler-bundle) ([v8.2.2](https://github.com/symfony/web-profiler-bundle/releases/tag/v8.2.2), 2 days ago) - Provides a development tool that gives detailed information about the execution of any request
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
-- [toyokumo](https://github.com/toyokumo) (today)
+- [toyokumo](https://github.com/toyokumo) (1 day ago)
 - [tacman](https://github.com/tacman) (2 years ago)
 - [yousign](https://github.com/yousign) (3 years ago)
 - [passbolt](https://github.com/passbolt) (5 years ago)
