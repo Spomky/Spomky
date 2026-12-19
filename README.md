@@ -63,6 +63,7 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 🔭 Latest releases I've contributed to
 
+- [twigphp/Twig](https://github.com/twigphp/Twig) ([v4.0.0-BETA2](https://github.com/twigphp/Twig/releases/tag/v4.0.0-BETA2), today) - Twig, the flexible, fast, and secure template language for PHP
 - [scheb/2fa](https://github.com/scheb/2fa) ([v7.17.0](https://github.com/scheb/2fa/releases/tag/v7.17.0), 3 days ago) - Two-factor authentication for Symfony applications 🔐
 - [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.2](https://github.com/symfony/symfony/releases/tag/v8.2.2), 3 days ago) - The Symfony PHP framework
 - [symfony/web-link](https://github.com/symfony/web-link) ([v8.2.2](https://github.com/symfony/web-link/releases/tag/v8.2.2), 3 days ago) - Manages links between resources
@@ -72,7 +73,6 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 - [symfony/config](https://github.com/symfony/config) ([v8.2.2](https://github.com/symfony/config/releases/tag/v8.2.2), 3 days ago) - Helps you find, load, combine, autofill and validate configuration values of any kind
 - [symfony/dependency-injection](https://github.com/symfony/dependency-injection) ([v8.2.2](https://github.com/symfony/dependency-injection/releases/tag/v8.2.2), 3 days ago) - Allows you to standardize and centralize the way objects are constructed in your application
 - [symfony/console](https://github.com/symfony/console) ([v8.2.2](https://github.com/symfony/console/releases/tag/v8.2.2), 3 days ago) - Eases the creation of beautiful and testable command line interfaces
-- [symfony/web-profiler-bundle](https://github.com/symfony/web-profiler-bundle) ([v8.2.2](https://github.com/symfony/web-profiler-bundle/releases/tag/v8.2.2), 3 days ago) - Provides a development tool that gives detailed information about the execution of any request
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
