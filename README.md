@@ -63,8 +63,8 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 🔭 Latest releases I've contributed to
 
+- [scheb/2fa](https://github.com/scheb/2fa) ([v7.18.0](https://github.com/scheb/2fa/releases/tag/v7.18.0), today) - Two-factor authentication for Symfony applications 🔐
 - [twigphp/Twig](https://github.com/twigphp/Twig) ([v4.0.0-BETA2](https://github.com/twigphp/Twig/releases/tag/v4.0.0-BETA2), 1 day ago) - Twig, the flexible, fast, and secure template language for PHP
-- [scheb/2fa](https://github.com/scheb/2fa) ([v7.17.0](https://github.com/scheb/2fa/releases/tag/v7.17.0), 4 days ago) - Two-factor authentication for Symfony applications 🔐
 - [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.2](https://github.com/symfony/symfony/releases/tag/v8.2.2), 4 days ago) - The Symfony PHP framework
 - [symfony/web-link](https://github.com/symfony/web-link) ([v8.2.2](https://github.com/symfony/web-link/releases/tag/v8.2.2), 4 days ago) - Manages links between resources
 - [symfony/filesystem](https://github.com/symfony/filesystem) ([v8.2.2](https://github.com/symfony/filesystem/releases/tag/v8.2.2), 4 days ago) - Provides basic utilities for the filesystem
