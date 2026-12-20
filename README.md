@@ -63,6 +63,8 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 🔭 Latest releases I've contributed to
 
+- [DamienHarper/auditor-bundle](https://github.com/DamienHarper/auditor-bundle) ([8.3.0](https://github.com/DamienHarper/auditor-bundle/releases/tag/8.3.0), today) - The missing audit log library
+- [DamienHarper/auditor](https://github.com/DamienHarper/auditor) ([5.3.0](https://github.com/DamienHarper/auditor/releases/tag/5.3.0), today) - auditor, the missing audit log library
 - [scheb/2fa](https://github.com/scheb/2fa) ([v7.18.0](https://github.com/scheb/2fa/releases/tag/v7.18.0), today) - Two-factor authentication for Symfony applications 🔐
 - [twigphp/Twig](https://github.com/twigphp/Twig) ([v4.0.0-BETA2](https://github.com/twigphp/Twig/releases/tag/v4.0.0-BETA2), 1 day ago) - Twig, the flexible, fast, and secure template language for PHP
 - [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.2](https://github.com/symfony/symfony/releases/tag/v8.2.2), 4 days ago) - The Symfony PHP framework
@@ -71,8 +73,6 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 - [symfony/mime](https://github.com/symfony/mime) ([v8.2.2](https://github.com/symfony/mime/releases/tag/v8.2.2), 4 days ago) - Allows manipulating MIME messages
 - [symfony/cache](https://github.com/symfony/cache) ([v8.2.2](https://github.com/symfony/cache/releases/tag/v8.2.2), 4 days ago) - Provides extended PSR-6, PSR-16 (and tags) implementations
 - [symfony/config](https://github.com/symfony/config) ([v8.2.2](https://github.com/symfony/config/releases/tag/v8.2.2), 4 days ago) - Helps you find, load, combine, autofill and validate configuration values of any kind
-- [symfony/dependency-injection](https://github.com/symfony/dependency-injection) ([v8.2.2](https://github.com/symfony/dependency-injection/releases/tag/v8.2.2), 4 days ago) - Allows you to standardize and centralize the way objects are constructed in your application
-- [symfony/console](https://github.com/symfony/console) ([v8.2.2](https://github.com/symfony/console/releases/tag/v8.2.2), 4 days ago) - Eases the creation of beautiful and testable command line interfaces
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
