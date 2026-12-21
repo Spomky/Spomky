@@ -63,10 +63,10 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 🔭 Latest releases I've contributed to
 
+- [twigphp/Twig](https://github.com/twigphp/Twig) ([v4.0.0-BETA3](https://github.com/twigphp/Twig/releases/tag/v4.0.0-BETA3), today) - Twig, the flexible, fast, and secure template language for PHP
 - [DamienHarper/auditor-bundle](https://github.com/DamienHarper/auditor-bundle) ([8.3.0](https://github.com/DamienHarper/auditor-bundle/releases/tag/8.3.0), 1 day ago) - The missing audit log library
 - [DamienHarper/auditor](https://github.com/DamienHarper/auditor) ([5.3.0](https://github.com/DamienHarper/auditor/releases/tag/5.3.0), 1 day ago) - auditor, the missing audit log library
 - [scheb/2fa](https://github.com/scheb/2fa) ([v7.18.0](https://github.com/scheb/2fa/releases/tag/v7.18.0), 1 day ago) - Two-factor authentication for Symfony applications 🔐
-- [twigphp/Twig](https://github.com/twigphp/Twig) ([v4.0.0-BETA2](https://github.com/twigphp/Twig/releases/tag/v4.0.0-BETA2), 2 days ago) - Twig, the flexible, fast, and secure template language for PHP
 - [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.2](https://github.com/symfony/symfony/releases/tag/v8.2.2), 5 days ago) - The Symfony PHP framework
 - [symfony/web-link](https://github.com/symfony/web-link) ([v8.2.2](https://github.com/symfony/web-link/releases/tag/v8.2.2), 5 days ago) - Manages links between resources
 - [symfony/filesystem](https://github.com/symfony/filesystem) ([v8.2.2](https://github.com/symfony/filesystem/releases/tag/v8.2.2), 5 days ago) - Provides basic utilities for the filesystem
