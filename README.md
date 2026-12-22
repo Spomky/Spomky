@@ -63,8 +63,8 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 🔭 Latest releases I've contributed to
 
+- [DamienHarper/auditor-bundle](https://github.com/DamienHarper/auditor-bundle) ([8.4.0](https://github.com/DamienHarper/auditor-bundle/releases/tag/8.4.0), today) - The missing audit log library
 - [twigphp/Twig](https://github.com/twigphp/Twig) ([v4.0.0-BETA3](https://github.com/twigphp/Twig/releases/tag/v4.0.0-BETA3), 1 day ago) - Twig, the flexible, fast, and secure template language for PHP
-- [DamienHarper/auditor-bundle](https://github.com/DamienHarper/auditor-bundle) ([8.3.0](https://github.com/DamienHarper/auditor-bundle/releases/tag/8.3.0), 2 days ago) - The missing audit log library
 - [DamienHarper/auditor](https://github.com/DamienHarper/auditor) ([5.3.0](https://github.com/DamienHarper/auditor/releases/tag/5.3.0), 2 days ago) - auditor, the missing audit log library
 - [scheb/2fa](https://github.com/scheb/2fa) ([v7.18.0](https://github.com/scheb/2fa/releases/tag/v7.18.0), 2 days ago) - Two-factor authentication for Symfony applications 🔐
 - [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.2](https://github.com/symfony/symfony/releases/tag/v8.2.2), 6 days ago) - The Symfony PHP framework
