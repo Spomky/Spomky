@@ -37,7 +37,7 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 👷 Check out what I'm currently working on
 
-- [Spomky-Labs/phpqa](https://github.com/Spomky-Labs/phpqa) - A CI-ready quality assurance image for PHP, built on jakzal/phpqa and extended with Castor tasks. (6 days ago)
+- [Spomky-Labs/phpqa](https://github.com/Spomky-Labs/phpqa) - A CI-ready quality assurance image for PHP, built on jakzal/phpqa and extended with Castor tasks. (1 week ago)
 - [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) - X.509 certificates, ASN.1 and public key infrastructure. (1 week ago)
 - [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) - WebAuthn and passkeys for PHP and Symfony. (1 week ago)
 - [web-token/jwt-framework](https://github.com/web-token/jwt-framework) - JSON Web Tokens: JWS, JWE and JWK. (1 week ago)
@@ -50,10 +50,10 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 🔨 My recent Pull Requests
 
-- [feat: install GnuPG in the image](https://github.com/Spomky-Labs/phpqa/pull/18) on [Spomky-Labs/phpqa](https://github.com/Spomky-Labs/phpqa) (6 days ago)
-- [ci: one run at a time per branch](https://github.com/Spomky-Labs/phpqa/pull/17) on [Spomky-Labs/phpqa](https://github.com/Spomky-Labs/phpqa) (6 days ago)
-- [ci: build pull requests without publishing them, and make the build cache work](https://github.com/Spomky-Labs/phpqa/pull/16) on [Spomky-Labs/phpqa](https://github.com/Spomky-Labs/phpqa) (6 days ago)
-- [feat: install Ghostscript and the ImageMagick command line in the image](https://github.com/Spomky-Labs/phpqa/pull/15) on [Spomky-Labs/phpqa](https://github.com/Spomky-Labs/phpqa) (6 days ago)
+- [feat: install GnuPG in the image](https://github.com/Spomky-Labs/phpqa/pull/18) on [Spomky-Labs/phpqa](https://github.com/Spomky-Labs/phpqa) (1 week ago)
+- [ci: one run at a time per branch](https://github.com/Spomky-Labs/phpqa/pull/17) on [Spomky-Labs/phpqa](https://github.com/Spomky-Labs/phpqa) (1 week ago)
+- [ci: build pull requests without publishing them, and make the build cache work](https://github.com/Spomky-Labs/phpqa/pull/16) on [Spomky-Labs/phpqa](https://github.com/Spomky-Labs/phpqa) (1 week ago)
+- [feat: install Ghostscript and the ImageMagick command line in the image](https://github.com/Spomky-Labs/phpqa/pull/15) on [Spomky-Labs/phpqa](https://github.com/Spomky-Labs/phpqa) (1 week ago)
 - [Merge 3.10.x into 4.0.x: per-response security headers (#552) and Reporting API report types](https://github.com/nelmio/NelmioSecurityBundle/pull/559) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (1 week ago)
 - [List the routes whose controller attributes relax a policy](https://github.com/nelmio/NelmioSecurityBundle/pull/558) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (1 week ago)
 - [Read every Reporting API report type, not only CSP violations](https://github.com/nelmio/NelmioSecurityBundle/pull/557) on [nelmio/NelmioSecurityBundle](https://github.com/nelmio/NelmioSecurityBundle) (1 week ago)
@@ -63,20 +63,20 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 🔭 Latest releases I've contributed to
 
-- [DamienHarper/auditor-bundle](https://github.com/DamienHarper/auditor-bundle) ([8.4.0](https://github.com/DamienHarper/auditor-bundle/releases/tag/8.4.0), today) - The missing audit log library
-- [twigphp/Twig](https://github.com/twigphp/Twig) ([v4.0.0-BETA3](https://github.com/twigphp/Twig/releases/tag/v4.0.0-BETA3), 1 day ago) - Twig, the flexible, fast, and secure template language for PHP
-- [DamienHarper/auditor](https://github.com/DamienHarper/auditor) ([5.3.0](https://github.com/DamienHarper/auditor/releases/tag/5.3.0), 2 days ago) - auditor, the missing audit log library
-- [scheb/2fa](https://github.com/scheb/2fa) ([v7.18.0](https://github.com/scheb/2fa/releases/tag/v7.18.0), 2 days ago) - Two-factor authentication for Symfony applications 🔐
-- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.2](https://github.com/symfony/symfony/releases/tag/v8.2.2), 6 days ago) - The Symfony PHP framework
-- [symfony/web-link](https://github.com/symfony/web-link) ([v8.2.2](https://github.com/symfony/web-link/releases/tag/v8.2.2), 6 days ago) - Manages links between resources
-- [symfony/filesystem](https://github.com/symfony/filesystem) ([v8.2.2](https://github.com/symfony/filesystem/releases/tag/v8.2.2), 6 days ago) - Provides basic utilities for the filesystem
-- [symfony/mime](https://github.com/symfony/mime) ([v8.2.2](https://github.com/symfony/mime/releases/tag/v8.2.2), 6 days ago) - Allows manipulating MIME messages
-- [symfony/cache](https://github.com/symfony/cache) ([v8.2.2](https://github.com/symfony/cache/releases/tag/v8.2.2), 6 days ago) - Provides extended PSR-6, PSR-16 (and tags) implementations
-- [symfony/config](https://github.com/symfony/config) ([v8.2.2](https://github.com/symfony/config/releases/tag/v8.2.2), 6 days ago) - Helps you find, load, combine, autofill and validate configuration values of any kind
+- [DamienHarper/auditor-bundle](https://github.com/DamienHarper/auditor-bundle) ([8.4.0](https://github.com/DamienHarper/auditor-bundle/releases/tag/8.4.0), 1 day ago) - The missing audit log library
+- [twigphp/Twig](https://github.com/twigphp/Twig) ([v4.0.0-BETA3](https://github.com/twigphp/Twig/releases/tag/v4.0.0-BETA3), 2 days ago) - Twig, the flexible, fast, and secure template language for PHP
+- [DamienHarper/auditor](https://github.com/DamienHarper/auditor) ([5.3.0](https://github.com/DamienHarper/auditor/releases/tag/5.3.0), 3 days ago) - auditor, the missing audit log library
+- [scheb/2fa](https://github.com/scheb/2fa) ([v7.18.0](https://github.com/scheb/2fa/releases/tag/v7.18.0), 3 days ago) - Two-factor authentication for Symfony applications 🔐
+- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.2](https://github.com/symfony/symfony/releases/tag/v8.2.2), 1 week ago) - The Symfony PHP framework
+- [symfony/web-link](https://github.com/symfony/web-link) ([v8.2.2](https://github.com/symfony/web-link/releases/tag/v8.2.2), 1 week ago) - Manages links between resources
+- [symfony/filesystem](https://github.com/symfony/filesystem) ([v8.2.2](https://github.com/symfony/filesystem/releases/tag/v8.2.2), 1 week ago) - Provides basic utilities for the filesystem
+- [symfony/mime](https://github.com/symfony/mime) ([v8.2.2](https://github.com/symfony/mime/releases/tag/v8.2.2), 1 week ago) - Allows manipulating MIME messages
+- [symfony/cache](https://github.com/symfony/cache) ([v8.2.2](https://github.com/symfony/cache/releases/tag/v8.2.2), 1 week ago) - Provides extended PSR-6, PSR-16 (and tags) implementations
+- [symfony/config](https://github.com/symfony/config) ([v8.2.2](https://github.com/symfony/config/releases/tag/v8.2.2), 1 week ago) - Helps you find, load, combine, autofill and validate configuration values of any kind
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
-- [toyokumo](https://github.com/toyokumo) (5 days ago)
+- [toyokumo](https://github.com/toyokumo) (6 days ago)
 - [tacman](https://github.com/tacman) (2 years ago)
 - [yousign](https://github.com/yousign) (3 years ago)
 - [passbolt](https://github.com/passbolt) (5 years ago)
