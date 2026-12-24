@@ -37,6 +37,8 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 👷 Check out what I'm currently working on
 
+- [Spomky-Labs/cbor-bundle](https://github.com/Spomky-Labs/cbor-bundle) - The Symfony bundle of CBOR PHP. (today)
+- [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) - Device Bound Session Credentials for Symfony: sessions tied to hardware keys. (today)
 - [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) - WebAuthn and passkeys for PHP and Symfony. (today)
 - [web-token/jwt-framework](https://github.com/web-token/jwt-framework) - JSON Web Tokens: JWS, JWE and JWK. (today)
 - [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) - Authorization for PHP and Symfony: decides whether a requester may act on a subject. (1 day ago)
@@ -44,12 +46,11 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 - [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) - The documentation of the open-source security libraries for PHP published by Slabs. (1 day ago)
 - [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) - X.509 certificates, ASN.1 and public key infrastructure. (1 day ago)
 - [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) - Progressive web apps for Symfony: manifest, service worker and offline support. (1 day ago)
-- [Spomky-Labs/web-push](https://github.com/Spomky-Labs/web-push) - Web push notifications for PHP and Symfony. (1 day ago)
 - [Spomky-Labs/phpqa](https://github.com/Spomky-Labs/phpqa) - A CI-ready quality assurance image for PHP, built on jakzal/phpqa and extended with Castor tasks. (1 week ago)
-- [Sylius/Sylius](https://github.com/Sylius/Sylius) - Headless open-source eCommerce platform on top of PHP/Symfony/API Platform (1 week ago)
 
 #### 🔨 My recent Pull Requests
 
+- [fix: symfony/serializer stays optional, and a CBOR text string stays a string](https://github.com/Spomky-Labs/cbor-bundle/pull/101) on [Spomky-Labs/cbor-bundle](https://github.com/Spomky-Labs/cbor-bundle) (today)
 - [fix(serializer): reject JSON serialization members of the wrong type](https://github.com/web-token/jwt-framework/pull/894) on [web-token/jwt-framework](https://github.com/web-token/jwt-framework) (today)
 - [fix(spc): delegate the ordinary payment collector to the strict SPC comparison](https://github.com/web-auth/webauthn-framework/pull/1074) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
 - [fix(stimulus): confirm SPC payments through the Payment Request API](https://github.com/web-auth/webauthn-framework/pull/1073) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
@@ -59,20 +60,19 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 - [fix: keep the 5.3 signature of the static factories until 6.0](https://github.com/web-auth/webauthn-framework/pull/1068) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
 - [build: drop roave/security-advisories (5.3.x)](https://github.com/web-auth/webauthn-framework/pull/1067) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
 - [Merge 5.4.x into 6.0.x](https://github.com/web-auth/webauthn-framework/pull/1066) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
-- [Merge 4.4.x into 5.0.x](https://github.com/web-token/jwt-framework/pull/893) on [web-token/jwt-framework](https://github.com/web-token/jwt-framework) (today)
 
 #### 🔭 Latest releases I've contributed to
 
+- [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) ([11.5.3](https://github.com/Spomky-Labs/otphp/releases/tag/11.5.3), today) - TOTP and HOTP one-time passwords.
+- [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) ([3.4.4](https://github.com/Spomky-Labs/cbor-php/releases/tag/3.4.4), today) - CBOR encoding and decoding.
+- [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) ([1.5.17](https://github.com/Spomky-Labs/pwa-bundle/releases/tag/1.5.17), today) - Progressive web apps for Symfony: manifest, service worker and offline support.
+- [web-auth/cose-lib](https://github.com/web-auth/cose-lib) ([4.9.1](https://github.com/web-auth/cose-lib/releases/tag/4.9.1), today) - COSE signing, encryption and key management.
+- [Spomky-Labs/cbor-bundle](https://github.com/Spomky-Labs/cbor-bundle) ([3.1.1](https://github.com/Spomky-Labs/cbor-bundle/releases/tag/3.1.1), today) - The Symfony bundle of CBOR PHP.
+- [Spomky-Labs/web-push](https://github.com/Spomky-Labs/web-push) ([3.3.1](https://github.com/Spomky-Labs/web-push/releases/tag/3.3.1), today) - Web push notifications for PHP and Symfony.
+- [Spomky-Labs/aes-key-wrap](https://github.com/Spomky-Labs/aes-key-wrap) ([7.0.2](https://github.com/Spomky-Labs/aes-key-wrap/releases/tag/7.0.2), today) - AES key wrapping for PHP, RFC 3394 and RFC 5649.
+- [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) ([0.3.1](https://github.com/Spomky-Labs/dbsc-bundle/releases/tag/0.3.1), today) - Device Bound Session Credentials for Symfony: sessions tied to hardware keys.
 - [web-token/jwt-framework](https://github.com/web-token/jwt-framework) ([4.4.0](https://github.com/web-token/jwt-framework/releases/tag/4.4.0), today) - JSON Web Tokens: JWS, JWE and JWK.
 - [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) ([5.4.0](https://github.com/web-auth/webauthn-framework/releases/tag/5.4.0), today) - WebAuthn and passkeys for PHP and Symfony.
-- [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) ([1.7.0](https://github.com/Spomky-Labs/pki-framework/releases/tag/1.7.0), today) - X.509 certificates, ASN.1 and public key infrastructure.
-- [DamienHarper/auditor-bundle](https://github.com/DamienHarper/auditor-bundle) ([8.4.0](https://github.com/DamienHarper/auditor-bundle/releases/tag/8.4.0), 2 days ago) - The missing audit log library
-- [Sylius/Sylius](https://github.com/Sylius/Sylius) ([v2.3.6](https://github.com/Sylius/Sylius/releases/tag/v2.3.6), 3 days ago) - Headless open-source eCommerce platform on top of PHP/Symfony/API Platform
-- [twigphp/Twig](https://github.com/twigphp/Twig) ([v4.0.0-BETA3](https://github.com/twigphp/Twig/releases/tag/v4.0.0-BETA3), 3 days ago) - Twig, the flexible, fast, and secure template language for PHP
-- [DamienHarper/auditor](https://github.com/DamienHarper/auditor) ([5.3.0](https://github.com/DamienHarper/auditor/releases/tag/5.3.0), 4 days ago) - auditor, the missing audit log library
-- [scheb/2fa](https://github.com/scheb/2fa) ([v7.18.0](https://github.com/scheb/2fa/releases/tag/v7.18.0), 4 days ago) - Two-factor authentication for Symfony applications 🔐
-- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.2](https://github.com/symfony/symfony/releases/tag/v8.2.2), 1 week ago) - The Symfony PHP framework
-- [symfony/web-link](https://github.com/symfony/web-link) ([v8.2.2](https://github.com/symfony/web-link/releases/tag/v8.2.2), 1 week ago) - Manages links between resources
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
