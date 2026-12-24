@@ -37,6 +37,7 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 👷 Check out what I'm currently working on
 
+- [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) - WebAuthn and passkeys for PHP and Symfony. (today)
 - [web-token/jwt-framework](https://github.com/web-token/jwt-framework) - JSON Web Tokens: JWS, JWE and JWK. (today)
 - [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) - Authorization for PHP and Symfony: decides whether a requester may act on a subject. (1 day ago)
 - [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) - CBOR encoding and decoding. (1 day ago)
@@ -44,26 +45,26 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 - [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) - X.509 certificates, ASN.1 and public key infrastructure. (1 day ago)
 - [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) - Progressive web apps for Symfony: manifest, service worker and offline support. (1 day ago)
 - [Spomky-Labs/web-push](https://github.com/Spomky-Labs/web-push) - Web push notifications for PHP and Symfony. (1 day ago)
-- [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) - WebAuthn and passkeys for PHP and Symfony. (1 day ago)
 - [Spomky-Labs/phpqa](https://github.com/Spomky-Labs/phpqa) - A CI-ready quality assurance image for PHP, built on jakzal/phpqa and extended with Castor tasks. (1 week ago)
 - [Sylius/Sylius](https://github.com/Sylius/Sylius) - Headless open-source eCommerce platform on top of PHP/Symfony/API Platform (1 week ago)
 
 #### 🔨 My recent Pull Requests
 
+- [fix(serializer): reject JSON serialization members of the wrong type](https://github.com/web-token/jwt-framework/pull/894) on [web-token/jwt-framework](https://github.com/web-token/jwt-framework) (today)
+- [fix(spc): delegate the ordinary payment collector to the strict SPC comparison](https://github.com/web-auth/webauthn-framework/pull/1074) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
+- [fix(stimulus): confirm SPC payments through the Payment Request API](https://github.com/web-auth/webauthn-framework/pull/1073) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
+- [fix(spc): refuse a plain assertion answering payment request options](https://github.com/web-auth/webauthn-framework/pull/1072) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
+- [feat(spc): verify Secure Payment Confirmation ceremonies](https://github.com/web-auth/webauthn-framework/pull/1071) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
+- [fix(bundle): default the Relying Party ID of a creation profile without rp to the host of the request](https://github.com/web-auth/webauthn-framework/pull/1070) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
+- [fix: keep the 5.3 signature of the static factories until 6.0](https://github.com/web-auth/webauthn-framework/pull/1068) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
+- [build: drop roave/security-advisories (5.3.x)](https://github.com/web-auth/webauthn-framework/pull/1067) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
 - [Merge 5.4.x into 6.0.x](https://github.com/web-auth/webauthn-framework/pull/1066) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
 - [Merge 4.4.x into 5.0.x](https://github.com/web-token/jwt-framework/pull/893) on [web-token/jwt-framework](https://github.com/web-token/jwt-framework) (today)
-- [fix(x509): read the common name of the legacy fallback of HostNameMatcher as the path validator does](https://github.com/Spomky-Labs/pki-framework/pull/237) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (1 day ago)
-- [fix(crypto-types): give a created key version 1 without its public key and version 2 with it, as RFC 5958 section 2 requires](https://github.com/Spomky-Labs/pki-framework/pull/236) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (1 day ago)
-- [fix(x501): write a TeletexString of an attribute type without a value class in the RFC 4514 number sign form](https://github.com/Spomky-Labs/pki-framework/pull/235) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (1 day ago)
-- [docs(pwa): fix the console commands, and the service worker needs no file](https://github.com/Spomky-Labs/docs/pull/69) on [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) (1 day ago)
-- [fix: pwa:create:config no longer creates a service worker source file](https://github.com/Spomky-Labs/pwa-bundle/pull/550) on [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) (1 day ago)
-- [test(cryptotypes): give the RFC 8410 tests that only read a fixture name a provider of their own](https://github.com/Spomky-Labs/pki-framework/pull/233) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (1 day ago)
-- [fix(x501): read "=" and a non-leading "#" unescaped in a DN attribute value, as RFC 4514 allows](https://github.com/Spomky-Labs/pki-framework/pull/230) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (1 day ago)
-- [fix(x501): require the normalizer polyfill and report its absence as a StringPreparationException](https://github.com/Spomky-Labs/pki-framework/pull/228) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (1 day ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [web-token/jwt-framework](https://github.com/web-token/jwt-framework) ([4.3.2](https://github.com/web-token/jwt-framework/releases/tag/4.3.2), today) - JSON Web Tokens: JWS, JWE and JWK.
+- [web-token/jwt-framework](https://github.com/web-token/jwt-framework) ([4.4.0](https://github.com/web-token/jwt-framework/releases/tag/4.4.0), today) - JSON Web Tokens: JWS, JWE and JWK.
+- [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) ([5.4.0](https://github.com/web-auth/webauthn-framework/releases/tag/5.4.0), today) - WebAuthn and passkeys for PHP and Symfony.
 - [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) ([1.7.0](https://github.com/Spomky-Labs/pki-framework/releases/tag/1.7.0), today) - X.509 certificates, ASN.1 and public key infrastructure.
 - [DamienHarper/auditor-bundle](https://github.com/DamienHarper/auditor-bundle) ([8.4.0](https://github.com/DamienHarper/auditor-bundle/releases/tag/8.4.0), 2 days ago) - The missing audit log library
 - [Sylius/Sylius](https://github.com/Sylius/Sylius) ([v2.3.6](https://github.com/Sylius/Sylius/releases/tag/v2.3.6), 3 days ago) - Headless open-source eCommerce platform on top of PHP/Symfony/API Platform
@@ -72,7 +73,6 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 - [scheb/2fa](https://github.com/scheb/2fa) ([v7.18.0](https://github.com/scheb/2fa/releases/tag/v7.18.0), 4 days ago) - Two-factor authentication for Symfony applications 🔐
 - [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.2](https://github.com/symfony/symfony/releases/tag/v8.2.2), 1 week ago) - The Symfony PHP framework
 - [symfony/web-link](https://github.com/symfony/web-link) ([v8.2.2](https://github.com/symfony/web-link/releases/tag/v8.2.2), 1 week ago) - Manages links between resources
-- [symfony/filesystem](https://github.com/symfony/filesystem) ([v8.2.2](https://github.com/symfony/filesystem/releases/tag/v8.2.2), 1 week ago) - Provides basic utilities for the filesystem
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
