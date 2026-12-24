@@ -37,6 +37,7 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 👷 Check out what I'm currently working on
 
+- [web-token/jwt-framework](https://github.com/web-token/jwt-framework) - JSON Web Tokens: JWS, JWE and JWK. (today)
 - [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) - Authorization for PHP and Symfony: decides whether a requester may act on a subject. (1 day ago)
 - [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) - CBOR encoding and decoding. (1 day ago)
 - [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) - The documentation of the open-source security libraries for PHP published by Slabs. (1 day ago)
@@ -44,12 +45,13 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 - [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) - Progressive web apps for Symfony: manifest, service worker and offline support. (1 day ago)
 - [Spomky-Labs/web-push](https://github.com/Spomky-Labs/web-push) - Web push notifications for PHP and Symfony. (1 day ago)
 - [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) - WebAuthn and passkeys for PHP and Symfony. (1 day ago)
-- [web-token/jwt-framework](https://github.com/web-token/jwt-framework) - JSON Web Tokens: JWS, JWE and JWK. (1 day ago)
 - [Spomky-Labs/phpqa](https://github.com/Spomky-Labs/phpqa) - A CI-ready quality assurance image for PHP, built on jakzal/phpqa and extended with Castor tasks. (1 week ago)
 - [Sylius/Sylius](https://github.com/Sylius/Sylius) - Headless open-source eCommerce platform on top of PHP/Symfony/API Platform (1 week ago)
 
 #### 🔨 My recent Pull Requests
 
+- [Merge 5.4.x into 6.0.x](https://github.com/web-auth/webauthn-framework/pull/1066) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
+- [Merge 4.4.x into 5.0.x](https://github.com/web-token/jwt-framework/pull/893) on [web-token/jwt-framework](https://github.com/web-token/jwt-framework) (today)
 - [fix(x509): read the common name of the legacy fallback of HostNameMatcher as the path validator does](https://github.com/Spomky-Labs/pki-framework/pull/237) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (1 day ago)
 - [fix(crypto-types): give a created key version 1 without its public key and version 2 with it, as RFC 5958 section 2 requires](https://github.com/Spomky-Labs/pki-framework/pull/236) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (1 day ago)
 - [fix(x501): write a TeletexString of an attribute type without a value class in the RFC 4514 number sign form](https://github.com/Spomky-Labs/pki-framework/pull/235) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (1 day ago)
@@ -58,12 +60,11 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 - [test(cryptotypes): give the RFC 8410 tests that only read a fixture name a provider of their own](https://github.com/Spomky-Labs/pki-framework/pull/233) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (1 day ago)
 - [fix(x501): read "=" and a non-leading "#" unescaped in a DN attribute value, as RFC 4514 allows](https://github.com/Spomky-Labs/pki-framework/pull/230) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (1 day ago)
 - [fix(x501): require the normalizer polyfill and report its absence as a StringPreparationException](https://github.com/Spomky-Labs/pki-framework/pull/228) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (1 day ago)
-- [fix(cryptotypes): keep RSASSA-PSS and RFC 8410 private keys intact in PrivateKeyInfo](https://github.com/Spomky-Labs/pki-framework/pull/227) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (1 day ago)
-- [build: drop roave/security-advisories](https://github.com/Spomky-Labs/cbor-php/pull/220) on [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) (1 day ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) ([1.6.5](https://github.com/Spomky-Labs/pki-framework/releases/tag/1.6.5), 1 day ago) - X.509 certificates, ASN.1 and public key infrastructure.
+- [web-token/jwt-framework](https://github.com/web-token/jwt-framework) ([4.3.2](https://github.com/web-token/jwt-framework/releases/tag/4.3.2), today) - JSON Web Tokens: JWS, JWE and JWK.
+- [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) ([1.7.0](https://github.com/Spomky-Labs/pki-framework/releases/tag/1.7.0), today) - X.509 certificates, ASN.1 and public key infrastructure.
 - [DamienHarper/auditor-bundle](https://github.com/DamienHarper/auditor-bundle) ([8.4.0](https://github.com/DamienHarper/auditor-bundle/releases/tag/8.4.0), 2 days ago) - The missing audit log library
 - [Sylius/Sylius](https://github.com/Sylius/Sylius) ([v2.3.6](https://github.com/Sylius/Sylius/releases/tag/v2.3.6), 3 days ago) - Headless open-source eCommerce platform on top of PHP/Symfony/API Platform
 - [twigphp/Twig](https://github.com/twigphp/Twig) ([v4.0.0-BETA3](https://github.com/twigphp/Twig/releases/tag/v4.0.0-BETA3), 3 days ago) - Twig, the flexible, fast, and secure template language for PHP
@@ -72,7 +73,6 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 - [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.2](https://github.com/symfony/symfony/releases/tag/v8.2.2), 1 week ago) - The Symfony PHP framework
 - [symfony/web-link](https://github.com/symfony/web-link) ([v8.2.2](https://github.com/symfony/web-link/releases/tag/v8.2.2), 1 week ago) - Manages links between resources
 - [symfony/filesystem](https://github.com/symfony/filesystem) ([v8.2.2](https://github.com/symfony/filesystem/releases/tag/v8.2.2), 1 week ago) - Provides basic utilities for the filesystem
-- [symfony/mime](https://github.com/symfony/mime) ([v8.2.2](https://github.com/symfony/mime/releases/tag/v8.2.2), 1 week ago) - Allows manipulating MIME messages
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
