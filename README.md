@@ -37,32 +37,33 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 👷 Check out what I'm currently working on
 
+- [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) - The documentation of the open-source security libraries for PHP published by Slabs. (today)
 - [web-auth/webauthn-demos](https://github.com/web-auth/webauthn-demos) - Runnable demos of WebAuthn Framework: passkeys, usernameless, passkey upgrade, Signal API and extensions. (today)
+- [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) - WebAuthn and passkeys for PHP and Symfony. (today)
+- [web-token/jwt-framework](https://github.com/web-token/jwt-framework) - JSON Web Tokens: JWS, JWE and JWK. (today)
 - [Spomky-Labs/cbor-bundle](https://github.com/Spomky-Labs/cbor-bundle) - The Symfony bundle of CBOR PHP. (1 day ago)
 - [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) - CBOR encoding and decoding. (1 day ago)
 - [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) - Device Bound Session Credentials for Symfony: sessions tied to hardware keys. (1 day ago)
 - [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) - TOTP and HOTP one-time passwords. (1 day ago)
 - [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) - Progressive web apps for Symfony: manifest, service worker and offline support. (1 day ago)
-- [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) - WebAuthn and passkeys for PHP and Symfony. (1 day ago)
-- [web-token/jwt-framework](https://github.com/web-token/jwt-framework) - JSON Web Tokens: JWS, JWE and JWK. (1 day ago)
 - [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) - Authorization for PHP and Symfony: decides whether a requester may act on a subject. (2 days ago)
-- [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) - The documentation of the open-source security libraries for PHP published by Slabs. (2 days ago)
 
 #### 🔨 My recent Pull Requests
 
-- [fix: symfony/serializer stays optional, and a CBOR text string stays a string](https://github.com/Spomky-Labs/cbor-bundle/pull/101) on [Spomky-Labs/cbor-bundle](https://github.com/Spomky-Labs/cbor-bundle) (1 day ago)
-- [fix(serializer): reject JSON serialization members of the wrong type](https://github.com/web-token/jwt-framework/pull/894) on [web-token/jwt-framework](https://github.com/web-token/jwt-framework) (1 day ago)
-- [fix(spc): delegate the ordinary payment collector to the strict SPC comparison](https://github.com/web-auth/webauthn-framework/pull/1074) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (1 day ago)
-- [fix(stimulus): confirm SPC payments through the Payment Request API](https://github.com/web-auth/webauthn-framework/pull/1073) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (1 day ago)
-- [fix(spc): refuse a plain assertion answering payment request options](https://github.com/web-auth/webauthn-framework/pull/1072) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (1 day ago)
-- [feat(spc): verify Secure Payment Confirmation ceremonies](https://github.com/web-auth/webauthn-framework/pull/1071) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (1 day ago)
-- [fix(bundle): default the Relying Party ID of a creation profile without rp to the host of the request](https://github.com/web-auth/webauthn-framework/pull/1070) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (1 day ago)
-- [fix: keep the 5.3 signature of the static factories until 6.0](https://github.com/web-auth/webauthn-framework/pull/1068) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (1 day ago)
-- [build: drop roave/security-advisories (5.3.x)](https://github.com/web-auth/webauthn-framework/pull/1067) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (1 day ago)
-- [Merge 5.4.x into 6.0.x](https://github.com/web-auth/webauthn-framework/pull/1066) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (1 day ago)
+- [docs(webauthn): the migration from 5.4 to 6.0 lists every change merged into 6.0.x](https://github.com/Spomky-Labs/docs/pull/72) on [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) (today)
+- [Merge 5.4.x into 6.0.x](https://github.com/web-auth/webauthn-framework/pull/1085) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
+- [feat(symfony)!: remove the deprecated profile sections and the profile node of the firewall](https://github.com/web-auth/webauthn-framework/pull/1084) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
+- [feat(symfony)!: remove the deprecated controllers section and the controller factories](https://github.com/web-auth/webauthn-framework/pull/1083) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
+- [fix(symfony): the creation options helper no longer raises the Relying Party name deprecation](https://github.com/web-auth/webauthn-framework/pull/1082) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
+- [feat(webauthn)!: remove the deprecated name of PublicKeyCredentialRpEntity](https://github.com/web-auth/webauthn-framework/pull/1081) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
+- [fix(symfony): raise the profile deprecations only for a configuration that writes the section](https://github.com/web-auth/webauthn-framework/pull/1080) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
+- [fix(webauthn): throw InvalidDataException for a mistyped crossOrigin or topOrigin and an undecodable challenge](https://github.com/web-auth/webauthn-framework/pull/1079) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
+- [fix(key-mgmt): keep the 4.4 signature of JWKFactoryInterface::fromJsonObject()](https://github.com/web-token/jwt-framework/pull/902) on [web-token/jwt-framework](https://github.com/web-token/jwt-framework) (today)
+- [fix(bundle): restore the algorithms in the payload of the builder failure events](https://github.com/web-token/jwt-framework/pull/901) on [web-token/jwt-framework](https://github.com/web-token/jwt-framework) (today)
 
 #### 🔭 Latest releases I've contributed to
 
+- [web-token/jwt-framework](https://github.com/web-token/jwt-framework) ([5.0.0](https://github.com/web-token/jwt-framework/releases/tag/5.0.0), today) - JSON Web Tokens: JWS, JWE and JWK.
 - [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) ([11.5.3](https://github.com/Spomky-Labs/otphp/releases/tag/11.5.3), 1 day ago) - TOTP and HOTP one-time passwords.
 - [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) ([3.4.4](https://github.com/Spomky-Labs/cbor-php/releases/tag/3.4.4), 1 day ago) - CBOR encoding and decoding.
 - [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) ([1.5.17](https://github.com/Spomky-Labs/pwa-bundle/releases/tag/1.5.17), 1 day ago) - Progressive web apps for Symfony: manifest, service worker and offline support.
@@ -71,7 +72,6 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 - [Spomky-Labs/web-push](https://github.com/Spomky-Labs/web-push) ([3.3.1](https://github.com/Spomky-Labs/web-push/releases/tag/3.3.1), 1 day ago) - Web push notifications for PHP and Symfony.
 - [Spomky-Labs/aes-key-wrap](https://github.com/Spomky-Labs/aes-key-wrap) ([7.0.2](https://github.com/Spomky-Labs/aes-key-wrap/releases/tag/7.0.2), 1 day ago) - AES key wrapping for PHP, RFC 3394 and RFC 5649.
 - [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) ([0.3.1](https://github.com/Spomky-Labs/dbsc-bundle/releases/tag/0.3.1), 1 day ago) - Device Bound Session Credentials for Symfony: sessions tied to hardware keys.
-- [web-token/jwt-framework](https://github.com/web-token/jwt-framework) ([4.4.0](https://github.com/web-token/jwt-framework/releases/tag/4.4.0), 1 day ago) - JSON Web Tokens: JWS, JWE and JWK.
 - [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) ([5.4.0](https://github.com/web-auth/webauthn-framework/releases/tag/5.4.0), 1 day ago) - WebAuthn and passkeys for PHP and Symfony.
 
 #### ❤️ These awesome people sponsor me (thank you!)
