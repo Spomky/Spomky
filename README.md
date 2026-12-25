@@ -50,19 +50,20 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 🔨 My recent Pull Requests
 
+- [fix: the manifest, favicons and service worker builders keep the objects they denormalize in a pool derived from cache.system](https://github.com/Spomky-Labs/pwa-bundle/pull/556) on [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) (today)
+- [fix: register EarlyHintsListener and ResourceHintsListener so early_hints and resource_hints send their Link header (#554)](https://github.com/Spomky-Labs/pwa-bundle/pull/555) on [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) (today)
+- [Merge 5.4.x into 6.0.x](https://github.com/web-auth/webauthn-framework/pull/1090) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
+- [docs(webauthn): the 6.0 migration guide removes the webauthn firewall and the Stimulus Composer package](https://github.com/Spomky-Labs/docs/pull/73) on [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) (today)
+- [fix(symfony): raise the deprecations of the webauthn firewall, of the stimulus bundle and of the services removed in 6.0.0](https://github.com/web-auth/webauthn-framework/pull/1089) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
+- [feat(symfony)!: remove what the firewall and the profiles left without user](https://github.com/web-auth/webauthn-framework/pull/1088) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
+- [feat(symfony)!: remove the deprecated webauthn firewall](https://github.com/web-auth/webauthn-framework/pull/1087) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
+- [feat(stimulus)!: remove the deprecated web-auth/webauthn-stimulus Composer package](https://github.com/web-auth/webauthn-framework/pull/1086) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
 - [docs(webauthn): the migration from 5.4 to 6.0 lists every change merged into 6.0.x](https://github.com/Spomky-Labs/docs/pull/72) on [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) (today)
 - [Merge 5.4.x into 6.0.x](https://github.com/web-auth/webauthn-framework/pull/1085) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
-- [feat(symfony)!: remove the deprecated profile sections and the profile node of the firewall](https://github.com/web-auth/webauthn-framework/pull/1084) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
-- [feat(symfony)!: remove the deprecated controllers section and the controller factories](https://github.com/web-auth/webauthn-framework/pull/1083) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
-- [fix(symfony): the creation options helper no longer raises the Relying Party name deprecation](https://github.com/web-auth/webauthn-framework/pull/1082) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
-- [feat(webauthn)!: remove the deprecated name of PublicKeyCredentialRpEntity](https://github.com/web-auth/webauthn-framework/pull/1081) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
-- [fix(symfony): raise the profile deprecations only for a configuration that writes the section](https://github.com/web-auth/webauthn-framework/pull/1080) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
-- [fix(webauthn): throw InvalidDataException for a mistyped crossOrigin or topOrigin and an undecodable challenge](https://github.com/web-auth/webauthn-framework/pull/1079) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
-- [fix(key-mgmt): keep the 4.4 signature of JWKFactoryInterface::fromJsonObject()](https://github.com/web-token/jwt-framework/pull/902) on [web-token/jwt-framework](https://github.com/web-token/jwt-framework) (today)
-- [fix(bundle): restore the algorithms in the payload of the builder failure events](https://github.com/web-token/jwt-framework/pull/901) on [web-token/jwt-framework](https://github.com/web-token/jwt-framework) (today)
 
 #### 🔭 Latest releases I've contributed to
 
+- [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) ([5.4.1](https://github.com/web-auth/webauthn-framework/releases/tag/5.4.1), today) - WebAuthn and passkeys for PHP and Symfony.
 - [web-token/jwt-framework](https://github.com/web-token/jwt-framework) ([5.0.0](https://github.com/web-token/jwt-framework/releases/tag/5.0.0), today) - JSON Web Tokens: JWS, JWE and JWK.
 - [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) ([11.5.3](https://github.com/Spomky-Labs/otphp/releases/tag/11.5.3), 1 day ago) - TOTP and HOTP one-time passwords.
 - [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) ([3.4.4](https://github.com/Spomky-Labs/cbor-php/releases/tag/3.4.4), 1 day ago) - CBOR encoding and decoding.
@@ -72,7 +73,6 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 - [Spomky-Labs/web-push](https://github.com/Spomky-Labs/web-push) ([3.3.1](https://github.com/Spomky-Labs/web-push/releases/tag/3.3.1), 1 day ago) - Web push notifications for PHP and Symfony.
 - [Spomky-Labs/aes-key-wrap](https://github.com/Spomky-Labs/aes-key-wrap) ([7.0.2](https://github.com/Spomky-Labs/aes-key-wrap/releases/tag/7.0.2), 1 day ago) - AES key wrapping for PHP, RFC 3394 and RFC 5649.
 - [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) ([0.3.1](https://github.com/Spomky-Labs/dbsc-bundle/releases/tag/0.3.1), 1 day ago) - Device Bound Session Credentials for Symfony: sessions tied to hardware keys.
-- [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) ([5.4.0](https://github.com/web-auth/webauthn-framework/releases/tag/5.4.0), 1 day ago) - WebAuthn and passkeys for PHP and Symfony.
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
