@@ -37,29 +37,29 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 👷 Check out what I'm currently working on
 
+- [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) - Authorization for PHP and Symfony: decides whether a requester may act on a subject. (today)
 - [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) - Device Bound Session Credentials for Symfony: sessions tied to hardware keys. (today)
 - [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) - The documentation of the open-source security libraries for PHP published by Slabs. (today)
+- [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) - X.509 certificates, ASN.1 and public key infrastructure. (today)
 - [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) - Progressive web apps for Symfony: manifest, service worker and offline support. (today)
-- [web-auth/webauthn-demos](https://github.com/web-auth/webauthn-demos) - Runnable demos of WebAuthn Framework: passkeys, usernameless, passkey upgrade, Signal API and extensions. (1 day ago)
-- [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) - WebAuthn and passkeys for PHP and Symfony. (1 day ago)
-- [web-token/jwt-framework](https://github.com/web-token/jwt-framework) - JSON Web Tokens: JWS, JWE and JWK. (1 day ago)
-- [Spomky-Labs/cbor-bundle](https://github.com/Spomky-Labs/cbor-bundle) - The Symfony bundle of CBOR PHP. (2 days ago)
-- [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) - CBOR encoding and decoding. (2 days ago)
-- [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) - TOTP and HOTP one-time passwords. (2 days ago)
-- [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) - Authorization for PHP and Symfony: decides whether a requester may act on a subject. (3 days ago)
+- [beffroi-auth/application](https://github.com/beffroi-auth/application) - Read-only split of apps/beffroi of beffroi-auth/beffroi. The identity provider application of Beffroi: Symfony on FrankenPHP, its image set by the environment, the one way Beffroi is deployed. (today)
+- [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) - Beffroi: an identity provider for the Symfony ecosystem. OAuth 2.0 / OpenID Connect first, pure-PHP components, one complete application. (today)
+- [beffroi-auth/core](https://github.com/beffroi-auth/core) - Read-only split of src/core of beffroi-auth/beffroi. Identity core: tenants, users, credentials, linked identities, groups, authentication sessions, keys. Pure PHP. (today)
+- [beffroi-auth/oidc](https://github.com/beffroi-auth/oidc) - Read-only split of src/oidc of beffroi-auth/beffroi. OAuth 2.0 and OpenID Connect: clients, authorization requests, grants, tokens, discovery, JWKS, UserInfo, logout. Pure PHP. (today)
+- [beffroi-auth/tui](https://github.com/beffroi-auth/tui) - Read-only split of apps/tui of beffroi-auth/beffroi. The terminal client of the administration of a Beffroi instance: a confidential client of its provider, signed in by a phishing-resistant proof, holding tokens bound to a key of its run. (today)
 
 #### 🔨 My recent Pull Requests
 
-- [docs(dbsc): 0.4 takes the relying party side of federated sessions only](https://github.com/Spomky-Labs/docs/pull/74) on [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) (today)
-- [Withdraw the session provider side of federated sessions from 0.4.0](https://github.com/Spomky-Labs/dbsc-bundle/pull/17) on [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) (today)
-- [fix: the manifest, favicons and service worker builders keep the objects they denormalize in a pool derived from cache.system](https://github.com/Spomky-Labs/pwa-bundle/pull/556) on [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) (1 day ago)
-- [fix: register EarlyHintsListener and ResourceHintsListener so early_hints and resource_hints send their Link header (#554)](https://github.com/Spomky-Labs/pwa-bundle/pull/555) on [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) (1 day ago)
-- [Merge 5.4.x into 6.0.x](https://github.com/web-auth/webauthn-framework/pull/1090) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (1 day ago)
-- [docs(webauthn): the 6.0 migration guide removes the webauthn firewall and the Stimulus Composer package](https://github.com/Spomky-Labs/docs/pull/73) on [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) (1 day ago)
-- [fix(symfony): raise the deprecations of the webauthn firewall, of the stimulus bundle and of the services removed in 6.0.0](https://github.com/web-auth/webauthn-framework/pull/1089) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (1 day ago)
-- [feat(symfony)!: remove what the firewall and the profiles left without user](https://github.com/web-auth/webauthn-framework/pull/1088) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (1 day ago)
-- [feat(symfony)!: remove the deprecated webauthn firewall](https://github.com/web-auth/webauthn-framework/pull/1087) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (1 day ago)
-- [feat(stimulus)!: remove the deprecated web-auth/webauthn-stimulus Composer package](https://github.com/web-auth/webauthn-framework/pull/1086) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (1 day ago)
+- [docs(acf): the 1.0 pages follow milestone 1.0.0](https://github.com/Spomky-Labs/docs/pull/75) on [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) (today)
+- [fix: a bridged vote keeps its reasons and its data](https://github.com/Spomky-Labs/access-control-framework/pull/44) on [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) (today)
+- [feat: AccessControlTrait::getAccessControlDecision()](https://github.com/Spomky-Labs/access-control-framework/pull/43) on [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) (today)
+- [fix: a bridged voter keeps the priority Security gives it](https://github.com/Spomky-Labs/access-control-framework/pull/42) on [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) (today)
+- [fix: #[IsGranted(statusCode:)] throws the exception class of its status](https://github.com/Spomky-Labs/access-control-framework/pull/41) on [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) (today)
+- [ci: repair the 1.5.x pipeline](https://github.com/Spomky-Labs/pki-framework/pull/239) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (today)
+- [Make the CI of 3.2.x green again](https://github.com/Spomky-Labs/web-push/pull/120) on [Spomky-Labs/web-push](https://github.com/Spomky-Labs/web-push) (today)
+- [ci: green 4.7.x again with today's phpqa images](https://github.com/web-auth/cose-lib/pull/259) on [web-auth/cose-lib](https://github.com/web-auth/cose-lib) (today)
+- [ci: make the 0.2.x pipeline green again (ECS 13 sets, Rector)](https://github.com/Spomky-Labs/dbsc-bundle/pull/18) on [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) (today)
+- [ci: give the release and lock workflows least-privilege permissions](https://github.com/Spomky-Labs/pki-framework/pull/238) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (today)
 
 #### 🔭 Latest releases I've contributed to
 
