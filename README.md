@@ -37,19 +37,21 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 👷 Check out what I'm currently working on
 
-- [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) - The documentation of the open-source security libraries for PHP published by Slabs. (1 day ago)
+- [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) - Device Bound Session Credentials for Symfony: sessions tied to hardware keys. (today)
+- [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) - The documentation of the open-source security libraries for PHP published by Slabs. (today)
+- [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) - Progressive web apps for Symfony: manifest, service worker and offline support. (today)
 - [web-auth/webauthn-demos](https://github.com/web-auth/webauthn-demos) - Runnable demos of WebAuthn Framework: passkeys, usernameless, passkey upgrade, Signal API and extensions. (1 day ago)
 - [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) - WebAuthn and passkeys for PHP and Symfony. (1 day ago)
 - [web-token/jwt-framework](https://github.com/web-token/jwt-framework) - JSON Web Tokens: JWS, JWE and JWK. (1 day ago)
 - [Spomky-Labs/cbor-bundle](https://github.com/Spomky-Labs/cbor-bundle) - The Symfony bundle of CBOR PHP. (2 days ago)
 - [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) - CBOR encoding and decoding. (2 days ago)
-- [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) - Device Bound Session Credentials for Symfony: sessions tied to hardware keys. (2 days ago)
 - [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) - TOTP and HOTP one-time passwords. (2 days ago)
-- [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) - Progressive web apps for Symfony: manifest, service worker and offline support. (2 days ago)
 - [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) - Authorization for PHP and Symfony: decides whether a requester may act on a subject. (3 days ago)
 
 #### 🔨 My recent Pull Requests
 
+- [docs(dbsc): 0.4 takes the relying party side of federated sessions only](https://github.com/Spomky-Labs/docs/pull/74) on [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) (today)
+- [Withdraw the session provider side of federated sessions from 0.4.0](https://github.com/Spomky-Labs/dbsc-bundle/pull/17) on [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) (today)
 - [fix: the manifest, favicons and service worker builders keep the objects they denormalize in a pool derived from cache.system](https://github.com/Spomky-Labs/pwa-bundle/pull/556) on [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) (1 day ago)
 - [fix: register EarlyHintsListener and ResourceHintsListener so early_hints and resource_hints send their Link header (#554)](https://github.com/Spomky-Labs/pwa-bundle/pull/555) on [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) (1 day ago)
 - [Merge 5.4.x into 6.0.x](https://github.com/web-auth/webauthn-framework/pull/1090) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (1 day ago)
@@ -58,21 +60,19 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 - [feat(symfony)!: remove what the firewall and the profiles left without user](https://github.com/web-auth/webauthn-framework/pull/1088) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (1 day ago)
 - [feat(symfony)!: remove the deprecated webauthn firewall](https://github.com/web-auth/webauthn-framework/pull/1087) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (1 day ago)
 - [feat(stimulus)!: remove the deprecated web-auth/webauthn-stimulus Composer package](https://github.com/web-auth/webauthn-framework/pull/1086) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (1 day ago)
-- [docs(webauthn): the migration from 5.4 to 6.0 lists every change merged into 6.0.x](https://github.com/Spomky-Labs/docs/pull/72) on [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) (1 day ago)
-- [Merge 5.4.x into 6.0.x](https://github.com/web-auth/webauthn-framework/pull/1085) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (1 day ago)
 
 #### 🔭 Latest releases I've contributed to
 
+- [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) ([0.4.0](https://github.com/Spomky-Labs/dbsc-bundle/releases/tag/0.4.0), today) - Device Bound Session Credentials for Symfony: sessions tied to hardware keys.
+- [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) ([1.6.2](https://github.com/Spomky-Labs/pwa-bundle/releases/tag/1.6.2), today) - Progressive web apps for Symfony: manifest, service worker and offline support.
 - [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) ([5.4.1](https://github.com/web-auth/webauthn-framework/releases/tag/5.4.1), 1 day ago) - WebAuthn and passkeys for PHP and Symfony.
 - [web-token/jwt-framework](https://github.com/web-token/jwt-framework) ([5.0.0](https://github.com/web-token/jwt-framework/releases/tag/5.0.0), 1 day ago) - JSON Web Tokens: JWS, JWE and JWK.
 - [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) ([11.5.3](https://github.com/Spomky-Labs/otphp/releases/tag/11.5.3), 2 days ago) - TOTP and HOTP one-time passwords.
 - [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) ([3.4.4](https://github.com/Spomky-Labs/cbor-php/releases/tag/3.4.4), 2 days ago) - CBOR encoding and decoding.
-- [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) ([1.5.17](https://github.com/Spomky-Labs/pwa-bundle/releases/tag/1.5.17), 2 days ago) - Progressive web apps for Symfony: manifest, service worker and offline support.
 - [web-auth/cose-lib](https://github.com/web-auth/cose-lib) ([4.9.1](https://github.com/web-auth/cose-lib/releases/tag/4.9.1), 2 days ago) - COSE signing, encryption and key management.
 - [Spomky-Labs/cbor-bundle](https://github.com/Spomky-Labs/cbor-bundle) ([3.1.1](https://github.com/Spomky-Labs/cbor-bundle/releases/tag/3.1.1), 2 days ago) - The Symfony bundle of CBOR PHP.
 - [Spomky-Labs/web-push](https://github.com/Spomky-Labs/web-push) ([3.3.1](https://github.com/Spomky-Labs/web-push/releases/tag/3.3.1), 2 days ago) - Web push notifications for PHP and Symfony.
 - [Spomky-Labs/aes-key-wrap](https://github.com/Spomky-Labs/aes-key-wrap) ([7.0.2](https://github.com/Spomky-Labs/aes-key-wrap/releases/tag/7.0.2), 2 days ago) - AES key wrapping for PHP, RFC 3394 and RFC 5649.
-- [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) ([0.3.1](https://github.com/Spomky-Labs/dbsc-bundle/releases/tag/0.3.1), 2 days ago) - Device Bound Session Credentials for Symfony: sessions tied to hardware keys.
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
