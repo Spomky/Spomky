@@ -50,6 +50,7 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 🔨 My recent Pull Requests
 
+- [fix(symfony): keep the allowed origins in the ceremonies of the webauthn firewall](https://github.com/web-auth/webauthn-framework/pull/1092) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
 - [docs(acf): the 1.0 pages follow milestone 1.0.0](https://github.com/Spomky-Labs/docs/pull/75) on [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) (1 day ago)
 - [fix: a bridged vote keeps its reasons and its data](https://github.com/Spomky-Labs/access-control-framework/pull/44) on [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) (1 day ago)
 - [feat: AccessControlTrait::getAccessControlDecision()](https://github.com/Spomky-Labs/access-control-framework/pull/43) on [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) (1 day ago)
@@ -59,13 +60,12 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 - [Make the CI of 3.2.x green again](https://github.com/Spomky-Labs/web-push/pull/120) on [Spomky-Labs/web-push](https://github.com/Spomky-Labs/web-push) (1 day ago)
 - [ci: green 4.7.x again with today's phpqa images](https://github.com/web-auth/cose-lib/pull/259) on [web-auth/cose-lib](https://github.com/web-auth/cose-lib) (1 day ago)
 - [ci: make the 0.2.x pipeline green again (ECS 13 sets, Rector)](https://github.com/Spomky-Labs/dbsc-bundle/pull/18) on [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) (1 day ago)
-- [ci: give the release and lock workflows least-privilege permissions](https://github.com/Spomky-Labs/pki-framework/pull/238) on [Spomky-Labs/pki-framework](https://github.com/Spomky-Labs/pki-framework) (1 day ago)
 
 #### 🔭 Latest releases I've contributed to
 
+- [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) ([5.4.2](https://github.com/web-auth/webauthn-framework/releases/tag/5.4.2), today) - WebAuthn and passkeys for PHP and Symfony.
 - [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) ([0.4.0](https://github.com/Spomky-Labs/dbsc-bundle/releases/tag/0.4.0), 1 day ago) - Device Bound Session Credentials for Symfony: sessions tied to hardware keys.
 - [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) ([1.6.2](https://github.com/Spomky-Labs/pwa-bundle/releases/tag/1.6.2), 1 day ago) - Progressive web apps for Symfony: manifest, service worker and offline support.
-- [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) ([5.4.1](https://github.com/web-auth/webauthn-framework/releases/tag/5.4.1), 2 days ago) - WebAuthn and passkeys for PHP and Symfony.
 - [web-token/jwt-framework](https://github.com/web-token/jwt-framework) ([5.0.0](https://github.com/web-token/jwt-framework/releases/tag/5.0.0), 2 days ago) - JSON Web Tokens: JWS, JWE and JWK.
 - [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) ([11.5.3](https://github.com/Spomky-Labs/otphp/releases/tag/11.5.3), 3 days ago) - TOTP and HOTP one-time passwords.
 - [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) ([3.4.4](https://github.com/Spomky-Labs/cbor-php/releases/tag/3.4.4), 3 days ago) - CBOR encoding and decoding.
