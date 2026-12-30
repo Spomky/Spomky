@@ -63,16 +63,16 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 🔭 Latest releases I've contributed to
 
-- [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) ([5.4.4](https://github.com/web-auth/webauthn-framework/releases/tag/5.4.4), 1 day ago) - WebAuthn and passkeys for PHP and Symfony.
-- [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) ([11.6.2](https://github.com/Spomky-Labs/otphp/releases/tag/11.6.2), 1 day ago) - TOTP and HOTP one-time passwords.
-- [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) ([0.1.2](https://github.com/beffroi-auth/beffroi/releases/tag/0.1.2), 1 day ago) - Beffroi: an identity provider for the Symfony ecosystem. OAuth 2.0 / OpenID Connect first, pure-PHP components, one complete application.
-- [DamienHarper/auditor-bundle](https://github.com/DamienHarper/auditor-bundle) ([8.5.0](https://github.com/DamienHarper/auditor-bundle/releases/tag/8.5.0), 1 day ago) - The missing audit log library
-- [DamienHarper/auditor](https://github.com/DamienHarper/auditor) ([5.4.0](https://github.com/DamienHarper/auditor/releases/tag/5.4.0), 1 day ago) - auditor, the missing audit log library
-- [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) ([0.4.0](https://github.com/Spomky-Labs/dbsc-bundle/releases/tag/0.4.0), 4 days ago) - Device Bound Session Credentials for Symfony: sessions tied to hardware keys.
-- [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) ([1.6.2](https://github.com/Spomky-Labs/pwa-bundle/releases/tag/1.6.2), 4 days ago) - Progressive web apps for Symfony: manifest, service worker and offline support.
-- [web-token/jwt-framework](https://github.com/web-token/jwt-framework) ([5.0.0](https://github.com/web-token/jwt-framework/releases/tag/5.0.0), 5 days ago) - JSON Web Tokens: JWS, JWE and JWK.
-- [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) ([3.4.4](https://github.com/Spomky-Labs/cbor-php/releases/tag/3.4.4), 6 days ago) - CBOR encoding and decoding.
-- [web-auth/cose-lib](https://github.com/web-auth/cose-lib) ([4.9.1](https://github.com/web-auth/cose-lib/releases/tag/4.9.1), 6 days ago) - COSE signing, encryption and key management.
+- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.3](https://github.com/symfony/symfony/releases/tag/v8.2.3), today) - The Symfony PHP framework
+- [symfony/mime](https://github.com/symfony/mime) ([v8.2.3](https://github.com/symfony/mime/releases/tag/v8.2.3), today) - Allows manipulating MIME messages
+- [symfony/security-http](https://github.com/symfony/security-http) ([v8.2.3](https://github.com/symfony/security-http/releases/tag/v8.2.3), today) - Symfony Security Component - HTTP Integration
+- [symfony/asset-mapper](https://github.com/symfony/asset-mapper) ([v8.2.3](https://github.com/symfony/asset-mapper/releases/tag/v8.2.3), today) - Maps directories of assets & makes them available in a public directory with versioned filenames.
+- [symfony/console](https://github.com/symfony/console) ([v8.2.3](https://github.com/symfony/console/releases/tag/v8.2.3), today) - Eases the creation of beautiful and testable command line interfaces
+- [symfony/http-client](https://github.com/symfony/http-client) ([v8.2.3](https://github.com/symfony/http-client/releases/tag/v8.2.3), today) - Provides powerful methods to fetch HTTP resources synchronously or asynchronously
+- [symfony/google-cloud-key-management](https://github.com/symfony/google-cloud-key-management) ([v8.2.3](https://github.com/symfony/google-cloud-key-management/releases/tag/v8.2.3), today) - Symfony Google Cloud Key Management Bridge
+- [symfony/filesystem](https://github.com/symfony/filesystem) ([v8.2.3](https://github.com/symfony/filesystem/releases/tag/v8.2.3), today) - Provides basic utilities for the filesystem
+- [symfony/web-link](https://github.com/symfony/web-link) ([v8.2.3](https://github.com/symfony/web-link/releases/tag/v8.2.3), today) - Manages links between resources
+- [symfony/cache](https://github.com/symfony/cache) ([v8.2.3](https://github.com/symfony/cache/releases/tag/v8.2.3), today) - Provides extended PSR-6, PSR-16 (and tags) implementations
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
