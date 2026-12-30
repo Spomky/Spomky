@@ -37,42 +37,42 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 👷 Check out what I'm currently working on
 
-- [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) - The documentation of the open-source security libraries for PHP published by Slabs. (today)
-- [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) - TOTP and HOTP one-time passwords. (today)
-- [beffroi-auth/application](https://github.com/beffroi-auth/application) - Read-only split of apps/beffroi of beffroi-auth/beffroi. The identity provider application of Beffroi: Symfony on FrankenPHP, its image set by the environment, the one way Beffroi is deployed. (today)
-- [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) - Beffroi: an identity provider for the Symfony ecosystem. OAuth 2.0 / OpenID Connect first, pure-PHP components, one complete application. (today)
-- [beffroi-auth/docs](https://github.com/beffroi-auth/docs) - Documentation of Beffroi, an identity provider for the Symfony ecosystem: the application that is the provider, and the identity core, OAuth 2.0 and OpenID Connect, and SAML 2.0 it is built on. A static site on GitHub Pages, one branch per version. (today)
-- [beffroi-auth/tui](https://github.com/beffroi-auth/tui) - Read-only split of apps/tui of beffroi-auth/beffroi. The terminal client of the administration of a Beffroi instance: a confidential client of its provider, signed in by a phishing-resistant proof, holding tokens bound to a key of its run. (today)
-- [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) - WebAuthn and passkeys for PHP and Symfony. (today)
-- [symfony/mailer](https://github.com/symfony/mailer) - Helps sending emails (2 days ago)
-- [symfony/symfony](https://github.com/symfony/symfony) - The Symfony PHP framework (2 days ago)
-- [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) - Authorization for PHP and Symfony: decides whether a requester may act on a subject. (3 days ago)
+- [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) - The documentation of the open-source security libraries for PHP published by Slabs. (1 day ago)
+- [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) - TOTP and HOTP one-time passwords. (1 day ago)
+- [beffroi-auth/application](https://github.com/beffroi-auth/application) - Read-only split of apps/beffroi of beffroi-auth/beffroi. The identity provider application of Beffroi: Symfony on FrankenPHP, its image set by the environment, the one way Beffroi is deployed. (1 day ago)
+- [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) - Beffroi: an identity provider for the Symfony ecosystem. OAuth 2.0 / OpenID Connect first, pure-PHP components, one complete application. (1 day ago)
+- [beffroi-auth/docs](https://github.com/beffroi-auth/docs) - Documentation of Beffroi, an identity provider for the Symfony ecosystem: the application that is the provider, and the identity core, OAuth 2.0 and OpenID Connect, and SAML 2.0 it is built on. A static site on GitHub Pages, one branch per version. (1 day ago)
+- [beffroi-auth/tui](https://github.com/beffroi-auth/tui) - Read-only split of apps/tui of beffroi-auth/beffroi. The terminal client of the administration of a Beffroi instance: a confidential client of its provider, signed in by a phishing-resistant proof, holding tokens bound to a key of its run. (1 day ago)
+- [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) - WebAuthn and passkeys for PHP and Symfony. (1 day ago)
+- [symfony/mailer](https://github.com/symfony/mailer) - Helps sending emails (3 days ago)
+- [symfony/symfony](https://github.com/symfony/symfony) - The Symfony PHP framework (3 days ago)
+- [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) - Authorization for PHP and Symfony: decides whether a requester may act on a subject. (4 days ago)
 
 #### 🔨 My recent Pull Requests
 
-- [ci(npm): publish maintenance releases under their own dist-tag](https://github.com/web-auth/webauthn-framework/pull/1103) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
-- [fix(symfony): save the credential record after an assertion](https://github.com/web-auth/webauthn-framework/pull/1101) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
-- [docs(webauthn): version 6.0](https://github.com/Spomky-Labs/docs/pull/77) on [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) (today)
-- [fix(origin): without allowed origins, only accept an origin that belongs to the Relying Party ID](https://github.com/web-auth/webauthn-framework/pull/1096) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
-- [fix(symfony): let a WebauthnBadge name the scope of the options it redeems](https://github.com/web-auth/webauthn-framework/pull/1095) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
-- [docs: the Stimulus README, the threat model and CLAUDE.md describe 6.0](https://github.com/web-auth/webauthn-framework/pull/1094) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (today)
-- [docs(webauthn): usernames are a single namespace for every firewall that accepts passkeys](https://github.com/Spomky-Labs/docs/pull/76) on [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) (today)
-- [docs: AGENTS.md points to the roadmap for the maintained branches](https://github.com/Spomky-Labs/otphp/pull/326) on [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) (today)
-- [chore(security): rate label and issuer validation gaps by their effect](https://github.com/Spomky-Labs/otphp/pull/325) on [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) (today)
-- [Merge 0.1 into 0.2: the upgrade from 0.1.1 plays the migrations, then binds the data keys again](https://github.com/beffroi-auth/docs/pull/102) on [beffroi-auth/docs](https://github.com/beffroi-auth/docs) (today)
+- [ci(npm): publish maintenance releases under their own dist-tag](https://github.com/web-auth/webauthn-framework/pull/1103) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (1 day ago)
+- [fix(symfony): save the credential record after an assertion](https://github.com/web-auth/webauthn-framework/pull/1101) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (1 day ago)
+- [docs(webauthn): version 6.0](https://github.com/Spomky-Labs/docs/pull/77) on [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) (1 day ago)
+- [fix(origin): without allowed origins, only accept an origin that belongs to the Relying Party ID](https://github.com/web-auth/webauthn-framework/pull/1096) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (1 day ago)
+- [fix(symfony): let a WebauthnBadge name the scope of the options it redeems](https://github.com/web-auth/webauthn-framework/pull/1095) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (1 day ago)
+- [docs: the Stimulus README, the threat model and CLAUDE.md describe 6.0](https://github.com/web-auth/webauthn-framework/pull/1094) on [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) (1 day ago)
+- [docs(webauthn): usernames are a single namespace for every firewall that accepts passkeys](https://github.com/Spomky-Labs/docs/pull/76) on [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) (1 day ago)
+- [docs: AGENTS.md points to the roadmap for the maintained branches](https://github.com/Spomky-Labs/otphp/pull/326) on [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) (1 day ago)
+- [chore(security): rate label and issuer validation gaps by their effect](https://github.com/Spomky-Labs/otphp/pull/325) on [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) (1 day ago)
+- [Merge 0.1 into 0.2: the upgrade from 0.1.1 plays the migrations, then binds the data keys again](https://github.com/beffroi-auth/docs/pull/102) on [beffroi-auth/docs](https://github.com/beffroi-auth/docs) (1 day ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) ([5.4.4](https://github.com/web-auth/webauthn-framework/releases/tag/5.4.4), today) - WebAuthn and passkeys for PHP and Symfony.
-- [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) ([11.6.2](https://github.com/Spomky-Labs/otphp/releases/tag/11.6.2), today) - TOTP and HOTP one-time passwords.
-- [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) ([0.1.2](https://github.com/beffroi-auth/beffroi/releases/tag/0.1.2), today) - Beffroi: an identity provider for the Symfony ecosystem. OAuth 2.0 / OpenID Connect first, pure-PHP components, one complete application.
-- [DamienHarper/auditor-bundle](https://github.com/DamienHarper/auditor-bundle) ([8.5.0](https://github.com/DamienHarper/auditor-bundle/releases/tag/8.5.0), today) - The missing audit log library
-- [DamienHarper/auditor](https://github.com/DamienHarper/auditor) ([5.4.0](https://github.com/DamienHarper/auditor/releases/tag/5.4.0), today) - auditor, the missing audit log library
-- [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) ([0.4.0](https://github.com/Spomky-Labs/dbsc-bundle/releases/tag/0.4.0), 3 days ago) - Device Bound Session Credentials for Symfony: sessions tied to hardware keys.
-- [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) ([1.6.2](https://github.com/Spomky-Labs/pwa-bundle/releases/tag/1.6.2), 3 days ago) - Progressive web apps for Symfony: manifest, service worker and offline support.
-- [web-token/jwt-framework](https://github.com/web-token/jwt-framework) ([5.0.0](https://github.com/web-token/jwt-framework/releases/tag/5.0.0), 4 days ago) - JSON Web Tokens: JWS, JWE and JWK.
-- [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) ([3.4.4](https://github.com/Spomky-Labs/cbor-php/releases/tag/3.4.4), 5 days ago) - CBOR encoding and decoding.
-- [web-auth/cose-lib](https://github.com/web-auth/cose-lib) ([4.9.1](https://github.com/web-auth/cose-lib/releases/tag/4.9.1), 5 days ago) - COSE signing, encryption and key management.
+- [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) ([5.4.4](https://github.com/web-auth/webauthn-framework/releases/tag/5.4.4), 1 day ago) - WebAuthn and passkeys for PHP and Symfony.
+- [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) ([11.6.2](https://github.com/Spomky-Labs/otphp/releases/tag/11.6.2), 1 day ago) - TOTP and HOTP one-time passwords.
+- [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) ([0.1.2](https://github.com/beffroi-auth/beffroi/releases/tag/0.1.2), 1 day ago) - Beffroi: an identity provider for the Symfony ecosystem. OAuth 2.0 / OpenID Connect first, pure-PHP components, one complete application.
+- [DamienHarper/auditor-bundle](https://github.com/DamienHarper/auditor-bundle) ([8.5.0](https://github.com/DamienHarper/auditor-bundle/releases/tag/8.5.0), 1 day ago) - The missing audit log library
+- [DamienHarper/auditor](https://github.com/DamienHarper/auditor) ([5.4.0](https://github.com/DamienHarper/auditor/releases/tag/5.4.0), 1 day ago) - auditor, the missing audit log library
+- [Spomky-Labs/dbsc-bundle](https://github.com/Spomky-Labs/dbsc-bundle) ([0.4.0](https://github.com/Spomky-Labs/dbsc-bundle/releases/tag/0.4.0), 4 days ago) - Device Bound Session Credentials for Symfony: sessions tied to hardware keys.
+- [Spomky-Labs/pwa-bundle](https://github.com/Spomky-Labs/pwa-bundle) ([1.6.2](https://github.com/Spomky-Labs/pwa-bundle/releases/tag/1.6.2), 4 days ago) - Progressive web apps for Symfony: manifest, service worker and offline support.
+- [web-token/jwt-framework](https://github.com/web-token/jwt-framework) ([5.0.0](https://github.com/web-token/jwt-framework/releases/tag/5.0.0), 5 days ago) - JSON Web Tokens: JWS, JWE and JWK.
+- [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) ([3.4.4](https://github.com/Spomky-Labs/cbor-php/releases/tag/3.4.4), 6 days ago) - CBOR encoding and decoding.
+- [web-auth/cose-lib](https://github.com/web-auth/cose-lib) ([4.9.1](https://github.com/web-auth/cose-lib/releases/tag/4.9.1), 6 days ago) - COSE signing, encryption and key management.
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
