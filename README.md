@@ -63,6 +63,8 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 🔭 Latest releases I've contributed to
 
+- [DamienHarper/auditor-bundle](https://github.com/DamienHarper/auditor-bundle) ([8.5.1](https://github.com/DamienHarper/auditor-bundle/releases/tag/8.5.1), today) - The missing audit log library
+- [DamienHarper/auditor](https://github.com/DamienHarper/auditor) ([5.4.1](https://github.com/DamienHarper/auditor/releases/tag/5.4.1), today) - auditor, the missing audit log library
 - [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.3](https://github.com/symfony/symfony/releases/tag/v8.2.3), 1 day ago) - The Symfony PHP framework
 - [symfony/mime](https://github.com/symfony/mime) ([v8.2.3](https://github.com/symfony/mime/releases/tag/v8.2.3), 1 day ago) - Allows manipulating MIME messages
 - [symfony/security-http](https://github.com/symfony/security-http) ([v8.2.3](https://github.com/symfony/security-http/releases/tag/v8.2.3), 1 day ago) - Symfony Security Component - HTTP Integration
@@ -71,8 +73,6 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 - [symfony/http-client](https://github.com/symfony/http-client) ([v8.2.3](https://github.com/symfony/http-client/releases/tag/v8.2.3), 1 day ago) - Provides powerful methods to fetch HTTP resources synchronously or asynchronously
 - [symfony/google-cloud-key-management](https://github.com/symfony/google-cloud-key-management) ([v8.2.3](https://github.com/symfony/google-cloud-key-management/releases/tag/v8.2.3), 1 day ago) - Symfony Google Cloud Key Management Bridge
 - [symfony/filesystem](https://github.com/symfony/filesystem) ([v8.2.3](https://github.com/symfony/filesystem/releases/tag/v8.2.3), 1 day ago) - Provides basic utilities for the filesystem
-- [symfony/web-link](https://github.com/symfony/web-link) ([v8.2.3](https://github.com/symfony/web-link/releases/tag/v8.2.3), 1 day ago) - Manages links between resources
-- [symfony/cache](https://github.com/symfony/cache) ([v8.2.3](https://github.com/symfony/cache/releases/tag/v8.2.3), 1 day ago) - Provides extended PSR-6, PSR-16 (and tags) implementations
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
