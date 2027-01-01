@@ -50,6 +50,7 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 
 #### 🔨 My recent Pull Requests
 
+- [fix: remove an entity that fails index_if when the profiler is enabled](https://github.com/meilisearch/meilisearch-symfony/pull/534) on [meilisearch/meilisearch-symfony](https://github.com/meilisearch/meilisearch-symfony) (today)
 - [docs(acf): PUBLIC_ACCESS stands alone in a rule, and a recent authentication is answered](https://github.com/Spomky-Labs/docs/pull/84) on [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) (1 day ago)
 - [fix: PUBLIC_ACCESS stands alone in a rule, and a recent authentication is answered](https://github.com/Spomky-Labs/access-control-framework/pull/56) on [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) (1 day ago)
 - [docs(acf): Security keeps its own questions](https://github.com/Spomky-Labs/docs/pull/83) on [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) (1 day ago)
@@ -59,7 +60,6 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 - [refactor: close the public API before 1.0](https://github.com/Spomky-Labs/access-control-framework/pull/53) on [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) (1 day ago)
 - [docs(acf): the 1.0 pages follow the fixes of the release candidate](https://github.com/Spomky-Labs/docs/pull/81) on [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) (1 day ago)
 - [fix: several attributes in one rule are combined as Security combines them](https://github.com/Spomky-Labs/access-control-framework/pull/52) on [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) (1 day ago)
-- [docs(hub): Access Control Framework 1.0 comes in January 2027](https://github.com/Spomky-Labs/docs/pull/80) on [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) (1 day ago)
 
 #### 🔭 Latest releases I've contributed to
 
