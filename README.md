@@ -38,41 +38,41 @@ If you wish, you can sponsor me. The [GitHub Sponsors page](https://github.com/s
 #### 👷 Check out what I'm currently working on
 
 - [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) - Authorization for PHP and Symfony: decides whether a requester may act on a subject. (today)
-- [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) - CBOR encoding and decoding. (today)
 - [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) - The documentation of the open-source security libraries for PHP published by Slabs. (today)
-- [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) - WebAuthn and passkeys for PHP and Symfony. (today)
-- [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) - TOTP and HOTP one-time passwords. (2 days ago)
-- [beffroi-auth/application](https://github.com/beffroi-auth/application) - Read-only split of apps/beffroi of beffroi-auth/beffroi. The identity provider application of Beffroi: Symfony on FrankenPHP, its image set by the environment, the one way Beffroi is deployed. (2 days ago)
-- [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) - Beffroi: an identity provider for the Symfony ecosystem. OAuth 2.0 / OpenID Connect first, pure-PHP components, one complete application. (2 days ago)
-- [beffroi-auth/docs](https://github.com/beffroi-auth/docs) - Documentation of Beffroi, an identity provider for the Symfony ecosystem: the application that is the provider, and the identity core, OAuth 2.0 and OpenID Connect, and SAML 2.0 it is built on. A static site on GitHub Pages, one branch per version. (2 days ago)
-- [beffroi-auth/tui](https://github.com/beffroi-auth/tui) - Read-only split of apps/tui of beffroi-auth/beffroi. The terminal client of the administration of a Beffroi instance: a confidential client of its provider, signed in by a phishing-resistant proof, holding tokens bound to a key of its run. (2 days ago)
-- [symfony/mailer](https://github.com/symfony/mailer) - Helps sending emails (4 days ago)
+- [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) - CBOR encoding and decoding. (1 day ago)
+- [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) - WebAuthn and passkeys for PHP and Symfony. (1 day ago)
+- [Spomky-Labs/otphp](https://github.com/Spomky-Labs/otphp) - TOTP and HOTP one-time passwords. (3 days ago)
+- [beffroi-auth/application](https://github.com/beffroi-auth/application) - Read-only split of apps/beffroi of beffroi-auth/beffroi. The identity provider application of Beffroi: Symfony on FrankenPHP, its image set by the environment, the one way Beffroi is deployed. (3 days ago)
+- [beffroi-auth/beffroi](https://github.com/beffroi-auth/beffroi) - Beffroi: an identity provider for the Symfony ecosystem. OAuth 2.0 / OpenID Connect first, pure-PHP components, one complete application. (3 days ago)
+- [beffroi-auth/docs](https://github.com/beffroi-auth/docs) - Documentation of Beffroi, an identity provider for the Symfony ecosystem: the application that is the provider, and the identity core, OAuth 2.0 and OpenID Connect, and SAML 2.0 it is built on. A static site on GitHub Pages, one branch per version. (3 days ago)
+- [beffroi-auth/tui](https://github.com/beffroi-auth/tui) - Read-only split of apps/tui of beffroi-auth/beffroi. The terminal client of the administration of a Beffroi instance: a confidential client of its provider, signed in by a phishing-resistant proof, holding tokens bound to a key of its run. (3 days ago)
+- [symfony/mailer](https://github.com/symfony/mailer) - Helps sending emails (5 days ago)
 
 #### 🔨 My recent Pull Requests
 
-- [docs(acf): Security keeps its own questions](https://github.com/Spomky-Labs/docs/pull/83) on [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) (today)
-- [refactor: Security keeps its own questions](https://github.com/Spomky-Labs/access-control-framework/pull/55) on [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) (today)
-- [docs(acf): the test trait answers getAccessEventLog()](https://github.com/Spomky-Labs/docs/pull/82) on [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) (today)
-- [ci: the test suite has 15 minutes, and PHP 8.5 counts](https://github.com/Spomky-Labs/access-control-framework/pull/54) on [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) (today)
-- [refactor: close the public API before 1.0](https://github.com/Spomky-Labs/access-control-framework/pull/53) on [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) (today)
-- [docs(acf): the 1.0 pages follow the fixes of the release candidate](https://github.com/Spomky-Labs/docs/pull/81) on [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) (today)
-- [fix: several attributes in one rule are combined as Security combines them](https://github.com/Spomky-Labs/access-control-framework/pull/52) on [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) (today)
-- [docs(hub): Access Control Framework 1.0 comes in January 2027](https://github.com/Spomky-Labs/docs/pull/80) on [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) (today)
-- [fix: what an application customised in Security keeps its say](https://github.com/Spomky-Labs/access-control-framework/pull/51) on [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) (today)
-- [fix: an access policy reads the mapped request payload](https://github.com/Spomky-Labs/access-control-framework/pull/50) on [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) (today)
+- [docs(acf): PUBLIC_ACCESS stands alone in a rule, and a recent authentication is answered](https://github.com/Spomky-Labs/docs/pull/84) on [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) (1 day ago)
+- [fix: PUBLIC_ACCESS stands alone in a rule, and a recent authentication is answered](https://github.com/Spomky-Labs/access-control-framework/pull/56) on [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) (1 day ago)
+- [docs(acf): Security keeps its own questions](https://github.com/Spomky-Labs/docs/pull/83) on [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) (1 day ago)
+- [refactor: Security keeps its own questions](https://github.com/Spomky-Labs/access-control-framework/pull/55) on [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) (1 day ago)
+- [docs(acf): the test trait answers getAccessEventLog()](https://github.com/Spomky-Labs/docs/pull/82) on [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) (1 day ago)
+- [ci: the test suite has 15 minutes, and PHP 8.5 counts](https://github.com/Spomky-Labs/access-control-framework/pull/54) on [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) (1 day ago)
+- [refactor: close the public API before 1.0](https://github.com/Spomky-Labs/access-control-framework/pull/53) on [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) (1 day ago)
+- [docs(acf): the 1.0 pages follow the fixes of the release candidate](https://github.com/Spomky-Labs/docs/pull/81) on [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) (1 day ago)
+- [fix: several attributes in one rule are combined as Security combines them](https://github.com/Spomky-Labs/access-control-framework/pull/52) on [Spomky-Labs/access-control-framework](https://github.com/Spomky-Labs/access-control-framework) (1 day ago)
+- [docs(hub): Access Control Framework 1.0 comes in January 2027](https://github.com/Spomky-Labs/docs/pull/80) on [Spomky-Labs/docs](https://github.com/Spomky-Labs/docs) (1 day ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) ([6.0.1](https://github.com/web-auth/webauthn-framework/releases/tag/6.0.1), today) - WebAuthn and passkeys for PHP and Symfony.
-- [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) ([3.5.2](https://github.com/Spomky-Labs/cbor-php/releases/tag/3.5.2), today) - CBOR encoding and decoding.
-- [DamienHarper/auditor-bundle](https://github.com/DamienHarper/auditor-bundle) ([8.5.1](https://github.com/DamienHarper/auditor-bundle/releases/tag/8.5.1), today) - The missing audit log library
-- [DamienHarper/auditor](https://github.com/DamienHarper/auditor) ([5.4.1](https://github.com/DamienHarper/auditor/releases/tag/5.4.1), today) - auditor, the missing audit log library
-- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.3](https://github.com/symfony/symfony/releases/tag/v8.2.3), 1 day ago) - The Symfony PHP framework
-- [symfony/mime](https://github.com/symfony/mime) ([v8.2.3](https://github.com/symfony/mime/releases/tag/v8.2.3), 1 day ago) - Allows manipulating MIME messages
-- [symfony/security-http](https://github.com/symfony/security-http) ([v8.2.3](https://github.com/symfony/security-http/releases/tag/v8.2.3), 1 day ago) - Symfony Security Component - HTTP Integration
-- [symfony/asset-mapper](https://github.com/symfony/asset-mapper) ([v8.2.3](https://github.com/symfony/asset-mapper/releases/tag/v8.2.3), 1 day ago) - Maps directories of assets & makes them available in a public directory with versioned filenames.
-- [symfony/console](https://github.com/symfony/console) ([v8.2.3](https://github.com/symfony/console/releases/tag/v8.2.3), 1 day ago) - Eases the creation of beautiful and testable command line interfaces
-- [symfony/http-client](https://github.com/symfony/http-client) ([v8.2.3](https://github.com/symfony/http-client/releases/tag/v8.2.3), 1 day ago) - Provides powerful methods to fetch HTTP resources synchronously or asynchronously
+- [web-auth/webauthn-framework](https://github.com/web-auth/webauthn-framework) ([6.0.1](https://github.com/web-auth/webauthn-framework/releases/tag/6.0.1), 1 day ago) - WebAuthn and passkeys for PHP and Symfony.
+- [Spomky-Labs/cbor-php](https://github.com/Spomky-Labs/cbor-php) ([3.5.2](https://github.com/Spomky-Labs/cbor-php/releases/tag/3.5.2), 1 day ago) - CBOR encoding and decoding.
+- [DamienHarper/auditor-bundle](https://github.com/DamienHarper/auditor-bundle) ([8.5.1](https://github.com/DamienHarper/auditor-bundle/releases/tag/8.5.1), 1 day ago) - The missing audit log library
+- [DamienHarper/auditor](https://github.com/DamienHarper/auditor) ([5.4.1](https://github.com/DamienHarper/auditor/releases/tag/5.4.1), 1 day ago) - auditor, the missing audit log library
+- [symfony/symfony](https://github.com/symfony/symfony) ([v8.2.3](https://github.com/symfony/symfony/releases/tag/v8.2.3), 2 days ago) - The Symfony PHP framework
+- [symfony/mime](https://github.com/symfony/mime) ([v8.2.3](https://github.com/symfony/mime/releases/tag/v8.2.3), 2 days ago) - Allows manipulating MIME messages
+- [symfony/security-http](https://github.com/symfony/security-http) ([v8.2.3](https://github.com/symfony/security-http/releases/tag/v8.2.3), 2 days ago) - Symfony Security Component - HTTP Integration
+- [symfony/asset-mapper](https://github.com/symfony/asset-mapper) ([v8.2.3](https://github.com/symfony/asset-mapper/releases/tag/v8.2.3), 2 days ago) - Maps directories of assets & makes them available in a public directory with versioned filenames.
+- [symfony/console](https://github.com/symfony/console) ([v8.2.3](https://github.com/symfony/console/releases/tag/v8.2.3), 2 days ago) - Eases the creation of beautiful and testable command line interfaces
+- [symfony/http-client](https://github.com/symfony/http-client) ([v8.2.3](https://github.com/symfony/http-client/releases/tag/v8.2.3), 2 days ago) - Provides powerful methods to fetch HTTP resources synchronously or asynchronously
 
 #### ❤️ These awesome people sponsor me (thank you!)
 
